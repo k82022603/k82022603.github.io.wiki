@@ -1,9 +1,9 @@
 ---
-title: Model Context Protocol 설명
-slug: model-context-protocol
-categories: AI
-tags: MCP, Protocol
-date: 2025-04-18 10:00:00 +0900
+@title: Model Context Protocol 설명
+@slug: model-context-protocol
+@categories: AI
+@tags: MCP, Protocol
+@date: 2025-04-18 10:00:00 +0900
 ---
 
 # Model Context Protocol 설명
