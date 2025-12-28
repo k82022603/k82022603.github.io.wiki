@@ -2,7 +2,7 @@
 @date: 2025-12-27
 @slug: AI-시대-개발자를-위한-실전-가이드-새로운-추상화-계층과-협업의-재설계
 @categories: AI, Design, Guide
-@tags: AI, Developer, Coding, Collaboration, Guide
+@tags: AI, Developer, Coding, Collaboration, Guide, Claude.write
 -->
 
 # AI 시대 개발자를 위한 실전 가이드: 새로운 추상화 계층과 협업의 재설계 
