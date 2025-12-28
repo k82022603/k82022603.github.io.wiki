@@ -5,7 +5,7 @@
 @tags: AI, Developer, vibe-coding, Guide, Claude.write
 -->
 
-# Continuous Agentic Development 실전 개발자 가이드
+# Continuous Agentic Development 실전 개발자 가이드 [#](https://claude.ai/public/artifacts/73de0cda-77f6-419a-95da-a52309b30d44)
 ## 내일부터 바로 적용하는 20/80 개발 워크플로우
 
 ---
