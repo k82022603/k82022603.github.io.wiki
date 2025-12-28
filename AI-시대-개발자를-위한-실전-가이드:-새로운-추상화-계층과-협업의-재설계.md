@@ -1,10 +1,9 @@
 <!--
 @date: 2025-12-27
-@slug: AI-시대-개발자를-위한-실전-가이드%3A-새로운-추상화-계층과-협업의-재설계
 @categories: AI, Design, Guide
 @tags: AI, Developer, Coding, Collaboration, Guide, Claude.write
 -->
-# AI 시대 개발자를 위한 실전 가이드: 새로운 추상화 계층과 협업의 재설계 
+# AI 시대 개발자를 위한 실전 가이드: 새로운 추상화 계층과 협업의 재설계 [#](https://claude.ai/public/artifacts/f516891d-e5bc-48be-af3f-9ff307784858)
 
 > "프로그래머로서 이렇게 뒤처지는 느낌을 받은 적이 없다. 프로그래밍이 극적으로 재편되고 있으며, 프로그래머가 기여하는 비트는 점점 더 희박하고 산재되어 있다." - Andrej Karpathy, 2025년 12월
 
@@ -615,4 +614,3 @@ LLM Council 같은 실험들이 보여주듯이, 미래는 단일 AI가 아니�
 
 이 가이드는 2025년 12월 27일 기준 최신 정보를 바탕으로 작성되었습니다. AI 도구와 베스트 프랙티스는 빠르게 진화하므로, 정기적으로 업데이트를 확인하시기 바랍니다.
 
-[#](https://claude.ai/public/artifacts/f516891d-e5bc-48be-af3f-9ff307784858)
