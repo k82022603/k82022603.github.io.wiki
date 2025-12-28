@@ -5,7 +5,6 @@
 @tags: MCP, AI, Protocol, Standard, Context, Medium
 @date: 2025-04-18 10:00:00 +0900
 -->
-
 # Model Context Protocol 설명
 
 **Zia Babar**
