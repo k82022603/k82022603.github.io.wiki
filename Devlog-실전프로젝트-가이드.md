@@ -1,11 +1,10 @@
 <!--
 @date: 2025-12-28 10:30:00 +0900
-@slug: Devlog-실전프로젝트-가이드
 @categories: AI, Vibe Coding, Guide
 @tags: AI, Developer, vibe-coding, Guide, Claude.write
 -->
 
-# Devlog 실전프로젝트 가이드 
+# Devlog 실전프로젝트 가이드 [#](https://claude.ai/public/artifacts/0a3bc0a4-13f2-4a08-bdee-dfce57e6000d)
 ## 개발자를 위한 일일 개발 로그 & 프로젝트 관리 시스템
 
 **Continuous Agentic Development 방식으로 4시간 만에 구축하기**
@@ -1621,4 +1620,3 @@ claude  # Claude Code 시작
 ```
 
 
-[#](https://claude.ai/public/artifacts/0a3bc0a4-13f2-4a08-bdee-dfce57e6000d)
