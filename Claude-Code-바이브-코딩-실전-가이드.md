@@ -202,5 +202,7 @@ Claude는 요구사항을 분석하고, 계획을 제시하고, 당신의 승인
 ---
 
 **작성일:** 2025-12-28
+
 **기반 사례:** Boris Cherny의 Claude Code 활용 사례 [#](https://x.com/bcherny/status/2004887829252317325?s=46)
+
 **참고 자료:** Aakash Gupta의 Continuous Agentic Development 분석
