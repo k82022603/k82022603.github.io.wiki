@@ -6,7 +6,7 @@
 -->
  
 
-# Claude Code 바이브 코딩 실전 가이드 [#](https://claude.ai/public/artifacts/3d365592-2c8e-4c80-af93-6ea9a95e5e3a)
+# Claude Code 바이브 코딩 실전 가이드 
 ## Continuous Agentic Development로 가는 여정
 
 ---
@@ -563,3 +563,5 @@ claude
 ---
 
 **작성 일자:** 2025-12-28
+
+[#](https://claude.ai/public/artifacts/3d365592-2c8e-4c80-af93-6ea9a95e5e3a)
