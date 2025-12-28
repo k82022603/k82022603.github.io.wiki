@@ -1,8 +1,8 @@
 <!--
 @title: Model Context Protocol 설명
 @slug: model-context-protocol
-@categories: AI
-@tags: MCP, Protocol
+@categories: AI, MCP
+@tags: MCP, AI, Protocol, Standard, Context
 @date: 2025-04-18 10:00:00 +0900
 -->
 
