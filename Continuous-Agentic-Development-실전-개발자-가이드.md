@@ -5,7 +5,7 @@
 @tags: AI, Developer, vibe-coding, Guide, Claude.write
 -->
 
-# Continuous Agentic Development 실전 개발자 가이드 [#](https://claude.ai/public/artifacts/73de0cda-77f6-419a-95da-a52309b30d44)
+# Continuous Agentic Development 실전 개발자 가이드 
 ## 내일부터 바로 적용하는 20/80 개발 워크플로우
 
 ---
@@ -1145,4 +1145,5 @@ Continuous Agentic Development는 단순한 도구 사용법이 아닙니다. �
 
 **작성일:** 2025-12-28  
 **기반:** Boris Cherny 사례, Rakuten 사례, Anthropic 공식 베스트 프랙티스  
-**업데이트:** 실전 경험을 바탕으로 지속 업데이트 예정
+
+[#](https://claude.ai/public/artifacts/73de0cda-77f6-419a-95da-a52309b30d44)
