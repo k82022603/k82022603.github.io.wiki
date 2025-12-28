@@ -209,10 +209,6 @@ Claude는 요구사항을 분석하고, 계획을 제시하고, 당신의 승인
 
 ---
 
-프로젝트 지식에서 Claude.md 지침을 찾아보겠습니다.# Claude Code 바이브 코딩 실습: Continuous Agentic Development 마스터하기
-
-Boris Cherny의 실제 사례를 보셨군요! 이것이 바로 우리가 목표로 하는 **바이브 코딩의 정점**입니다. 분석해보겠습니다.
-
 ## 📊 Boris Cherny 사례 분석
 
 ### 압도적인 생산성 지표
