@@ -5,6 +5,7 @@
 @tags: MCP, AI, Protocol, Standard, Context, Medium
 @date: 2025-04-18 10:00:00 +0900
 -->
+
 # Model Context Protocol 설명
 
 **Zia Babar**
@@ -178,4 +179,4 @@ Model Context Protocol은 AI 시스템이 디지털 세계와 상호작용하는
 - Software Architecture
 - Design Patterns
 
-https://medium.com/@zbabar/the-model-context-protocol-explained-5f35223e4d56
+[https://medium.com/@zbabar/the-model-context-protocol-explained-5f35223e4d56](https://medium.com/@zbabar/the-model-context-protocol-explained-5f35223e4d56)
