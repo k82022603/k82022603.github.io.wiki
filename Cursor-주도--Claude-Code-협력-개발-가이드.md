@@ -1,40 +1,43 @@
 <!--
-@date: 2025-12-27 09:10:00 +0900
+@date: 2025-12-27 09:20:00 +0900
 @categories: AI, Vibe Coding, Guide
 @tags: AI, Developer, vibe-coding, claude-code, Cursor, Guide, Claude.write
 -->
 
 # Cursor 주도 Claude Code 협력 개발 가이드 [#](https://claude.ai/public/artifacts/5a94be01-2ca6-4771-b7c0-98a9040ce691)
-## 두 AI의 강점을 결합한 최적의 개발 워크플로우
 
-## 서론: 왜 두 가지 도구를 함께 사용하는가?
+**두 AI의 강점을 결합한 최적의 개발 워크플로우**
+
+## 서론: 왜 두 가지 도구를 함께 사용하는가
 
 ### 단일 도구의 한계
 
 **Cursor만 사용할 때:**
-- ✅ 빠른 코드 작성
-- ✅ 실시간 자동완성
-- ❌ 깊이 있는 아키텍처 검증 부족
-- ❌ 복잡한 디버깅에서 한계
+- 장점: 빠른 코드 작성
+- 장점: 실시간 자동완성
+- 단점: 깊이 있는 아키텍처 검증 부족
+- 단점: 복잡한 디버깅에서 한계
 
 **Claude Code만 사용할 때:**
-- ✅ 깊이 있는 분석과 설계
-- ✅ 체계적인 문서화
-- ❌ IDE 통합 부족
-- ❌ 실시간 반복 개발 불편
+- 장점: 깊이 있는 분석과 설계
+- 장점: 체계적인 문서화
+- 단점: IDE 통합 부족
+- 단점: 실시간 반복 개발 불편
 
 ### 협력의 시너지
 
 **Cursor + Claude Code 조합:**
-- 🚀 Cursor로 빠른 프로토타이핑
-- 🔍 Claude Code로 심층 검증
-- 📚 Claude Code로 문서화
-- ⚡ Cursor로 즉각적인 수정
-- 🎯 최고의 속도와 품질
+- Cursor로 빠른 프로토타이핑
+- Claude Code로 심층 검증
+- Claude Code로 문서화
+- Cursor로 즉각적인 수정
+- 최고의 속도와 품질 달성
+
+---
 
 ## Part 1: 역할 분담 매트릭스
 
-### 🎨 Cursor의 주요 역할
+### Cursor의 주요 역할
 
 #### 1. 실시간 코드 작성 (Driver)
 
@@ -65,10 +68,10 @@
 - A/B 테스트 코드
 
 **예시 시나리오:**
+
 ```
 [Cursor에서]
-사용자: "주식 검색 바를 만들어줘. 
-         자동완성 기능 포함, 디바운싱 적용"
+사용자: "주식 검색 바를 만들어줘. 자동완성 기능 포함, 디바운싱 적용"
 Cursor: [즉시 SearchBar 컴포넌트 생성 + 구현]
 ```
 
@@ -85,7 +88,7 @@ Cursor: [즉시 SearchBar 컴포넌트 생성 + 구현]
 - 자동 리팩토링 제안
 - 영향 범위 자동 추적
 
-### 🧠 Claude Code의 주요 역할
+### Claude Code의 주요 역할
 
 #### 1. 아키텍처 설계 및 검증 (Architect)
 
@@ -102,10 +105,10 @@ Cursor: [즉시 SearchBar 컴포넌트 생성 + 구현]
 - 트레이드오프 설명
 
 **예시 시나리오:**
+
 ```
 [Claude Code에서]
-사용자: "현재 모놀리식 구조를 마이크로서비스로 
-         전환하려고 해. 어떻게 접근해야 할까?"
+사용자: "현재 모놀리식 구조를 마이크로서비스로 전환하려고 해. 어떻게 접근해야 할까?"
 Claude: [상세한 분석과 단계별 마이그레이션 계획 제시]
 ```
 
@@ -152,9 +155,11 @@ Claude: [상세한 분석과 단계별 마이그레이션 계획 제시]
 - 장단점 비교
 - 테스트 케이스 생성
 
+---
+
 ## Part 2: 통합 워크플로우
 
-### 🔄 3단계 협력 사이클
+### 3단계 협력 사이클
 
 ```
 Phase 1: Cursor로 빠르게 구현
@@ -166,12 +171,13 @@ Phase 3: Cursor로 수정 적용
 
 ### 실전 시나리오: 주식 포트폴리오 기능 개발
 
-#### 📋 Phase 0: 기획 (Claude Code 주도)
+#### Phase 0: 기획 (Claude Code 주도)
 
 **Claude Code에서 수행:**
 
+프롬프트 예시:
+
 ```markdown
-# 프롬프트
 주식 포트폴리오 관리 기능을 만들려고 해.
 
 요구사항:
@@ -188,11 +194,11 @@ Phase 3: Cursor로 수정 적용
 ```
 
 **산출물:**
-- `PORTFOLIO_PRD.md`
-- `PORTFOLIO_TRD.md`
-- `database_schema.sql`
-- `API_SPEC.md`
-- `COMPONENT_STRUCTURE.md`
+- PORTFOLIO_PRD.md
+- PORTFOLIO_TRD.md
+- database_schema.sql
+- API_SPEC.md
+- COMPONENT_STRUCTURE.md
 
 **왜 Claude Code인가?**
 - 체계적인 문서 작성에 강함
@@ -200,12 +206,13 @@ Phase 3: Cursor로 수정 적용
 - 빠뜨린 부분 발견
 - 명확한 구조화
 
-#### ⚡ Phase 1: 빠른 구현 (Cursor 주도)
+#### Phase 1: 빠른 구현 (Cursor 주도)
 
 **Cursor Composer 모드에서:**
 
+프롬프트 예시:
+
 ```
-# 프롬프트
 @PORTFOLIO_TRD.md @database_schema.sql @API_SPEC.md 
 
 위 명세를 바탕으로 포트폴리오 기능을 구현해줘:
@@ -221,11 +228,11 @@ Phase 3: Cursor로 수정 적용
 - PortfolioForm.tsx
 - PortfolioChart.tsx
 
-한 번에 모든 파일 생성하고, 
-기본적인 CRUD 로직 포함해줘.
+한 번에 모든 파일 생성하고, 기본적인 CRUD 로직 포함해줘.
 ```
 
 **Cursor의 작업:**
+
 1. 모든 파일 자동 생성
 2. import 자동 추가
 3. 타입 정의 자동 완성
@@ -239,12 +246,13 @@ Phase 3: Cursor로 수정 적용
 - 즉시 실행 및 테스트 가능
 - 빠른 반복 개발
 
-#### 🔍 Phase 2: 심층 검증 (Claude Code 주도)
+#### Phase 2: 심층 검증 (Claude Code 주도)
 
 **생성된 코드를 Claude Code에 복사:**
 
+프롬프트 예시:
+
 ```markdown
-# 프롬프트
 다음은 Cursor로 생성한 포트폴리오 기능 코드야:
 
 [PortfolioController.java 전체 코드]
@@ -288,57 +296,47 @@ Phase 3: Cursor로 수정 적용
 ```markdown
 # 코드 리뷰 리포트
 
-## 🔴 Critical Issues
+## Critical Issues
 
 ### 1. SQL 인젝션 취약점
-**파일:** PortfolioRepository.java, line 45
-**문제:**
-```java
-String query = "SELECT * FROM portfolio WHERE user_id = " + userId;
-```
+파일: PortfolioRepository.java, line 45
 
-**위험:**
+문제:
+String query = "SELECT * FROM portfolio WHERE user_id = " + userId;
+
+위험:
 - userId를 직접 문자열 결합하여 SQL 인젝션 가능
 - 악의적 사용자가 다른 사용자 데이터 접근 가능
 
-**개선 코드:**
-```java
+개선 코드:
 @Query("SELECT p FROM Portfolio p WHERE p.userId = :userId")
 List<Portfolio> findByUserId(@Param("userId") Long userId);
-```
 
-**테스트 케이스:**
-```java
+테스트 케이스:
 @Test
 void testSqlInjectionPrevention() {
-    // userId에 악의적 입력 시도
     String maliciousInput = "1 OR 1=1";
     // 예외 발생 또는 빈 결과 확인
 }
-```
 
-## 🟠 High Priority Issues
+## High Priority Issues
 
 ### 2. N+1 쿼리 문제
-**파일:** PortfolioService.java, line 67
-**문제:**
-포트폴리오 목록 조회 시 각 항목마다 주식 가격 조회
+파일: PortfolioService.java, line 67
 
-**영향:**
+문제: 포트폴리오 목록 조회 시 각 항목마다 주식 가격 조회
+
+영향:
 - 100개 포트폴리오 → 101번의 DB 쿼리
 - 응답 시간 느림 (평균 5초+)
 
-**개선 코드:**
-```java
+개선 코드:
 @Query("SELECT p FROM Portfolio p JOIN FETCH p.stock WHERE p.userId = :userId")
 List<Portfolio> findByUserIdWithStock(@Param("userId") Long userId);
-```
 
-**성능 측정:**
+성능 측정:
 - Before: 평균 5.2초
 - After: 평균 0.3초 (17배 개선)
-
-[... 계속 상세한 분석 ...]
 ```
 
 **왜 Claude Code인가?**
@@ -347,14 +345,13 @@ List<Portfolio> findByUserIdWithStock(@Param("userId") Long userId);
 - 구체적인 개선 방안 제시
 - 테스트 케이스까지 생성
 
-#### 🔧 Phase 3: 개선 적용 (Cursor 주도)
+#### Phase 3: 개선 적용 (Cursor 주도)
 
 **Claude Code의 리뷰 결과를 Cursor로 가져옴:**
 
 **Cursor Chat에서:**
 
 ```
-# 프롬프트
 @PortfolioRepository.java 
 
 다음 보안 이슈를 수정해줘:
@@ -362,11 +359,11 @@ List<Portfolio> findByUserIdWithStock(@Param("userId") Long userId);
 [Claude Code가 지적한 SQL 인젝션 문제 설명]
 [개선 코드]
 
-위 개선사항을 적용하고,
-관련된 모든 파일도 함께 업데이트해줘.
+위 개선사항을 적용하고, 관련된 모든 파일도 함께 업데이트해줘.
 ```
 
 **Cursor의 작업:**
+
 1. 문제 코드 자동 찾기
 2. 개선 코드 적용
 3. 관련 파일 자동 수정
@@ -387,83 +384,61 @@ JOIN FETCH를 사용해서 한 번에 로딩하도록.
 - 즉시 테스트 가능
 - 반복 수정 용이
 
+---
+
 ## Part 3: 실전 협력 패턴
 
 ### 패턴 1: 기능 개발 사이클
 
-┌─────────────────────────────────────────────┐
-│  1. Claude Code: 설계 및 명세서 작성         │
-│     - PRD, TRD 작성                          │
-│     - API 명세 정의                          │
-│     - 데이터 모델 설계                       │
-└─────────────────┬───────────────────────────┘
-                  ↓
-┌─────────────────────────────────────────────┐
-│  2. Cursor: 빠른 구현                        │
-│     - Composer로 전체 스켈레톤 생성          │
-│     - 기본 CRUD 로직 구현                    │
-│     - UI 컴포넌트 작성                       │
-└─────────────────┬───────────────────────────┘
-                  ↓
-┌─────────────────────────────────────────────┐
-│  3. Claude Code: 검증 및 개선               │
-│     - 보안 검증                              │
-│     - 성능 분석                              │
-│     - 코드 품질 리뷰                         │
-│     - 개선 방안 제시                         │
-└─────────────────┬───────────────────────────┘
-                  ↓
-┌─────────────────────────────────────────────┐
-│  4. Cursor: 개선사항 적용                   │
-│     - 문제점 수정                            │
-│     - 최적화 적용                            │
-│     - 테스트 작성                            │
-└─────────────────┬───────────────────────────┘
-                  ↓
-┌─────────────────────────────────────────────┐
-│  5. Claude Code: 문서화                     │
-│     - README 업데이트                        │
-│     - API 문서 생성                          │
-│     - 코드 주석 개선                         │
-└─────────────────────────────────────────────┘
+**5단계 프로세스:**
+
+1. **Claude Code: 설계 및 명세서 작성**
+   - PRD, TRD 작성
+   - API 명세 정의
+   - 데이터 모델 설계
+
+2. **Cursor: 빠른 구현**
+   - Composer로 전체 스켈레톤 생성
+   - 기본 CRUD 로직 구현
+   - UI 컴포넌트 작성
+
+3. **Claude Code: 검증 및 개선**
+   - 보안 검증
+   - 성능 분석
+   - 코드 품질 리뷰
+   - 개선 방안 제시
+
+4. **Cursor: 개선사항 적용**
+   - 문제점 수정
+   - 최적화 적용
+   - 테스트 작성
+
+5. **Claude Code: 문서화**
+   - README 업데이트
+   - API 문서 생성
+   - 코드 주석 개선
 
 ### 패턴 2: 버그 수정 플로우
 
-┌─────────────────────────────────────────────┐
-│  버그 발견                                    │
-└─────────────────┬───────────────────────────┘
-                  ↓
-         복잡도 평가
-                  ↓
-      ┌───────────┴───────────┐
-      ↓                       ↓
-┌──────────┐          ┌──────────────┐
-│ 간단한 버그│          │  복잡한 버그  │
-└─────┬────┘          └──────┬───────┘
-      ↓                      ↓
-┌──────────┐          ┌──────────────┐
-│  Cursor  │          │ Claude Code  │
-│  즉시수정 │          │  원인 분석   │
-└─────┬────┘          └──────┬───────┘
-      ↓                      ↓
-   완료              ┌──────────────┐
-                     │    Cursor    │
-                     │  해결책 적용  │
-                     └──────┬───────┘
-                            ↓
-                    ┌──────────────┐
-                    │ Claude Code  │
-                    │  검증 및 문서 │
-                    └──────────────┘
+**간단한 버그:**
+1. 버그 발견
+2. Cursor로 즉시 수정
+3. 완료
+
+**복잡한 버그:**
+1. 버그 발견
+2. Claude Code로 원인 분석
+3. Cursor로 해결책 적용
+4. Claude Code로 검증 및 문서화
 
 ### 패턴 3: 리팩토링 전략
 
 **Step 1: Claude Code로 전략 수립**
 
+프롬프트:
+
 ```markdown
-# 프롬프트
-현재 프로젝트의 기술 부채를 분석하고
-리팩토링 우선순위를 제시해줘:
+현재 프로젝트의 기술 부채를 분석하고 리팩토링 우선순위를 제시해줘:
 
 프로젝트 구조:
 [디렉토리 트리 붙여넣기]
@@ -484,7 +459,6 @@ JOIN FETCH를 사용해서 한 번에 로딩하도록.
 **Step 2: Cursor로 자동 리팩토링**
 
 ```
-# 프롬프트
 @UserService.java
 
 Claude Code가 제안한 리팩토링 적용:
@@ -493,14 +467,12 @@ Claude Code가 제안한 리팩토링 적용:
 2. 중복 코드 제거
 3. 복잡한 if문을 전략 패턴으로 변경
 
-안전하게 리팩토링해줘.
-모든 테스트가 통과하는지 확인.
+안전하게 리팩토링해줘. 모든 테스트가 통과하는지 확인.
 ```
 
 **Step 3: Claude Code로 검증**
 
 ```markdown
-# 프롬프트
 리팩토링된 코드를 검토해줘:
 
 [리팩토링된 UserService.java]
@@ -517,7 +489,6 @@ Claude Code가 제안한 리팩토링 적용:
 **Claude Code: 병목 지점 분석**
 
 ```markdown
-# 프롬프트
 다음 API가 너무 느려:
 
 GET /api/portfolio/summary
@@ -539,7 +510,6 @@ GET /api/portfolio/summary
 **Cursor: 최적화 적용**
 
 ```
-# 프롬프트
 @PortfolioService.java
 
 Claude Code가 제안한 최적화 적용:
@@ -554,7 +524,6 @@ Claude Code가 제안한 최적화 적용:
 **Claude Code: 결과 분석 및 문서화**
 
 ```markdown
-# 프롬프트
 최적화 전후 성능 비교:
 
 Before:
@@ -574,9 +543,11 @@ After:
 4. 향후 모니터링 방안
 ```
 
+---
+
 ## Part 4: 도구별 최적 사용 시나리오
 
-### 🎨 Cursor를 주도적으로 사용할 때
+### Cursor를 주도적으로 사용할 때
 
 #### 시나리오 1: UI 컴포넌트 빠르게 만들기
 
@@ -606,8 +577,7 @@ After:
 - RecentTrades.tsx
 - NewsWidget.tsx
 
-모든 컴포넌트를 한 번에 생성하고,
-기본 데이터로 미리보기 가능하게 해줘.
+모든 컴포넌트를 한 번에 생성하고, 기본 데이터로 미리보기 가능하게 해줘.
 ```
 
 **결과:**
@@ -661,6 +631,7 @@ After:
 ```
 
 **Cursor 작업:**
+
 1. 해당 라인으로 즉시 이동
 2. 문제 코드 하이라이트
 3. null 체크 추가
@@ -669,7 +640,7 @@ After:
 
 **시간:** 2-3분
 
-### 🧠 Claude Code를 주도적으로 사용할 때
+### Claude Code를 주도적으로 사용할 때
 
 #### 시나리오 1: 아키텍처 리뷰
 
@@ -681,8 +652,7 @@ After:
 **Claude Code 프롬프트:**
 
 ```markdown
-현재 시스템 아키텍처를 검토하고
-확장성 개선 방안을 제시해줘:
+현재 시스템 아키텍처를 검토하고 확장성 개선 방안을 제시해줘:
 
 현재 구조:
 - 모놀리식 Spring Boot 애플리케이션
@@ -707,108 +677,6 @@ After:
 4. 마이그레이션 전략
 5. 비용 추정
 6. 리스크 분석
-```
-
-**Claude Code 응답:**
-
-```markdown
-# 시스템 확장성 개선 로드맵
-
-## 1. 현재 아키텍처 분석
-
-### 병목 지점
-1. **데이터베이스 부하**
-   - 모든 읽기/쓰기가 단일 DB로 집중
-   - 인덱스 부족
-   - 커넥션 풀 부족
-
-2. **동기 처리**
-   - 이미지 처리가 요청 스레드 블로킹
-   - 외부 API 호출 대기 시간
-
-3. **상태 저장 서버**
-   - 세션 정보가 로컬 메모리
-   - 수평 확장 불가
-
-## 2. 3단계 개선 로드맵
-
-### Phase 1: 단기 (1-2개월) - 즉시 개선
-**목표:** 현재 시스템에서 최대 성능 끌어내기
-
-**작업:**
-1. 데이터베이스 최적화
-   ```sql
-   -- 주요 쿼리에 인덱스 추가
-   CREATE INDEX idx_stock_symbol ON stocks(symbol);
-   CREATE INDEX idx_portfolio_user ON portfolio(user_id, stock_id);
-   ```
-
-2. 캐싱 레이어 도입 (Redis)
-   ```java
-   @Cacheable(value = "stocks", key = "#symbol")
-   public Stock getStock(String symbol) {
-       // 자주 조회되는 데이터 캐싱
-   }
-   ```
-
-3. 비동기 처리 전환
-   ```java
-   @Async
-   public CompletableFuture<Void> processImage(MultipartFile file) {
-       // 이미지 처리를 비동기로
-   }
-   ```
-
-**예상 효과:**
-- 응답 시간: 5초 → 1.5초
-- 동시 접속: 100명 → 300명
-- 비용: $500 (Redis 서버)
-
-### Phase 2: 중기 (3-6개월) - 아키텍처 개선
-**목표:** 확장 가능한 구조로 전환
-
-**작업:**
-1. 읽기/쓰기 DB 분리 (Master-Slave)
-2. CDN 도입 (이미지, 정적 파일)
-3. 메시지 큐 도입 (RabbitMQ/Kafka)
-4. 외부 세션 저장소 (Redis)
-
-**아키텍처:**
-```
-[Client]
-   ↓
-[Load Balancer]
-   ↓
-[App Servers (3대)] ← [Redis Session]
-   ↓              ↓
-[Redis Cache]  [Message Queue]
-   ↓              ↓
-[Master DB]    [Worker Servers]
-   ↓
-[Slave DBs (2대)]
-```
-
-**예상 효과:**
-- 응답 시간: 1.5초 → 0.5초
-- 동시 접속: 300명 → 1000명
-- 비용: 추가 $2000/월
-
-### Phase 3: 장기 (6-12개월) - 마이크로서비스
-**목표:** 완전한 확장성과 가용성
-
-**작업:**
-1. 도메인별 서비스 분리
-   - User Service
-   - Stock Service
-   - Portfolio Service
-   - Notification Service
-
-2. API Gateway 도입
-3. 서비스 간 통신 (gRPC/REST)
-4. 분산 추적 (Jaeger)
-5. Kubernetes 배포
-
-[... 상세 계획 계속 ...]
 ```
 
 **왜 Claude Code인가?**
@@ -882,30 +750,28 @@ After:
 - 구체적인 수정 방안
 - 체계적인 문서화
 
+---
+
 ## Part 5: 협력 최적화 팁
 
 ### 팁 1: 컨텍스트 공유하기
 
-**문제:**
-Cursor에서 작업한 내용을 Claude Code에게 설명하기 번거로움
+**문제:** Cursor에서 작업한 내용을 Claude Code에게 설명하기 번거로움
 
 **해결책:**
 
-```markdown
-# Cursor에서 작업 후
+**Cursor에서 작업 후:**
 
 1. 주요 변경사항을 요약 요청
-   "지금까지의 변경사항을 요약해줘"
+   - "지금까지의 변경사항을 요약해줘"
 
 2. Claude Code에 전달할 컨텍스트 생성
-   "Claude Code로 코드 리뷰를 받으려고 해.
-    필요한 컨텍스트를 정리해줘:
-    - 변경된 파일 목록
-    - 주요 로직 설명
-    - 의도한 동작"
+   - "Claude Code로 코드 리뷰를 받으려고 해. 필요한 컨텍스트를 정리해줘"
+   - 변경된 파일 목록
+   - 주요 로직 설명
+   - 의도한 동작
 
 3. 생성된 컨텍스트를 Claude Code에 복사
-```
 
 ### 팁 2: 파일 기반 협력
 
@@ -914,60 +780,56 @@ Cursor에서 작업한 내용을 Claude Code에게 설명하기 번거로움
 ```
 project/
 ├── docs/
-│   ├── PRD.md              ← Claude Code 작성
-│   ├── TRD.md              ← Claude Code 작성
-│   ├── API_SPEC.md         ← Claude Code 작성
-│   └── REVIEW_REPORT.md    ← Claude Code 작성
+│   ├── PRD.md              (Claude Code 작성)
+│   ├── TRD.md              (Claude Code 작성)
+│   ├── API_SPEC.md         (Claude Code 작성)
+│   └── REVIEW_REPORT.md    (Claude Code 작성)
 ├── src/
-│   └── ...                 ← Cursor 구현
+│   └── ...                 (Cursor 구현)
 └── tests/
-    └── ...                 ← Cursor 작성, Claude Code 보완
+    └── ...                 (Cursor 작성, Claude Code 보완)
 ```
 
 **워크플로우:**
 
-1. Claude Code로 `docs/` 작성
-2. Cursor에서 `@docs/TRD.md` 참조하여 구현
+1. Claude Code로 docs/ 작성
+2. Cursor에서 @docs/TRD.md 참조하여 구현
 3. 구현 완료 후 Claude Code에게 리뷰 요청
-4. Claude Code가 `docs/REVIEW_REPORT.md` 작성
+4. Claude Code가 docs/REVIEW_REPORT.md 작성
 5. Cursor에서 리포트 참고하여 수정
 
 ### 팁 3: 체크리스트 활용
 
 **개발 단계별 체크리스트:**
 
-```markdown
-# 기능 개발 체크리스트
-
-## Phase 1: 설계 (Claude Code)
+**Phase 1: 설계 (Claude Code)**
 - [ ] PRD 작성
 - [ ] TRD 작성
 - [ ] API 명세 작성
 - [ ] 데이터 모델 설계
 - [ ] 컴포넌트 구조 설계
 
-## Phase 2: 구현 (Cursor)
+**Phase 2: 구현 (Cursor)**
 - [ ] 백엔드 API 구현
 - [ ] 프론트엔드 UI 구현
 - [ ] 기본 테스트 작성
 - [ ] 로컬에서 동작 확인
 
-## Phase 3: 검증 (Claude Code)
+**Phase 3: 검증 (Claude Code)**
 - [ ] 보안 리뷰
 - [ ] 성능 분석
 - [ ] 코드 품질 검토
 - [ ] 개선사항 문서화
 
-## Phase 4: 개선 (Cursor)
+**Phase 4: 개선 (Cursor)**
 - [ ] 지적사항 수정
 - [ ] 테스트 보완
 - [ ] 문서 업데이트
 
-## Phase 5: 완료 (Claude Code)
+**Phase 5: 완료 (Claude Code)**
 - [ ] 최종 검증
 - [ ] README 업데이트
 - [ ] 릴리즈 노트 작성
-```
 
 ### 팁 4: 버전 관리 전략
 
@@ -999,6 +861,8 @@ refactor: Apply security improvements from code review
 perf: Optimize queries based on performance analysis
 ```
 
+---
+
 ## Part 6: 실전 프로젝트 전체 플로우
 
 ### 완전한 기능 개발 예시: 주식 알림 시스템
@@ -1007,9 +871,9 @@ perf: Optimize queries based on performance analysis
 
 **Day 1-2: 요구사항 분석**
 
-```markdown
-# Claude Code 프롬프트
+Claude Code 프롬프트:
 
+```markdown
 주식 가격 알림 시스템을 만들려고 해:
 
 기능:
@@ -1033,16 +897,14 @@ perf: Optimize queries based on performance analysis
 ```
 
 **산출물:**
-- `docs/ALERT_SYSTEM_PRD.md`
-- `docs/ALERT_SYSTEM_ARCHITECTURE.md`
-- `docs/ALERT_SYSTEM_API.md`
-- `docs/database/alert_schema.sql`
+- docs/ALERT_SYSTEM_PRD.md
+- docs/ALERT_SYSTEM_ARCHITECTURE.md
+- docs/ALERT_SYSTEM_API.md
+- docs/database/alert_schema.sql
 
 **Day 3-4: 기술 검증**
 
 ```markdown
-# Claude Code 프롬프트
-
 알림 시스템의 핵심 기술 결정을 검증해줘:
 
 옵션 1: WebSocket + Server-Sent Events
@@ -1061,9 +923,9 @@ perf: Optimize queries based on performance analysis
 
 **Day 1-3: 기본 기능 구현**
 
-```
-# Cursor Composer
+Cursor Composer:
 
+```
 @docs/ALERT_SYSTEM_API.md @database/alert_schema.sql
 
 알림 시스템의 기본 기능을 구현해줘:
@@ -1078,15 +940,12 @@ perf: Optimize queries based on performance analysis
 2. 알림 목록
 3. 알림 히스토리
 
-WebSocket은 나중에 추가하고,
-일단 기본 HTTP API로 동작하게 해줘.
+WebSocket은 나중에 추가하고, 일단 기본 HTTP API로 동작하게 해줘.
 ```
 
 **Day 4-5: 로컬 테스트**
 
 ```
-# Cursor Chat
-
 @AlertService.java
 @AlertController.java
 
@@ -1105,8 +964,6 @@ MockMvc로 통합 테스트 작성해줘.
 **Day 1-2: 아키텍처 리뷰**
 
 ```markdown
-# Claude Code 프롬프트
-
 프로토타입 코드를 리뷰해줘:
 
 [전체 코드 첨부]
@@ -1133,8 +990,6 @@ MockMvc로 통합 테스트 작성해줘.
 **Day 3-5: 개선 계획 수립**
 
 ```markdown
-# Claude Code 프롬프트
-
 리뷰 결과를 바탕으로 개선 계획을 수립해줘:
 
 발견된 문제:
@@ -1156,8 +1011,6 @@ MockMvc로 통합 테스트 작성해줘.
 **실시간 처리 전환 (Cursor):**
 
 ```
-# Cursor Composer
-
 @docs/IMPROVEMENT_PLAN.md
 
 계획서의 Phase 1을 구현해줘:
@@ -1167,15 +1020,12 @@ MockMvc로 통합 테스트 작성해줘.
 3. 가격 변동 이벤트 스트리밍
 4. 프론트엔드 WebSocket 클라이언트
 
-기존 폴링 방식은 fallback으로 유지하면서
-WebSocket을 주 방식으로 전환해줘.
+기존 폴링 방식은 fallback으로 유지하면서 WebSocket을 주 방식으로 전환해줘.
 ```
 
 **성능 검증 (Claude Code):**
 
 ```markdown
-# Claude Code 프롬프트
-
 WebSocket 구현을 검증해줘:
 
 [WebSocket 관련 코드]
@@ -1191,8 +1041,7 @@ WebSocket 구현을 검증해줘:
 **최적화 적용 (Cursor):**
 
 ```
-Claude Code의 피드백을 반영해서
-WebSocket 연결 관리를 개선해줘:
+Claude Code의 피드백을 반영해서 WebSocket 연결 관리를 개선해줘:
 
 1. 연결 풀 관리
 2. 하트비트 메커니즘
@@ -1200,41 +1049,34 @@ WebSocket 연결 관리를 개선해줘:
 4. 에러 복구
 ```
 
+---
+
 ## Part 7: 효율성 극대화 전략
 
 ### 전략 1: 동시 작업 패턴
 
 **시나리오: 두 개의 관련 기능 동시 개발**
 
-```
-┌─────────────────────┐      ┌─────────────────────┐
-│  Cursor Window 1    │      │  Claude Code        │
-│  (기능 A 구현)       │      │  (기능 B 설계)       │
-└──────────┬──────────┘      └──────────┬──────────┘
-           │                            │
-           ↓                            ↓
-    기능 A 구현 중              기능 B PRD 작성
-           │                            │
-           ↓                            ↓
-    기능 A 완료                  기능 B 설계 완료
-           │                            │
-           └────────────┬───────────────┘
-                        ↓
-            기능 A → Claude Code 리뷰
-            기능 B → Cursor 구현
-```
+왼쪽 화면: Cursor (기능 A 구현)
+오른쪽 화면: Claude Code (기능 B 설계)
+
+**작업 흐름:**
+
+1. Cursor로 기능 A 구현 중
+2. 동시에 Claude Code로 기능 B PRD 작성
+3. 기능 A 완료 → Claude Code 리뷰
+4. 기능 B 설계 완료 → Cursor 구현
 
 **효과:**
 - 대기 시간 제로
 - 지속적인 생산성
 - 병렬 작업으로 속도 2배
 
-### 전략 2: 핫키 및 워크스페이스 설정
+### 전략 2: 워크스페이스 설정
 
-**Cursor 설정:**
+**Cursor 설정 (.cursor/settings.json):**
 
 ```json
-// .cursor/settings.json
 {
   "cursor.chat.historySize": 100,
   "cursor.composer.autoSave": true,
@@ -1244,24 +1086,16 @@ WebSocket 연결 관리를 개선해줘:
 
 **워크스페이스 레이아웃:**
 
-```
-┌─────────────────┬─────────────────┐
-│                 │                 │
-│  Cursor IDE     │  Claude Code    │
-│  (왼쪽 50%)      │  (브라우저)      │
-│                 │  (오른쪽 50%)    │
-│                 │                 │
-└─────────────────┴─────────────────┘
-```
+- 왼쪽 50%: Cursor IDE
+- 오른쪽 50%: Claude Code (브라우저)
 
 ### 전략 3: 템플릿 라이브러리
 
 **Cursor용 프롬프트 템플릿:**
 
 ```
-# 템플릿 1: 컴포넌트 생성
-@component-template.md 참고해서
-{컴포넌트명}을 만들어줘:
+템플릿 1: 컴포넌트 생성
+@component-template.md 참고해서 {컴포넌트명}을 만들어줘:
 - Props 타입 정의
 - 상태 관리
 - 이벤트 핸들러
@@ -1271,9 +1105,8 @@ WebSocket 연결 관리를 개선해줘:
 **Claude Code용 프롬프트 템플릿:**
 
 ```markdown
-# 템플릿 2: 코드 리뷰
-@code-review-template.md 형식으로
-다음 코드를 리뷰해줘:
+템플릿 2: 코드 리뷰
+@code-review-template.md 형식으로 다음 코드를 리뷰해줘:
 
 [코드]
 
@@ -1287,12 +1120,14 @@ WebSocket 연결 관리를 개선해줘:
 ### 전략 4: 피드백 루프 최소화
 
 **Before (느림):**
+
 ```
 Cursor 구현 → 복사 → Claude Code 리뷰 → 
 복사 → Cursor 수정 → 복사 → Claude Code 검증
 ```
 
 **After (빠름):**
+
 ```
 1. Cursor로 큰 덩어리 구현
 2. 한 번에 Claude Code로 전달
@@ -1301,30 +1136,32 @@ Cursor 구현 → 복사 → Claude Code 리뷰 →
 5. 최종 검증만 Claude Code
 ```
 
+---
+
 ## 결론: 효과적인 협력의 핵심
 
 ### 핵심 원칙
 
-1. **명확한 역할 분담**
-   - Cursor = 빠른 실행
-   - Claude Code = 깊은 사고
+**1. 명확한 역할 분담**
+- Cursor = 빠른 실행
+- Claude Code = 깊은 사고
 
-2. **적재적소 활용**
-   - 급할 때 Cursor
-   - 중요할 때 Claude Code
+**2. 적재적소 활용**
+- 급할 때 Cursor
+- 중요할 때 Claude Code
 
-3. **컨텍스트 공유**
-   - 문서로 연결
-   - 명확한 인수인계
+**3. 컨텍스트 공유**
+- 문서로 연결
+- 명확한 인수인계
 
-4. **반복 최소화**
-   - 큰 단위로 작업
-   - 일괄 처리
+**4. 반복 최소화**
+- 큰 단위로 작업
+- 일괄 처리
 
-5. **지속적 개선**
-   - 협력 패턴 문서화
-   - 템플릿 누적
-   - 프로세스 최적화
+**5. 지속적 개선**
+- 협력 패턴 문서화
+- 템플릿 누적
+- 프로세스 최적화
 
 ### 기대 효과
 
@@ -1343,46 +1180,42 @@ Cursor 구현 → 복사 → Claude Code 리뷰 →
 - 코드 리뷰 스트레스 감소
 - 학습 기회 증가
 
-## 부록: Quick Reference
+---
+
+## Quick Reference
 
 ### Cursor 주도 작업
 
-```
-✅ UI 컴포넌트 개발
-✅ API 엔드포인트 구현
-✅ 빠른 버그 수정
-✅ 코드 리팩토링
-✅ 테스트 코드 작성
-✅ 반복적인 CRUD 로직
-```
+- UI 컴포넌트 개발
+- API 엔드포인트 구현
+- 빠른 버그 수정
+- 코드 리팩토링
+- 테스트 코드 작성
+- 반복적인 CRUD 로직
 
 ### Claude Code 주도 작업
 
-```
-✅ 아키텍처 설계
-✅ 보안 감사
-✅ 성능 분석
-✅ 복잡한 알고리즘
-✅ 문서 작성
-✅ 코드 리뷰
-✅ 장기 전략 수립
-```
+- 아키텍처 설계
+- 보안 감사
+- 성능 분석
+- 복잡한 알고리즘
+- 문서 작성
+- 코드 리뷰
+- 장기 전략 수립
 
 ### 협력 필요 작업
 
-```
-🤝 신규 기능 개발
-🤝 대규모 리팩토링
-🤝 성능 최적화
-🤝 보안 강화
-🤝 기술 부채 해소
-```
+- 신규 기능 개발
+- 대규모 리팩토링
+- 성능 최적화
+- 보안 강화
+- 기술 부채 해소
 
 ---
 
-**문서 버전:** 1.0
-**작성일:** 2025-12-27
-**대상:** Cursor와 Claude Code를 함께 사용하는 개발자
+**문서 버전:** 1.0  
+**작성일:** 2025-12-27  
+**대상:** Cursor와 Claude Code를 함께 사용하는 개발자  
 **라이선스:** CC BY-SA 4.0
 
-이 가이드가 여러분의 AI 협력 개발에 도움이 되기를 바랍니다! 🚀
+이 가이드가 여러분의 AI 협력 개발에 도움이 되기를 바랍니다!
