@@ -1,7 +1,7 @@
 <!--
 @date: 2025-12-28 10:20:00 +0900
 @categories: AI, Vibe Coding, Guide
-@tags: AI, Developer, vibe-coding, Guide, Claude.write
+@tags: AI, Developer, vibe-coding, claude-code, Guide, Claude.write
 -->
 
 # Continuous Agentic Development 실전 개발자 가이드 [#](https://claude.ai/public/artifacts/73de0cda-77f6-419a-95da-a52309b30d44)
