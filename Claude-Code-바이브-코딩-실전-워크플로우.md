@@ -4,7 +4,7 @@
 @tags: AI, Developer, vibe-coding, claude-code, Guide, Claude.write
 -->
 
-# Claude Code 바이브 코딩 실전 워크플로우 
+# Claude Code 바이브 코딩 실전 워크플로우 [#](https://claude.ai/public/artifacts/1c151e45-fe18-45cd-812e-e12ce2aee238)
 ## Cursor 스타일 개발 프로세스와 Claude Code의 통합
 
 ### 들어가며
