@@ -1,3 +1,9 @@
+<!--
+@date: 2025-12-28 10:40:00
+@categories: AI, Vibe Coding
+@tags: AI, vibe-coding, Retrospective, Claude.write
+-->
+
 # 📝 DevLog 프로젝트 회고
 
 > DevLog 프로젝트 개발 과정 동안 배운 점, 성과, 개선 사항을 정리한 회고 문서입니다.
