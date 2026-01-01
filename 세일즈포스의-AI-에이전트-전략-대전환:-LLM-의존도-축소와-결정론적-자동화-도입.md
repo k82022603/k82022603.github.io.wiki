@@ -1,6 +1,6 @@
 <!--
 @date: 2025-12-25 10:00:00
-@categories: AI, Strategy
+@categories: AI, Material
 @tags: AI, Salesforce, Material, Claude.write
 -->
 
