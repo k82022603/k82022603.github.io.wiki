@@ -775,6 +775,7 @@ Agent Graph는 엔터프라이즈 AI의 미래를 보여준다. 그것은 "AI가
 이것이 Salesforce Agent Graph가 제시하는 비전이다. 그리고 이 비전은 이미 현실이 되고 있다.
 
 ---
+**관련 기사**: [세일즈포스, 에이전트 정확도 높이기 위해 LLM 의존도 축소](https://www.aitimes.com/news/articleView.html?idxno=205083)
 
 **참고 문헌 및 출처**
 
