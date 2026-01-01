@@ -6,6 +6,8 @@
 
 # 📝 DevLog 프로젝트 회고
 
+[DevLog GitHub](https://github.com/k82022603/DevLog)
+
 > DevLog 프로젝트 개발 과정 동안 배운 점, 성과, 개선 사항을 정리한 회고 문서입니다.
 
 **작성일**: 2025-12-31
