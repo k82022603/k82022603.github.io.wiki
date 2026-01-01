@@ -7,8 +7,6 @@
 
 # 세일즈포스 하이브리드 추론 아키텍처: Atlas Reasoning Engine과 Agent Graph 심층 분석 [#](https://claude.ai/public/artifacts/eba1419f-e8ba-48ad-8264-8df02a28ac78)
 
-![salesforce_hybrid_reasoning_architecture](https://raw.githubusercontent.com/k82022603/k82022603.github.io/refs/heads/main/assets/img/salesforce_hybrid_reasoning_architecture.svg?raw=true)
-
 ![salesforce_hybrid_reasoning_architecture](https://github.com/k82022603/k82022603.github.io/blob/main/assets/img/salesforce_hybrid_reasoning_architecture.png?raw=true)
 
 
