@@ -1,5 +1,5 @@
 <!--
-@date: 2025-12-25 10:20:00
+@date: 2025-12-27 09:10:00
 @categories: AI, Material
 @tags: AI, AndrejKarpathy, skill-issue, llm-council, Claude.write
 -->
