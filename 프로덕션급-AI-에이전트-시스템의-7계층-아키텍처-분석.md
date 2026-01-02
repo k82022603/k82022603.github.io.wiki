@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-02 14:18:00
 @categories: AI, Architecture
-@tags: AI, Material, ai-agent, Medium, Claude.write
+@tags: AI, Material, ai-agent-architecture, Medium, Claude.write
 -->
 
 # 프로덕션급 AI 에이전트 시스템의 7계층 아키텍처 분석
