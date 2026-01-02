@@ -1,6 +1,6 @@
 <!--
 @date: 2026-01-02 20:00:00
-@categories: AI, Guide
+@categories: AI, Vibe Coding
 @tags: AI, vibe-coding, claude-code, ai-agent-architecture, Claude.write
 -->
 
