@@ -975,4 +975,4 @@ Provide a prioritized list with file:line references.
 **최종 업데이트**: 2026-01-02  
 **작성자**: AI 개발 가이드 팀
 
-**다음 읽을 문서**: [7계층 아키텍처 상세 분석](./production-grade-agentic-ai-system-7-layers-analysis-2026.md)
+**함께 읽을 문서**: [7계층 아키텍처 상세 분석](https://k82022603.github.io/posts/%ED%94%84%EB%A1%9C%EB%8D%95%EC%85%98%EA%B8%89-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%9D%98-7%EA%B3%84%EC%B8%B5-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EB%B6%84%EC%84%9D/)
