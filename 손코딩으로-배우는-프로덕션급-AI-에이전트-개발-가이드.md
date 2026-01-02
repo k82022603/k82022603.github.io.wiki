@@ -4,7 +4,7 @@
 @tags: AI, vibe-coding, claude-code, ai-agent-architecture, Claude.write
 -->
 
-# 손코딩으로 배우는 프로덕션급 AI 에이전트 개발 가이드
+# 손코딩으로 배우는 프로덕션급 AI 에이전트 개발 가이드 [#](https://claude.ai/public/artifacts/025215ee-1deb-4a2e-8c77-589c0dcd58fa)
 
 > **코드 한 줄 한 줄 직접 타이핑하며 배우는 7계층 아키텍처**  
 > Windows 환경에서 처음부터 배포까지 완벽 가이드 (Claude Code는 **프로젝트 초기화** 사용)
