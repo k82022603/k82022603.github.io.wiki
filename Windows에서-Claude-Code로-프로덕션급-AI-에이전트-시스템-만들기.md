@@ -4,7 +4,7 @@
 @tags: AI, vibe-coding, claude-code, ai-agent-architecture, Claude.write
 -->
 
-# Windows에서 Claude Code로 프로덕션급 AI 에이전트 시스템 만들기
+# Windows에서 Claude Code로 프로덕션급 AI 에이전트 시스템 만들기 [#](https://claude.ai/public/artifacts/fc32a932-4bf5-44d5-952c-f94551da21b9)
 
 > **실제 바이브 코딩 세션 기록: 0에서 배포까지**  
 > 4시간 만에 7계층 아키텍처 완성하는 실전 가이드
