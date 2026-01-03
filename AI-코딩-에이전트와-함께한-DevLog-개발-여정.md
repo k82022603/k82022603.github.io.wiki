@@ -4,9 +4,9 @@
 @tags: AI, coding-agents, vibe-coding,, Developer, Guide, Claude.write
 -->
 
-# AI 코딩 에이전트와 함께한 DevLog 개발 여정 [#](https://claude.ai/public/artifacts/507b56c5-79c2-4f55-8c0b-0179f4ee5848)
+# AI 코딩 에이전트와 함께한 DevLog 개발 여정 
 
->**풀스택 애플리케이션을 4가지 AI 도구로 구축하는 실전 이야기**
+> **풀스택 애플리케이션을 4가지 AI 도구로 구축하는 실전 이야기**
 
 ## 들어가며: 새로운 시대의 개발자
 
