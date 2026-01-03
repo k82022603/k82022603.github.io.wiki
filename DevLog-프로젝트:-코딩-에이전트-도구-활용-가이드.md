@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-03 22:00:00 +0900
 @categories: AI, Vibe Coding
-@tags: AI, coding-agents, vibe-coding,, Developer, Guide, Claude.write
+@tags: AI, coding-agents, vibe-coding, Developer, Guide, Claude.write
 @mermaid: true
 -->
 
