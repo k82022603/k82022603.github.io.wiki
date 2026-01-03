@@ -4,7 +4,7 @@
 @tags: AI, Model, MiMo, DeepSeek, 뤄푸리, LuoFuli, 罗福莉, Claude.write
 -->
 
-# 뤄푸리(Luo Fuli, 罗福莉): 중국 AI의 아키텍트
+# 뤄푸리(Luo Fuli, 罗福莉): 중국 AI의 아키텍트 [#](https://claude.ai/public/artifacts/ff937cdf-114d-41ab-bed3-3aba5d864a79)
 ## 효율성으로 하드웨어 제약을 극복한 "95허우" 천재 개발자의 궤적
 
 ---
