@@ -78,7 +78,7 @@ Boris는 반복적으로 수행하는 모든 내부 루프 워크플로우를 sl
 
 Commands는 Git 저장소의 `.claude/commands/` 디렉토리에 체크인되어 팀 전체가 공유합니다. 예를 들어, Boris와 그의 팀은 `/commit-push-pr`이라는 slash command를 매일 사용합니다. 이 명령어는 커밋 메시지를 생성하고, 코드를 푸시하고, Pull Request를 생성하는 전체 프로세스를 자동화합니다.
 
-특히 주목할 만한 기법은 inline bash의 활용입니다. 공식 문서 [Slash Commands](https://code.claude.com/docs/en/slash-commands#bash-command-execution)에 설명된 대로, slash command 내에서 bash 명령을 사전 실행하여 필요한 정보를 미리 계산할 수 있습니다. 예를 들어, `git status`를 미리 실행하여 변경된 파일 목록을 확인하고, 이 정보를 프롬프트에 포함시킵니다. 이렇게 하면 Claude가 정보를 얻기 위해 별도의 도구 호출을 하지 않아도 되므로, 전체 실행 속도가 크게 향상됩니다.
+특히 주목할 만한 기법은 inline bash의 활용입니다. 공식 문서 [Slash Commands](https://code.claude.com/docs/ko/slash-commands#bash-command-execution)에 설명된 대로, slash command 내에서 bash 명령을 사전 실행하여 필요한 정보를 미리 계산할 수 있습니다. 예를 들어, `git status`를 미리 실행하여 변경된 파일 목록을 확인하고, 이 정보를 프롬프트에 포함시킵니다. 이렇게 하면 Claude가 정보를 얻기 위해 별도의 도구 호출을 하지 않아도 되므로, 전체 실행 속도가 크게 향상됩니다.
 
 Subagents는 또 다른 수준의 자동화를 제공합니다. Boris는 정기적으로 사용하는 여러 subagents를 유지하는데, 예를 들어 `code-simplifier`는 Claude가 작업을 완료한 후 코드를 단순화하고, `verify-app`은 Claude Code를 end-to-end로 테스트하는 상세한 지침을 포함합니다.
 
@@ -138,7 +138,7 @@ Boris의 마지막이자 가장 중요한 팁은 "Claude에게 작업을 검증�
 
 Claude가 claude.ai/code에 배포할 모든 변경사항을 Chrome extension을 사용하여 테스트합니다. Claude는 브라우저를 열고, 실제 UI를 조작하고, 변경사항이 올바르게 작동하는지 확인합니다. 만약 문제가 발견되면, 코드를 수정하고 다시 테스트하는 과정을 반복합니다. 이 피드백 루프는 코드가 실제로 작동할 때까지 계속됩니다.
 
-공식 문서 [Chrome Extension](https://code.claude.com/docs/ko/chrome)에 따르면, Chrome extension 통합은 Claude가 웹 애플리케이션을 엔드투엔드로 테스트할 수 있게 합니다. 이는 단위 테스트나 통합 테스트를 넘어, 실제 사용자 경험을 검증하는 수준입니다.
+공식 문서 [Chrome Extension](https://code.claude.com/docs/en/chrome)에 따르면, Chrome extension 통합은 Claude가 웹 애플리케이션을 엔드투엔드로 테스트할 수 있게 합니다. 이는 단위 테스트나 통합 테스트를 넘어, 실제 사용자 경험을 검증하는 수준입니다.
 
 이 원칙의 핵심은 "폐쇄 루프 시스템(closed-loop system)"을 만드는 것입니다. 전통적인 개발에서는 개발자가 코드를 작성하고, 실행하고, 결과를 보고, 필요시 수정하는 피드백 루프를 직접 운영합니다. AI 기반 개발에서도 동일한 루프가 필요하지만, 이제는 AI가 자체적으로 이 루프를 운영할 수 있습니다.
 
