@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-03 22:30:00 +0900
 @categories: AI, Vibe Coding
-@tags: AI, coding-agents, vibe-coding,, Developer, Guide, Claude.write
+@tags: AI, coding-agents, vibe-coding, Developer, Guide, Claude.write
 -->
 
 # AI 코딩 에이전트와 함께한 DevLog 개발 여정 [#](https://claude.ai/public/artifacts/507b56c5-79c2-4f55-8c0b-0179f4ee5848)
