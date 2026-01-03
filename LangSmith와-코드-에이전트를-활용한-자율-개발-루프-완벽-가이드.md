@@ -8,9 +8,6 @@
 
 [The agent development loop with LangSmith + Claude Code / Deepagents](https://youtu.be/zpgFl4N4DIc)
 
-[langsmith-fetch](https://github.com/langchain-ai/langsmith-fetch)
-
-
 ## 개요
 
 현대 AI 에이전트 개발에서 가장 혁신적인 변화 중 하나는 에이전트가 스스로 자신의 실행 결과를 분석하고 개선하는 '자율 개발 루프(Agentic Development Loop)' 패턴입니다. 이 가이드는 LangSmith의 트레이싱 기능과 Claude Code 또는 Deepagents 같은 코드 에이전트를 결합하여, 에이전트가 스스로 반성하고 수정하는 개발 환경을 구축하는 방법을 상세히 설명합니다.
