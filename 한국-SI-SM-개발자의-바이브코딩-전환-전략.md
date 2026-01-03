@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-03 23:00:00 +0900
 @categories: AI, Material
-@tags: AI, vibe-coding,, Developer, Claude.write
+@tags: AI, vibe-coding, Developer, Claude.write
 -->
 
 # 한국 SI/SM 개발자의 바이브코딩 전환 전략 [#](https://claude.ai/public/artifacts/e6d8a23c-3687-459f-8f35-495ab048dc57)
