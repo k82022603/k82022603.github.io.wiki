@@ -1,7 +1,7 @@
 <!--
 @date: 2025-12-18 09:00:00 +0900
 @categories: AI, Model
-@tags: AI, Model, LLM, open-source-model, MiMo, Xiaomi, Claude.write
+@tags: AI, Model, LLM, open-source-model, MiMo, Xiaomi, 뤄푸리, LuoFuli, 罗福莉, Claude.write
 -->
 
 
