@@ -5,7 +5,7 @@
 mermaid: true
 -->
 
-# Claude Code Subagents 완벽 가이드 [#](https://claude.ai/public/artifacts/80a970ed-508f-4b9f-a983-54f9f263b682)
+# Claude Code Subagents 완벽 가이드
 
 > **17가지 전문 AI 개발 에이전트로 나만의 개발팀 구축하기**  
 > From 일반 AI 코딩 도우미 to 전문화된 개발 조직
