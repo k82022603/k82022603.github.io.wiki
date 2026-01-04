@@ -16,7 +16,8 @@
 - [Part 3: 도구별 완전 활용법](#part-3-도구별-완전-활용법)
 - [Part 4: 슬래시 커맨드 라이브러리](#part-4-슬래시-커맨드-라이브러리)
 - [Part 5: 실전 시나리오](#part-5-실전-시나리오)
-- [부록: 커맨드 템플릿 모음](#부록-커맨드-템플릿-모음)
+- [부록 1: 커맨드 템플릿 모음](#부록-1-커맨드-템플릿-모음)
+- [부록 2: 슬래시 커맨드 고급 활용](#부록-2-슬래시-커맨드-고급-활용)
 
 ---
 
@@ -3882,7 +3883,7 @@ gh pr review 789 --approve --body "
 
 ---
 
-## 부록: 커맨드 템플릿 모음
+## 부록 1: 커맨드 템플릿 모음
 
 ### 템플릿 파일 일괄 설치
 
@@ -3981,6 +3982,379 @@ curl -f https://staging-api.example.com/health
 ```
 EOF
 ````
+
+---
+
+## 부록 2: 슬래시 커맨드 고급 활용
+
+## 🎯 슬래시 커맨드란?
+
+**Claude Code에서 사용하는 사용자 정의 단축 명령어**입니다.
+
+### 기본 개념
+
+```bash
+# Claude Code 실행
+claude
+
+# 슬래시 커맨드 사용
+> /commit           # Git 커밋 자동화
+> /pr              # PR 생성 자동화
+> /devlog          # 개발 일지 작성
+> /test            # 테스트 자동 생성
+```
+
+## 📁 어떻게 작동하나?
+
+### 1. 커맨드 파일 생성
+
+```bash
+# 위치: ~/.claude/commands/devlog.md
+mkdir -p ~/.claude/commands
+
+cat > ~/.claude/commands/devlog.md <<'EOF'
+---
+description: "오늘 작업 내용을 정리해서 개발 일지 작성"
+---
+
+# Development Log Generator
+
+## 실행 로직
+
+```bash
+#!/bin/bash
+
+# 오늘 커밋 수집
+TODAY_COMMITS=$(git log --since="today 00:00" --oneline)
+
+# AI에게 일지 작성 요청
+claude <<PROMPT
+다음 커밋들로 개발 일지를 작성해줘:
+
+$TODAY_COMMITS
+
+형식:
+# 개발 일지 - $(date +%Y-%m-%d)
+
+## 주요 작업
+- 
+
+## 배운 점
+- 
+
+## 내일 할 일
+- 
+PROMPT
+```
+EOF
+```
+
+### 2. 사용
+
+```bash
+claude
+> /devlog
+
+# 실행 결과:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 개발 일지 - 2026-01-04
+
+## 주요 작업
+- 사용자 프로필 API 구현 (3개 커밋)
+- 결제 시스템 Stripe 연동 시작
+
+## 배운 점
+- FastAPI의 BackgroundTasks 활용법
+- Stripe webhook signature 검증 방법
+
+## 내일 할 일
+- Webhook 검증 완료
+- 환불 API 구현
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💾 저장: .devlog/2026-01-04.md
+```
+
+## 💡 왜 "고급 활용"인가?
+
+### 기본 활용 vs 고급 활용
+
+**기본 활용** (단순 명령어):
+```bash
+> /commit    # 그냥 커밋만
+> /test      # 그냥 테스트만
+```
+
+**고급 활용** (자동화 + AI + 통합):
+```bash
+> /devlog
+# → Git 로그 분석
+# → AI가 일지 작성
+# → 파일 저장
+# → Slack 알림
+# → 통계 업데이트
+```
+
+## 🔥 실전 예시들
+
+### 1. 간단한 커맨드 (기본)
+
+```bash
+# ~/.claude/commands/hello.md
+---
+description: "인사"
+---
+
+안녕하세요! 😊
+```
+
+```bash
+> /hello
+안녕하세요! 😊
+```
+
+### 2. 복잡한 커맨드 (고급)
+
+```bash
+# ~/.claude/commands/deploy.md
+---
+description: "Staging 환경에 배포하고 Slack 알림"
+---
+
+```bash
+#!/bin/bash
+
+echo "🚀 배포 시작..."
+
+# 1. 테스트 실행
+pytest || exit 1
+
+# 2. Docker 빌드
+docker build -t app:$VERSION .
+
+# 3. ECR 푸시
+docker push ecr.../app:$VERSION
+
+# 4. ECS 배포
+aws ecs update-service ...
+
+# 5. 헬스 체크
+curl -f https://staging.api.com/health
+
+# 6. Slack 알림
+slack send "#deployments" "
+✅ Staging 배포 완료
+버전: $VERSION
+커밋: $(git log -1 --oneline)
+"
+
+echo "✅ 배포 완료!"
+```
+```
+
+```bash
+> /deploy
+
+🚀 배포 시작...
+✅ 테스트 통과 (23/23)
+✅ Docker 빌드 완료
+✅ ECR 푸시 완료
+✅ ECS 업데이트 완료
+✅ 헬스 체크 통과
+✅ Slack 알림 발송
+✅ 배포 완료!
+```
+
+### 3. AI 통합 커맨드 (최고급)
+
+```bash
+# ~/.claude/commands/refactor.md
+---
+description: "AI가 코드 스멜 찾고 자동 리팩토링"
+---
+
+```bash
+#!/bin/bash
+
+# 1. AI가 코드 스멜 감지
+ISSUES=$(claude "
+다음 파일에서 개선할 점 찾아줘:
+$(cat src/services/user.py)
+
+찾을 것:
+- Long functions (50줄 이상)
+- Duplicate code
+- Complex logic (복잡도 10 이상)
+
+JSON 형식으로 출력
+")
+
+# 2. AI가 리팩토링
+claude "
+다음 이슈들을 수정해줘:
+$ISSUES
+
+파일: src/services/user.py
+
+요구사항:
+- 기능 변경 없이
+- 테스트 가능하게
+- 주석 추가
+"
+
+# 3. 자동 테스트
+pytest src/tests/test_user.py
+
+# 4. 커밋
+claude > /commit
+```
+
+## 🎨 실제 활용 시나리오
+
+### 시나리오: 매일 퇴근 전 루틴
+
+```bash
+# ~/.claude/commands/eod.md (End Of Day)
+---
+description: "퇴근 전 체크리스트 자동 실행"
+---
+
+```bash
+#!/bin/bash
+
+echo "🏁 퇴근 전 체크리스트"
+
+# 1. 개발 일지 작성
+claude > /devlog
+
+# 2. 커밋 안 한 것 확인
+if ! git diff-index --quiet HEAD --; then
+    echo "⚠️  커밋 안 한 변경사항 있음"
+    git status -s
+    
+    read -p "커밋하시겠습니까? (y/n): " answer
+    if [ "$answer" = "y" ]; then
+        claude > /commit
+    fi
+fi
+
+# 3. PR 대기 중인 것 확인
+OPEN_PRS=$(gh pr list --author @me --state open)
+if [ -n "$OPEN_PRS" ]; then
+    echo "📋 대기 중인 PR:"
+    echo "$OPEN_PRS"
+fi
+
+# 4. 내일 할 일 정리
+echo ""
+echo "📝 내일 할 일을 입력하세요 (Ctrl+D로 완료):"
+TODO=$(cat)
+
+# 5. Notion에 저장
+notion-cli create "TODO $(date +%Y-%m-%d)" "$TODO"
+
+# 6. Slack 상태 업데이트
+slack status "🏠 퇴근 - 내일 $TODO"
+
+echo "✅ 모든 체크 완료! 수고하셨습니다 👋"
+```
+
+**사용**:
+```bash
+claude
+> /eod
+
+🏁 퇴근 전 체크리스트
+
+📅 개발 일지 작성...
+✅ .devlog/2026-01-04.md 저장
+
+⚠️  커밋 안 한 변경사항 있음
+M  src/api/users.py
+커밋하시겠습니까? (y/n): y
+
+📝 커밋 생성...
+✅ feat(api): add user profile endpoint
+
+📋 대기 중인 PR:
+#123  feat: JWT refresh token  (리뷰 대기 중)
+
+📝 내일 할 일을 입력하세요:
+- PR #123 리뷰 반영
+- 환불 API 구현
+^D
+
+✅ Notion 저장 완료
+✅ Slack 상태 업데이트
+✅ 모든 체크 완료! 수고하셨습니다 👋
+```
+
+## 🚀 "고급"의 의미
+
+### Level 1: 단순 텍스트
+```bash
+> /hello
+"안녕하세요"
+```
+
+### Level 2: 스크립트 실행
+```bash
+> /test
+pytest 실행
+```
+
+### Level 3: AI + 자동화
+```bash
+> /commit
+Git 분석 → AI가 커밋 메시지 생성 → 자동 커밋
+```
+
+### Level 4: 통합 워크플로우 (고급!)
+```bash
+> /eod
+일지 작성 → 커밋 체크 → PR 확인 → TODO 정리 → Slack 알림
+```
+
+### Level 5: 팀 전체 자동화 (최고급!)
+```bash
+> /release
+버전 업데이트 → 체인지로그 생성 → 테스트 → 빌드 → 배포 → 
+릴리스 노트 → Slack/Email 알림 → 문서 업데이트
+```
+
+## 💼 실무 활용 예시
+
+```bash
+# 아침 출근
+> /standup          # 어제-오늘-이슈 정리
+
+# 개발 중
+> /commit           # 논리적 단위로 자동 커밋
+> /test            # 테스트 자동 생성
+
+# PR 전
+> /review          # Codex 자동 리뷰
+
+# 배포
+> /deploy staging  # Staging 배포
+> /deploy prod     # Production 배포
+
+# 퇴근
+> /eod             # 체크리스트 실행
+```
+
+## 결론
+
+**"슬래시 커맨드 고급 활용"** = **반복 작업을 AI + 자동화로 한 방에 처리하는 나만의 도구 만들기**
+
+단순히 명령어 하나 실행으로:
+- ✅ 여러 도구 연계 (Git + AI + Slack + Notion)
+- ✅ 복잡한 로직 자동화
+- ✅ 일관된 품질 유지
+- ✅ 시간 절약 (5분 작업 → 10초)
+
+직접 만들어서 팀과 공유하면 **생산성이 폭발**합니다! 🚀
+
 
 ---
 
