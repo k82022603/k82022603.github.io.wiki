@@ -26,7 +26,7 @@
 
 현대 AI 코딩 도구는 각자 강점이 다릅니다. 마치 요리사가 상황에 따라 다른 칼을 쓰듯, 개발자도 작업에 맞는 도구를 선택해야 합니다.
 
-#### Claude Code - 전략가 (The Strategist)
+#### 가. Claude Code - 전략가 (The Strategist)
 
 **핵심 철학**: "계획을 먼저 세우고, 단계적으로 실행한다"
 
@@ -67,7 +67,7 @@ claude --mode plan "
 └── CLAUDE.md         # 프로젝트별 규칙 (프로젝트 루트에도)
 ```
 
-#### Codex (GPT-5.2) - 품질 감독관 (The Quality Inspector)
+#### 나. Codex (GPT-5.2) - 품질 감독관 (The Quality Inspector)
 
 **핵심 철학**: "완벽을 추구한다. 느려도 정확하게"
 
@@ -107,7 +107,7 @@ codex --effort medium "간단히 체크해줘"
 | high | 보통 | 95% | 3x | PR 생성 전 리뷰 |
 | xhigh | 느림 | 99% | 10x | 프로덕션 배포 전 |
 
-#### Google Antigravity - 병렬 처리 마스터 (The Parallel Executor)
+#### 다Google Antigravity - 병렬 처리 마스터 (The Parallel Executor)
 
 **핵심 철학**: "동시에 여러 일을 하고, 브라우저로 검증한다"
 
@@ -1485,8 +1485,9 @@ Claude Code는 내부적으로 여러 Subagent를 동시에 실행할 수 있습
 
 **수동 Subagent 실행**:
 
-```bash
-# 파일 생성: ~/.claude/commands/parallel-dev.md
+**파일 생성**: `~/.claude/commands/parallel-dev.md`
+
+````markdown
 ---
 description: "여러 Subagent로 병렬 개발"
 ---
@@ -1525,8 +1526,9 @@ claude
 
 **개발 일지 자동화**:
 
+**파일**: `~/.claude/commands/devlog.md`
+
 ````markdown
-<!-- ~/.claude/commands/devlog.md -->
 ---
 description: "오늘 작업 내용을 정리해서 개발 일지 작성"
 ---
@@ -1975,8 +1977,9 @@ private String apiKey;
 
 #### Codex + Claude 협업 패턴
 
+**파일 생성**: `~/.claude/commands/ai-pair.md`
+
 ````markdown
-# 파일 생성: ~/.claude/commands/ai-pair.md
 ---
 description: "Claude 개발 + Codex 리뷰 자동 루프"
 ---
