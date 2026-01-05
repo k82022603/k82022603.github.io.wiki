@@ -1342,52 +1342,7 @@ main
 
 **사용 예시**: 
 ````markdown
-# 파일 생성
-cat > ~/.claude/commands/pr.md < pr.md
-
-# Claude에서 실행
-claude
-> /pr
-
-# 실행 결과
-🎯 Pull Request 생성 워크플로우
-═══════════════════════════════════════
-
-   현재 브랜치: feature/user-profile
-   기본 브랜치: main
-
-Base 브랜치를 선택하세요:
-  1) main (기본)
-  2) develop
-  3) 직접 입력
-
-선택 [1/2/3, 기본=1]: 1
-   → Base: main
-
-📊 커밋 분석 중...
-
-포함될 커밋:
-─────────────────────────────────────
-8f4d1e5 docs(api): update auth endpoints
-7a3b9c2 test(auth): add JWT refresh tests
-6c2a8f1 feat(auth): add JWT refresh
-─────────────────────────────────────
-
-커밋 수: 3
-
-제안된 PR 제목:
-  feat(auth): add JWT refresh
-
-사용하시겠습니까? (y/n/수정): y
-   최종 제목: feat(auth): add JWT refresh
-
-🤖 AI가 PR 본문을 작성 중...
-
-[AI가 생성한 PR 본문...]
-
-✅ PR 생성 완료!
-   URL: https://github.com/user/repo/pull/456
-
+tttttt
 ````
 
 ---
