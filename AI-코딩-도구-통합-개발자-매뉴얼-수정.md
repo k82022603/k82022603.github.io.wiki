@@ -8,7 +8,6 @@
 
 > **Claude Code, Codex, Google Antigravity 완전 정복**  
 > Git 워크플로우부터 PR 자동화까지, 실전에서 바로 쓰는 완벽 가이드
-
 ## 목차
 
 - [Part 1: 기본 설정과 개념](#part-1-기본-설정과-개념)
