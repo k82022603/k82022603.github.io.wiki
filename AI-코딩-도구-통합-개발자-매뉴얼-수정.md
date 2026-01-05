@@ -1340,13 +1340,7 @@ main() {
 main
 ````
 
-**사용 예시**: 
-````markdown
-# Pull Request 자동 생성 스크립트
-
-현재 브랜치의 변경사항으로 Pull Request를 자동 생성합니다.
-
-## 설치
+**설치**: 
 ````bash
 # 명령어 디렉토리 생성
 mkdir -p ~/.claude/commands
@@ -1360,7 +1354,7 @@ EOF
 chmod +x ~/.claude/commands/pr.md
 ````
 
-## 사용법
+**사용법**: 
 ````bash
 # Claude CLI에서 실행
 claude
@@ -1370,9 +1364,9 @@ claude
 bash ~/.claude/commands/pr.md
 ````
 
-## 사용 예시
+**사용예시**: 
 
-### 예시 1: 기본 워크플로우
+**예시 1: 기본 워크플로우**: 
 ````bash
 $ claude
 > /pr
@@ -1520,7 +1514,7 @@ PR 생성 옵션
   3) 리뷰 대기 또는 추가 커밋
 ````
 
-### 예시 2: Draft PR 생성 후 Auto-merge
+**예시 2: Draft PR 생성 후 Auto-merge**: 
 ````bash
 $ bash ~/.claude/commands/pr.md
 
@@ -1614,7 +1608,7 @@ Codex 셀프 리뷰를 실행하시겠습니까? [y/n]: y
   3) 리뷰 대기 또는 추가 커밋
 ````
 
-### 예시 3: PR 제목 수정 & 본문 에디터로 편집
+**예시 3: PR 제목 수정 & 본문 에디터로 편집**:
 ````bash
 $ claude
 > /pr
