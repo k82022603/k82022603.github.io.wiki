@@ -975,7 +975,11 @@ Closes #
 Related to #
 
 ## 추가 컨텍스트
--
+
+<!-- 필요한 추가 정보 -->
+TEMPLATE_EOF
+    fi
+}
 
 # AI로 PR 본문 생성
 generate_pr_body_with_ai() {
