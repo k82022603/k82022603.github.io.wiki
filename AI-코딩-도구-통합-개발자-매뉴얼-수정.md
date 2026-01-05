@@ -768,7 +768,576 @@ To github.com:user/repo.git
 **파일 생성**: `~/.claude/commands/pr.md`
 
 ````markdown
-ttttt
+#!/bin/bash
+
+set -e
+
+#━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 함수 정의
+#━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 환경 확인
+check_environment() {
+    echo "🔍 환경 확인 중..."
+    
+    # GitHub CLI 확인
+    if ! command -v gh &> /dev/null; then
+        echo "❌ GitHub CLI (gh)가 설치되지 않았습니다"
+        echo "설치: https://cli.github.com"
+        exit 1
+    fi
+    
+    # GitHub 인증 확인
+    if ! gh auth status &> /dev/null; then
+        echo "❌ GitHub 인증이 필요합니다"
+        echo "실행: gh auth login"
+        exit 1
+    fi
+    
+    # Git 저장소 확인
+    if ! git rev-parse --git-dir > /dev/null 2>&1; then
+        echo "❌ Git 저장소가 아닙니다"
+        exit 1
+    fi
+    
+    echo "✅ 환경 확인 완료"
+}
+
+# 브랜치 설정
+setup_branches() {
+    echo ""
+    echo "📂 브랜치 설정 중..."
+    
+    # 현재 브랜치
+    CURRENT_BRANCH=$(git branch --show-current)
+    
+    if [ -z "$CURRENT_BRANCH" ]; then
+        echo "❌ 현재 브랜치를 확인할 수 없습니다"
+        exit 1
+    fi
+    
+    echo "   현재 브랜치: $CURRENT_BRANCH"
+    
+    # Base 브랜치 결정
+    if git show-ref --verify --quiet refs/heads/main; then
+        DEFAULT_BASE="main"
+    elif git show-ref --verify --quiet refs/heads/master; then
+        DEFAULT_BASE="master"
+    else
+        DEFAULT_BASE="develop"
+    fi
+    
+    echo "   기본 브랜치: $DEFAULT_BASE"
+    
+    # Base 브랜치 선택
+    echo ""
+    echo "Base 브랜치를 선택하세요:"
+    echo "  1) $DEFAULT_BASE (기본)"
+    echo "  2) develop"
+    echo "  3) 직접 입력"
+    echo ""
+    echo -n "선택 [1/2/3, 기본=1]: "
+    read -r base_choice
+    
+    case "$base_choice" in
+        2)
+            BASE_BRANCH="develop"
+            ;;
+        3)
+            echo -n "Base 브랜치 이름: "
+            read -r BASE_BRANCH
+            ;;
+        *)
+            BASE_BRANCH="$DEFAULT_BASE"
+            ;;
+    esac
+    
+    echo "   → Base: $BASE_BRANCH"
+}
+
+# 커밋 분석
+analyze_commits() {
+    echo ""
+    echo "📊 커밋 분석 중..."
+    
+    # 커밋 목록
+    COMMITS=$(git log "$BASE_BRANCH".."$CURRENT_BRANCH" --oneline)
+    COMMIT_COUNT=$(git rev-list --count "$BASE_BRANCH".."$CURRENT_BRANCH")
+    
+    if [ "$COMMIT_COUNT" -eq 0 ]; then
+        echo "❌ 새 커밋이 없습니다"
+        exit 1
+    fi
+    
+    echo ""
+    echo "포함될 커밋:"
+    echo "─────────────────────────────────────"
+    echo "$COMMITS"
+    echo "─────────────────────────────────────"
+    echo "커밋 수: $COMMIT_COUNT"
+}
+
+# PR 제목 생성
+generate_pr_title() {
+    echo ""
+    echo "📝 PR 제목 생성 중..."
+    
+    # PR 제목 자동 생성
+    if [ "$COMMIT_COUNT" -eq 1 ]; then
+        PR_TITLE=$(git log -1 --pretty=%s)
+    else
+        # feat 커밋 우선
+        FEAT_COMMIT=$(echo "$COMMITS" | grep "^[a-f0-9]* feat" | head -1 | sed 's/^[a-f0-9]* //')
+        
+        if [ -n "$FEAT_COMMIT" ]; then
+            PR_TITLE="$FEAT_COMMIT"
+        else
+            # 첫 커밋 사용
+            PR_TITLE=$(echo "$COMMITS" | head -1 | sed 's/^[a-f0-9]* //')
+        fi
+    fi
+    
+    echo ""
+    echo "제안된 PR 제목:"
+    echo "  $PR_TITLE"
+    echo ""
+    echo -n "사용하시겠습니까? [y/n/수정]: "
+    read -r title_answer
+    
+    case "$title_answer" in
+        n|N|no|No)
+            echo -n "새 제목 입력: "
+            read -r PR_TITLE
+            ;;
+        수정|e|edit)
+            echo -n "수정할 제목: "
+            read -r new_title
+            if [ -n "$new_title" ]; then
+                PR_TITLE="$new_title"
+            fi
+            ;;
+    esac
+    
+    echo "   최종 제목: $PR_TITLE"
+}
+
+# PR 템플릿 로드
+load_pr_template() {
+    if [ -f .github/PULL_REQUEST_TEMPLATE.md ]; then
+        cat .github/PULL_REQUEST_TEMPLATE.md
+    else
+        cat <<'TEMPLATE_EOF'
+## 변경사항 요약
+[변경 내용을 한 줄로]
+
+## 상세 설명
+
+### 추가된 기능
+- 
+
+### 수정된 버그
+- 
+
+### 변경된 사항
+- 
+
+## 테스트 방법
+
+### 로컬 테스트
+```bash
+# 재현 단계
+```
+
+### 예상 결과
+- 
+
+## 체크리스트
+
+- [ ] 코드가 프로젝트 스타일 가이드를 따릅니다
+- [ ] 자체 코드 리뷰를 수행했습니다
+- [ ] 코드에 주석을 추가했습니다
+- [ ] 문서를 업데이트했습니다
+- [ ] 테스트를 추가/업데이트했습니다
+- [ ] 모든 테스트가 통과합니다
+
+## 관련 이슈
+
+Closes #
+Related to #
+
+## 추가 컨텍스트
+
+<!-- 필요한 추가 정보 -->
+TEMPLATE_EOF
+    fi
+}
+
+# AI로 PR 본문 생성
+generate_pr_body_with_ai() {
+    local template="$1"
+    
+    echo ""
+    echo "🤖 AI가 PR 본문을 작성 중..."
+    
+    # Git 정보 수집
+    local changed_files
+    changed_files=$(git diff --name-status "$BASE_BRANCH".."$CURRENT_BRANCH" 2>/dev/null || echo "(정보 없음)")
+    
+    local diff_stat
+    diff_stat=$(git diff "$BASE_BRANCH".."$CURRENT_BRANCH" --stat 2>/dev/null || echo "(정보 없음)")
+    
+    # Claude CLI 확인
+    if ! command -v claude &> /dev/null; then
+        echo "⚠️  Claude CLI 없음. 템플릿 사용"
+        echo "$template"
+        return 1
+    fi
+    
+    # Claude 호출
+    local pr_body
+    pr_body=$(claude 2>/dev/null <<CLAUDE_PROMPT
+다음 Git 변경사항으로 PR 본문을 작성해줘.
+
+커밋 이력:
+$COMMITS
+
+변경된 파일:
+$changed_files
+
+변경 통계:
+$diff_stat
+
+템플릿:
+$template
+
+요구사항:
+1. 템플릿의 모든 섹션 채우기
+2. 구체적이고 명확하게
+3. 마크다운 형식
+4. 한국어 사용
+
+출력은 순수 마크다운만 (프리앰블 없이)
+CLAUDE_PROMPT
+)
+    
+    if [ $? -ne 0 ] || [ -z "$pr_body" ]; then
+        echo "⚠️  AI 생성 실패. 템플릿 사용"
+        echo "$template"
+        return 1
+    fi
+    
+    echo "$pr_body"
+    return 0
+}
+
+# PR 본문 확인 및 수정
+confirm_and_edit_pr_body() {
+    local pr_body="$1"
+    
+    echo ""
+    echo "─────────────────────────────────────"
+    echo "$pr_body"
+    echo "─────────────────────────────────────"
+    echo ""
+    echo "이 본문을 사용하시겠습니까?"
+    echo "  y/yes    : 그대로 사용"
+    echo "  e/edit   : 에디터로 수정"
+    echo "  m/manual : 수동 입력"
+    echo "  n/no     : 취소"
+    echo ""
+    echo -n "선택 [y/e/m/n]: "
+    read -r answer
+    
+    answer=$(echo "$answer" | tr '[:upper:]' '[:lower:]' | tr -d ' ')
+    
+    case "$answer" in
+        y|yes|"")
+            echo "$pr_body"
+            return 0
+            ;;
+        e|edit|수정)
+            local temp_file
+            temp_file=$(mktemp /tmp/pr_body.XXXXXX.md)
+            echo "$pr_body" > "$temp_file"
+            ${EDITOR:-vim} "$temp_file"
+            pr_body=$(cat "$temp_file")
+            rm -f "$temp_file"
+            echo "$pr_body"
+            return 0
+            ;;
+        m|manual)
+            echo ""
+            echo "PR 본문 입력 (Ctrl+D로 완료):"
+            cat
+            return 0
+            ;;
+        n|no|취소)
+            echo "❌ PR 생성 취소"
+            return 1
+            ;;
+        *)
+            echo "❌ 잘못된 입력: $answer"
+            confirm_and_edit_pr_body "$pr_body"
+            return $?
+            ;;
+    esac
+}
+
+# PR 본문 생성
+generate_pr_body() {
+    echo ""
+    echo "📄 PR 본문 생성 중..."
+    
+    local template
+    template=$(load_pr_template)
+    
+    local pr_body
+    pr_body=$(generate_pr_body_with_ai "$template")
+    
+    local final_pr_body
+    final_pr_body=$(confirm_and_edit_pr_body "$pr_body")
+    
+    if [ $? -ne 0 ] || [ -z "$final_pr_body" ]; then
+        echo "❌ PR 본문 생성 실패"
+        exit 1
+    fi
+    
+    FINAL_PR_BODY="$final_pr_body"
+}
+
+# 리뷰어 지정
+assign_reviewers() {
+    echo ""
+    echo "👥 리뷰어 지정 중..."
+    
+    REVIEWERS=""
+    
+    # CODEOWNERS 확인
+    if [ -f .github/CODEOWNERS ]; then
+        echo "   CODEOWNERS 파일 발견"
+        
+        local changed_files
+        changed_files=$(git diff --name-only "$BASE_BRANCH".."$CURRENT_BRANCH")
+        
+        local owners=()
+        while IFS= read -r file; do
+            local owner
+            owner=$(grep -E "^${file}" .github/CODEOWNERS | awk '{print $2}' | head -n 1)
+            if [ -n "$owner" ]; then
+                owner=$(echo "$owner" | sed 's/@//')
+                owners+=("$owner")
+            fi
+        done <<< "$changed_files"
+        
+        # 중복 제거
+        if [ ${#owners[@]} -gt 0 ]; then
+            REVIEWERS=$(printf '%s\n' "${owners[@]}" | sort -u | tr '\n' ',' | sed 's/,$//')
+        fi
+    fi
+    
+    if [ -n "$REVIEWERS" ]; then
+        echo "   추천 리뷰어: $REVIEWERS"
+    else
+        echo "   CODEOWNERS에서 리뷰어를 찾을 수 없습니다"
+    fi
+    
+    echo ""
+    echo -n "리뷰어를 수정하시겠습니까? [y/n]: "
+    read -r modify_reviewers
+    
+    if [ "$modify_reviewers" = "y" ]; then
+        echo -n "리뷰어 입력 (쉼표로 구분): "
+        read -r manual_reviewers
+        
+        if [ -n "$manual_reviewers" ]; then
+            REVIEWERS="$manual_reviewers"
+        fi
+    fi
+}
+
+# 라벨 추론
+infer_labels() {
+    echo ""
+    echo "🏷️  라벨 추론 중..."
+    
+    LABELS=""
+    
+    # feature → enhancement
+    if [[ $CURRENT_BRANCH == feature/* ]] || echo "$COMMITS" | grep -qi "feat"; then
+        LABELS="${LABELS},enhancement"
+    fi
+    
+    # hotfix/fix → bug
+    if [[ $CURRENT_BRANCH == hotfix/* ]] || echo "$COMMITS" | grep -qi "fix"; then
+        LABELS="${LABELS},bug"
+    fi
+    
+    # docs → documentation
+    if echo "$COMMITS" | grep -qi "docs"; then
+        LABELS="${LABELS},documentation"
+    fi
+    
+    # test → testing
+    if echo "$COMMITS" | grep -qi "test"; then
+        LABELS="${LABELS},testing"
+    fi
+    
+    # refactor → refactoring
+    if echo "$COMMITS" | grep -qi "refactor"; then
+        LABELS="${LABELS},refactoring"
+    fi
+    
+    # 앞의 쉼표 제거
+    LABELS=$(echo "$LABELS" | sed 's/^,//')
+    
+    if [ -n "$LABELS" ]; then
+        echo "   추론된 라벨: $LABELS"
+    fi
+}
+
+# PR 생성 옵션 선택
+select_pr_options() {
+    echo ""
+    echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    echo "PR 생성 옵션"
+    echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    echo ""
+    echo "1) Draft PR로 생성 (기본)"
+    echo "2) 즉시 리뷰 요청"
+    echo "3) Auto-merge 활성화"
+    echo ""
+    echo -n "선택 [1/2/3, 기본=1]: "
+    read -r pr_option
+    
+    PR_FLAGS=""
+    AUTO_MERGE=false
+    
+    case "$pr_option" in
+        2)
+            PR_FLAGS="--web"
+            ;;
+        3)
+            PR_FLAGS="--web"
+            AUTO_MERGE=true
+            ;;
+        *)
+            PR_FLAGS="--draft"
+            ;;
+    esac
+}
+
+# PR 생성 실행
+create_pull_request() {
+    echo ""
+    echo "🚀 PR 생성 중..."
+    
+    # PR 생성 명령어 구성
+    local create_cmd="gh pr create --title \"$PR_TITLE\" --body \"$FINAL_PR_BODY\" --base \"$BASE_BRANCH\" --head \"$CURRENT_BRANCH\" $PR_FLAGS"
+    
+    if [ -n "$REVIEWERS" ]; then
+        create_cmd="$create_cmd --reviewer \"$REVIEWERS\""
+    fi
+    
+    if [ -n "$LABELS" ]; then
+        create_cmd="$create_cmd --label \"$LABELS\""
+    fi
+    
+    # PR 생성 실행
+    if eval "$create_cmd"; then
+        echo ""
+        echo "✅ PR 생성 완료!"
+        
+        # PR URL 가져오기
+        PR_URL=$(gh pr view --json url -q .url)
+        echo "   URL: $PR_URL"
+        
+        # Auto-merge 설정
+        if [ "$AUTO_MERGE" = true ]; then
+            echo ""
+            echo "🔄 Auto-merge 활성화 중..."
+            
+            echo "머지 방법 선택:"
+            echo "  1) merge (머지 커밋)"
+            echo "  2) squash (스쿼시 머지, 기본)"
+            echo "  3) rebase (리베이스)"
+            echo -n "선택 [1/2/3]: "
+            read -r merge_method
+            
+            case "$merge_method" in
+                1) METHOD="merge" ;;
+                3) METHOD="rebase" ;;
+                *) METHOD="squash" ;;
+            esac
+            
+            gh pr merge --auto --$METHOD
+            echo "   ✅ Auto-merge 활성화 ($METHOD)"
+        fi
+        
+        # Codex 셀프 리뷰
+        if command -v codex &> /dev/null; then
+            echo ""
+            echo -n "Codex 셀프 리뷰를 실행하시겠습니까? [y/n]: "
+            read -r run_codex
+            
+            if [ "$run_codex" = "y" ]; then
+                echo ""
+                echo "🤖 Codex 리뷰 시작..."
+                
+                if codex review --pr "$PR_URL" --effort high; then
+                    echo "   ✅ Codex 리뷰 완료"
+                else
+                    echo "   ⚠️  Codex 리뷰 실패"
+                fi
+            fi
+        fi
+        
+        # 완료 메시지
+        echo ""
+        echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+        echo "✅ PR 워크플로우 완료!"
+        echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+        echo ""
+        echo "다음 단계:"
+        echo "  1) PR 확인: $PR_URL"
+        echo "  2) CI 상태: gh pr checks"
+        echo "  3) 리뷰 대기 또는 추가 커밋"
+        echo ""
+    else
+        echo ""
+        echo "❌ PR 생성 실패"
+        echo ""
+        echo "가능한 원인:"
+        echo "  1. 원격 브랜치 없음 (먼저 push 필요)"
+        echo "  2. 이미 PR 존재"
+        echo "  3. 권한 부족"
+        echo "  4. Base 브랜치 잘못 지정"
+        exit 1
+    fi
+}
+
+#━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 메인 실행
+#━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+main() {
+    echo ""
+    echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    echo "🚀 Pull Request 자동 생성"
+    echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+    
+    check_environment
+    setup_branches
+    analyze_commits
+    generate_pr_title
+    generate_pr_body
+    assign_reviewers
+    infer_labels
+    select_pr_options
+    create_pull_request
+}
+
+# 스크립트 실행
+main
 ````
 
 **사용 예시**: 
