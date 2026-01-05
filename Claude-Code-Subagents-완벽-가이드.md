@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-04 09:20:00 +0900
 @categories: AI, Vibe Coding
-@tags: AI, claude-code, sub-agents, vibe-coding, Developer, Claude.write, Gemini.write
+@tags: AI, claude-code, sub-agents, vibe-coding, Developer, Medium, Claude.write, Gemini.write
 @mermaid: true
 -->
 
@@ -6120,9 +6120,9 @@ Frontend와 Backend가 만든 코드를
 ### Q: 성능이 느려요
 
 **A**: 모델 변경
+**파일명**: `~/.claude/agents/your-agent.md`
 
 ```markdown
-<!-- ~/.claude/agents/your-agent.md -->
 ---
 name: your-agent
 model: haiku  # sonnet → haiku로 변경 (빠르지만 품질 약간 낮음)
