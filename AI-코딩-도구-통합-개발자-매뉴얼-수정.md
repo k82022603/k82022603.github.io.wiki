@@ -1342,7 +1342,430 @@ main
 
 **사용 예시**: 
 ````markdown
-tttttt
+# Pull Request 자동 생성 스크립트
+
+현재 브랜치의 변경사항으로 Pull Request를 자동 생성합니다.
+
+## 설치
+````bash
+# 명령어 디렉토리 생성
+mkdir -p ~/.claude/commands
+
+# 스크립트 파일 생성
+cat > ~/.claude/commands/pr.md << 'EOF'
+[스크립트 내용...]
+EOF
+
+# 실행 권한 부여
+chmod +x ~/.claude/commands/pr.md
+````
+
+## 사용법
+````bash
+# Claude CLI에서 실행
+claude
+> /pr
+
+# 또는 직접 실행
+bash ~/.claude/commands/pr.md
+````
+
+## 사용 예시
+
+### 예시 1: 기본 워크플로우
+````bash
+$ claude
+> /pr
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 Pull Request 자동 생성
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔍 환경 확인 중...
+✅ 환경 확인 완료
+
+📂 브랜치 설정 중...
+   현재 브랜치: feature/user-profile
+   기본 브랜치: main
+
+Base 브랜치를 선택하세요:
+  1) main (기본)
+  2) develop
+  3) 직접 입력
+
+선택 [1/2/3, 기본=1]: 1
+   → Base: main
+
+📊 커밋 분석 중...
+
+포함될 커밋:
+─────────────────────────────────────
+8f4d1e5 docs(api): update auth endpoints
+7a3b9c2 test(auth): add JWT refresh tests
+6c2a8f1 feat(auth): add JWT refresh token
+─────────────────────────────────────
+커밋 수: 3
+
+📝 PR 제목 생성 중...
+
+제안된 PR 제목:
+  feat(auth): add JWT refresh token
+
+사용하시겠습니까? [y/n/수정]: y
+   최종 제목: feat(auth): add JWT refresh token
+
+📄 PR 본문 생성 중...
+
+🤖 AI가 PR 본문을 작성 중...
+
+─────────────────────────────────────
+## 변경사항 요약
+JWT 토큰 갱신 기능을 추가하여 사용자 세션 관리를 개선했습니다.
+
+## 상세 설명
+
+### 추가된 기능
+- JWT refresh token 발급 및 검증 로직
+- `/api/auth/refresh` 엔드포인트 추가
+- 만료된 토큰 자동 갱신 미들웨어
+
+### 수정된 버그
+- 토큰 만료 시 401 에러 대신 자동 갱신 시도
+
+### 변경된 사항
+- 인증 관련 API 문서 업데이트
+- JWT 토큰 검증 테스트 추가
+
+## 테스트 방법
+
+### 로컬 테스트
+```bash
+# 서버 시작
+npm run dev
+
+# 로그인 후 토큰 확인
+curl -X POST http://localhost:3000/api/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"email": "test@example.com", "password": "test123"}'
+
+# 토큰 갱신
+curl -X POST http://localhost:3000/api/auth/refresh \
+  -H "Authorization: Bearer {refresh_token}"
+```
+
+### 예상 결과
+- 로그인 시 access_token과 refresh_token 발급
+- refresh_token으로 새로운 access_token 발급
+- 만료된 토큰 자동 갱신
+
+## 체크리스트
+
+- [x] 코드가 프로젝트 스타일 가이드를 따릅니다
+- [x] 자체 코드 리뷰를 수행했습니다
+- [x] 코드에 주석을 추가했습니다
+- [x] 문서를 업데이트했습니다
+- [x] 테스트를 추가/업데이트했습니다
+- [x] 모든 테스트가 통과합니다
+
+## 관련 이슈
+
+Closes #123
+Related to #98
+
+## 추가 컨텍스트
+
+보안을 위해 refresh token은 httpOnly 쿠키로 저장되며, 
+7일의 유효기간을 가집니다.
+─────────────────────────────────────
+
+이 본문을 사용하시겠습니까?
+  y/yes    : 그대로 사용
+  e/edit   : 에디터로 수정
+  m/manual : 수동 입력
+  n/no     : 취소
+
+선택 [y/e/m/n]: y
+
+👥 리뷰어 지정 중...
+   CODEOWNERS 파일 발견
+   추천 리뷰어: john-doe,jane-smith
+
+리뷰어를 수정하시겠습니까? [y/n]: n
+
+🏷️  라벨 추론 중...
+   추론된 라벨: enhancement,documentation,testing
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PR 생성 옵션
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1) Draft PR로 생성 (기본)
+2) 즉시 리뷰 요청
+3) Auto-merge 활성화
+
+선택 [1/2/3, 기본=1]: 2
+
+🚀 PR 생성 중...
+
+✅ PR 생성 완료!
+   URL: https://github.com/user/repo/pull/456
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ PR 워크플로우 완료!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+다음 단계:
+  1) PR 확인: https://github.com/user/repo/pull/456
+  2) CI 상태: gh pr checks
+  3) 리뷰 대기 또는 추가 커밋
+````
+
+### 예시 2: Draft PR 생성 후 Auto-merge
+````bash
+$ bash ~/.claude/commands/pr.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 Pull Request 자동 생성
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔍 환경 확인 중...
+✅ 환경 확인 완료
+
+📂 브랜치 설정 중...
+   현재 브랜치: hotfix/fix-login-bug
+   기본 브랜치: main
+
+Base 브랜치를 선택하세요:
+  1) main (기본)
+  2) develop
+  3) 직접 입력
+
+선택 [1/2/3, 기본=1]: 
+
+   → Base: main
+
+📊 커밋 분석 중...
+
+포함될 커밋:
+─────────────────────────────────────
+a1b2c3d fix(auth): resolve login redirect issue
+─────────────────────────────────────
+커밋 수: 1
+
+📝 PR 제목 생성 중...
+
+제안된 PR 제목:
+  fix(auth): resolve login redirect issue
+
+사용하시겠습니까? [y/n/수정]: y
+   최종 제목: fix(auth): resolve login redirect issue
+
+📄 PR 본문 생성 중...
+🤖 AI가 PR 본문을 작성 중...
+
+[...]
+
+선택 [y/e/m/n]: y
+
+👥 리뷰어 지정 중...
+   CODEOWNERS에서 리뷰어를 찾을 수 없습니다
+
+리뷰어를 수정하시겠습니까? [y/n]: y
+리뷰어 입력 (쉼표로 구분): alice,bob
+
+🏷️  라벨 추론 중...
+   추론된 라벨: bug
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+PR 생성 옵션
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1) Draft PR로 생성 (기본)
+2) 즉시 리뷰 요청
+3) Auto-merge 활성화
+
+선택 [1/2/3, 기본=1]: 3
+
+🚀 PR 생성 중...
+
+✅ PR 생성 완료!
+   URL: https://github.com/user/repo/pull/457
+
+🔄 Auto-merge 활성화 중...
+머지 방법 선택:
+  1) merge (머지 커밋)
+  2) squash (스쿼시 머지, 기본)
+  3) rebase (리베이스)
+선택 [1/2/3]: 2
+   ✅ Auto-merge 활성화 (squash)
+
+Codex 셀프 리뷰를 실행하시겠습니까? [y/n]: y
+
+🤖 Codex 리뷰 시작...
+   ✅ Codex 리뷰 완료
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ PR 워크플로우 완료!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+다음 단계:
+  1) PR 확인: https://github.com/user/repo/pull/457
+  2) CI 상태: gh pr checks
+  3) 리뷰 대기 또는 추가 커밋
+````
+
+### 예시 3: PR 제목 수정 & 본문 에디터로 편집
+````bash
+$ claude
+> /pr
+
+[...]
+
+제안된 PR 제목:
+  feat: add new feature
+
+사용하시겠습니까? [y/n/수정]: 수정
+수정할 제목: feat(ui): add responsive navigation menu
+   최종 제목: feat(ui): add responsive navigation menu
+
+[...]
+
+이 본문을 사용하시겠습니까?
+  y/yes    : 그대로 사용
+  e/edit   : 에디터로 수정
+  m/manual : 수동 입력
+  n/no     : 취소
+
+선택 [y/e/m/n]: e
+
+# vim 에디터가 열립니다
+# 수정 후 :wq로 저장
+
+[...]
+
+✅ PR 생성 완료!
+   URL: https://github.com/user/repo/pull/458
+````
+
+### 예시 4: 커밋이 없는 경우
+````bash
+$ bash ~/.claude/commands/pr.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 Pull Request 자동 생성
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔍 환경 확인 중...
+✅ 환경 확인 완료
+
+📂 브랜치 설정 중...
+   현재 브랜치: feature/empty-branch
+   기본 브랜치: main
+
+Base 브랜치를 선택하세요:
+  1) main (기본)
+  2) develop
+  3) 직접 입력
+
+선택 [1/2/3, 기본=1]: 
+
+   → Base: main
+
+📊 커밋 분석 중...
+❌ 새 커밋이 없습니다
+````
+
+### 예시 5: 에러 - GitHub 인증 없음
+````bash
+$ bash ~/.claude/commands/pr.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 Pull Request 자동 생성
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔍 환경 확인 중...
+❌ GitHub 인증이 필요합니다
+실행: gh auth login
+````
+
+## 주요 기능
+
+- ✅ 환경 자동 확인 (gh, git, 인증)
+- ✅ Base 브랜치 선택 (main/master/develop)
+- ✅ 커밋 분석 및 PR 제목 자동 생성
+- ✅ AI를 활용한 PR 본문 작성 (Claude CLI)
+- ✅ CODEOWNERS 기반 리뷰어 자동 지정
+- ✅ 브랜치/커밋 기반 라벨 추론
+- ✅ Draft/Web/Auto-merge 옵션
+- ✅ Codex 셀프 리뷰 통합
+
+## 필요한 도구
+
+### 필수
+- **GitHub CLI** (`gh`) - [설치 가이드](https://cli.github.com)
+````bash
+  # macOS
+  brew install gh
+  
+  # Ubuntu/Debian
+  sudo apt install gh
+  
+  # Windows
+  winget install --id GitHub.cli
+````
+
+- **Git** - 대부분의 시스템에 기본 설치
+
+### 선택
+- **Claude CLI** - PR 본문 AI 생성용
+````bash
+  npm install -g @anthropic-ai/claude-cli
+````
+
+- **Codex** - 자동 코드 리뷰용
+
+## 팁
+
+1. **PR 템플릿 사용**: `.github/PULL_REQUEST_TEMPLATE.md` 파일을 만들어 기본 템플릿 제공
+2. **CODEOWNERS 설정**: `.github/CODEOWNERS` 파일로 자동 리뷰어 지정
+3. **커밋 컨벤션**: `feat:`, `fix:`, `docs:` 등의 접두사로 자동 라벨링
+4. **빠른 실행**: `alias pr='bash ~/.claude/commands/pr.md'`를 `.bashrc`에 추가
+
+## 문제 해결
+
+### "원격 브랜치 없음" 에러
+````bash
+# 먼저 브랜치를 push 하세요
+git push -u origin <브랜치명>
+````
+
+### "이미 PR 존재" 에러
+````bash
+# 기존 PR 확인
+gh pr list
+
+# 기존 PR 닫기 (필요시)
+gh pr close <PR번호>
+````
+
+### Claude CLI 없음 경고
+- AI 본문 생성이 스킵되고 템플릿이 사용됩니다
+- Claude CLI를 설치하면 AI 생성 기능을 사용할 수 있습니다
+
+---
+
+## 스크립트 전체 코드
+````bash
+#!/bin/bash
+
+set -e
+
+#━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 함수 정의
+#━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[스크립트 전체 내용...]
+````
 ````
 
 ---
