@@ -1364,9 +1364,7 @@ claude
 bash ~/.claude/commands/pr.md
 ````
 
-**사용예시**: 
-
-**예시 1: 기본 워크플로우**: 
+**사용 예시 1: 기본 워크플로우**: 
 ````bash
 $ claude
 > /pr
@@ -1514,7 +1512,7 @@ PR 생성 옵션
   3) 리뷰 대기 또는 추가 커밋
 ````
 
-**예시 2: Draft PR 생성 후 Auto-merge**: 
+**사용 예시 2: Draft PR 생성 후 Auto-merge**: 
 ````bash
 $ bash ~/.claude/commands/pr.md
 
@@ -1608,7 +1606,7 @@ Codex 셀프 리뷰를 실행하시겠습니까? [y/n]: y
   3) 리뷰 대기 또는 추가 커밋
 ````
 
-**예시 3: PR 제목 수정 & 본문 에디터로 편집**:
+**사용 예시 3: PR 제목 수정 & 본문 에디터로 편집**:
 ````bash
 $ claude
 > /pr
@@ -1641,7 +1639,8 @@ $ claude
    URL: https://github.com/user/repo/pull/458
 ````
 
-### 예시 4: 커밋이 없는 경우
+**사용 예시 4: 커밋이 없는 경우**:
+
 ````bash
 $ bash ~/.claude/commands/pr.md
 
@@ -1669,7 +1668,7 @@ Base 브랜치를 선택하세요:
 ❌ 새 커밋이 없습니다
 ````
 
-### 예시 5: 에러 - GitHub 인증 없음
+**사용 예시 5: 에러 - GitHub 인증 없음**:
 ````bash
 $ bash ~/.claude/commands/pr.md
 
@@ -1682,58 +1681,19 @@ $ bash ~/.claude/commands/pr.md
 실행: gh auth login
 ````
 
-## 주요 기능
-
-- ✅ 환경 자동 확인 (gh, git, 인증)
-- ✅ Base 브랜치 선택 (main/master/develop)
-- ✅ 커밋 분석 및 PR 제목 자동 생성
-- ✅ AI를 활용한 PR 본문 작성 (Claude CLI)
-- ✅ CODEOWNERS 기반 리뷰어 자동 지정
-- ✅ 브랜치/커밋 기반 라벨 추론
-- ✅ Draft/Web/Auto-merge 옵션
-- ✅ Codex 셀프 리뷰 통합
-
-## 필요한 도구
-
-### 필수
-- **GitHub CLI** (`gh`) - [설치 가이드](https://cli.github.com)
-````bash
-  # macOS
-  brew install gh
-  
-  # Ubuntu/Debian
-  sudo apt install gh
-  
-  # Windows
-  winget install --id GitHub.cli
-````
-
-- **Git** - 대부분의 시스템에 기본 설치
-
-### 선택
-- **Claude CLI** - PR 본문 AI 생성용
-````bash
-  npm install -g @anthropic-ai/claude-cli
-````
-
-- **Codex** - 자동 코드 리뷰용
-
-## 팁
-
+**팁**:
 1. **PR 템플릿 사용**: `.github/PULL_REQUEST_TEMPLATE.md` 파일을 만들어 기본 템플릿 제공
 2. **CODEOWNERS 설정**: `.github/CODEOWNERS` 파일로 자동 리뷰어 지정
 3. **커밋 컨벤션**: `feat:`, `fix:`, `docs:` 등의 접두사로 자동 라벨링
 4. **빠른 실행**: `alias pr='bash ~/.claude/commands/pr.md'`를 `.bashrc`에 추가
 
-## 문제 해결
-
-### "원격 브랜치 없음" 에러
+**"원격 브랜치 없음" 에러**
 ````bash
 # 먼저 브랜치를 push 하세요
 git push -u origin <브랜치명>
 ````
 
-### "이미 PR 존재" 에러
+**"이미 PR 존재" 에러**
 ````bash
 # 기존 PR 확인
 gh pr list
@@ -1742,25 +1702,9 @@ gh pr list
 gh pr close <PR번호>
 ````
 
-### Claude CLI 없음 경고
+**Claude CLI 없음 경고**
 - AI 본문 생성이 스킵되고 템플릿이 사용됩니다
 - Claude CLI를 설치하면 AI 생성 기능을 사용할 수 있습니다
-
----
-
-## 스크립트 전체 코드
-````bash
-#!/bin/bash
-
-set -e
-
-#━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-# 함수 정의
-#━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-[스크립트 전체 내용...]
-````
-````
 
 ---
 
