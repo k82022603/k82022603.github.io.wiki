@@ -1309,7 +1309,7 @@ main
 
 ---
 
-### 실전 예시
+#### 실전 예시
 
 **예시 1: 기본 워크플로우**
 
@@ -1386,7 +1386,7 @@ $ bash ~/.claude/commands/pr.md
 
 ---
 
-### 주요 기능
+#### 주요 기능
 
 - ✅ 환경 자동 확인 (gh, git, 인증)
 - ✅ Base 브랜치 선택 (main/master/develop)
@@ -1397,7 +1397,7 @@ $ bash ~/.claude/commands/pr.md
 - ✅ Draft/Web/Auto-merge 옵션
 - ✅ Codex 셀프 리뷰 통합
 
-### 필요한 도구
+#### 필요한 도구
 
 **필수**
 - **GitHub CLI** (`gh`) - [[설치 가이드](https://cli.github.com/)](https://cli.github.com)
@@ -1407,7 +1407,7 @@ $ bash ~/.claude/commands/pr.md
 - **Claude CLI** - PR 본문 AI 생성용
 - **Codex** - 자동 코드 리뷰용
 
-### 문제 해결
+#### 문제 해결
 
 **"원격 브랜치 없음" 에러**
 
@@ -1432,7 +1432,7 @@ AI 본문 생성이 스킵되고 템플릿이 사용됩니다. Claude CLI를 설
 
 ---
 
-### 팁
+#### 팁
 
 1. **PR 템플릿 사용**: `.github/PULL_REQUEST_TEMPLATE.md` 파일 생성
 2. **CODEOWNERS 설정**: `.github/CODEOWNERS` 파일로 자동 리뷰어 지정
