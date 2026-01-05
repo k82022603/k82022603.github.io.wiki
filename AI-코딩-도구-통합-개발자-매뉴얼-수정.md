@@ -764,36 +764,52 @@ To github.com:user/repo.git
 
 ### 2.3 /pr: Pull Request 자동 생성
 
-**파일 생성**: `~/.claude/commands/pr.md`
+**파일 위치**: `~/.claude/commands/pr.md`
 
-````markdown
+#### 설치 방법
+
+```bash
+# 명령어 디렉토리 생성
+mkdir -p ~/.claude/commands
+
+# 스크립트 파일 생성 (아래 스크립트 참조)
+cat > ~/.claude/commands/pr.md << 'SCRIPT_END'
 #!/bin/bash
+set -e
 
+# ... (스크립트 내용)
+SCRIPT_END
+
+# 실행 권한 부여
+chmod +x ~/.claude/commands/pr.md
+```
+
+#### 전체 스크립트
+
+{% raw %}
+```bash
+#!/bin/bash
 set -e
 
 #━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 # 함수 정의
 #━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-# 환경 확인
 check_environment() {
     echo "🔍 환경 확인 중..."
     
-    # GitHub CLI 확인
     if ! command -v gh &> /dev/null; then
         echo "❌ GitHub CLI (gh)가 설치되지 않았습니다"
         echo "설치: https://cli.github.com"
         exit 1
     fi
     
-    # GitHub 인증 확인
     if ! gh auth status &> /dev/null; then
         echo "❌ GitHub 인증이 필요합니다"
         echo "실행: gh auth login"
         exit 1
     fi
     
-    # Git 저장소 확인
     if ! git rev-parse --git-dir > /dev/null 2>&1; then
         echo "❌ Git 저장소가 아닙니다"
         exit 1
@@ -802,12 +818,10 @@ check_environment() {
     echo "✅ 환경 확인 완료"
 }
 
-# 브랜치 설정
 setup_branches() {
     echo ""
     echo "📂 브랜치 설정 중..."
     
-    # 현재 브랜치
     CURRENT_BRANCH=$(git branch --show-current)
     
     if [ -z "$CURRENT_BRANCH" ]; then
@@ -817,7 +831,6 @@ setup_branches() {
     
     echo "   현재 브랜치: $CURRENT_BRANCH"
     
-    # Base 브랜치 결정
     if git show-ref --verify --quiet refs/heads/main; then
         DEFAULT_BASE="main"
     elif git show-ref --verify --quiet refs/heads/master; then
@@ -828,7 +841,6 @@ setup_branches() {
     
     echo "   기본 브랜치: $DEFAULT_BASE"
     
-    # Base 브랜치 선택
     echo ""
     echo "Base 브랜치를 선택하세요:"
     echo "  1) $DEFAULT_BASE (기본)"
@@ -839,27 +851,21 @@ setup_branches() {
     read -r base_choice
     
     case "$base_choice" in
-        2)
-            BASE_BRANCH="develop"
-            ;;
+        2) BASE_BRANCH="develop" ;;
         3)
             echo -n "Base 브랜치 이름: "
             read -r BASE_BRANCH
             ;;
-        *)
-            BASE_BRANCH="$DEFAULT_BASE"
-            ;;
+        *) BASE_BRANCH="$DEFAULT_BASE" ;;
     esac
     
     echo "   → Base: $BASE_BRANCH"
 }
 
-# 커밋 분석
 analyze_commits() {
     echo ""
     echo "📊 커밋 분석 중..."
     
-    # 커밋 목록
     COMMITS=$(git log "$BASE_BRANCH".."$CURRENT_BRANCH" --oneline)
     COMMIT_COUNT=$(git rev-list --count "$BASE_BRANCH".."$CURRENT_BRANCH")
     
@@ -876,22 +882,18 @@ analyze_commits() {
     echo "커밋 수: $COMMIT_COUNT"
 }
 
-# PR 제목 생성
 generate_pr_title() {
     echo ""
     echo "📝 PR 제목 생성 중..."
     
-    # PR 제목 자동 생성
     if [ "$COMMIT_COUNT" -eq 1 ]; then
         PR_TITLE=$(git log -1 --pretty=%s)
     else
-        # feat 커밋 우선
         FEAT_COMMIT=$(echo "$COMMITS" | grep "^[a-f0-9]* feat" | head -1 | sed 's/^[a-f0-9]* //')
         
         if [ -n "$FEAT_COMMIT" ]; then
             PR_TITLE="$FEAT_COMMIT"
         else
-            # 첫 커밋 사용
             PR_TITLE=$(echo "$COMMITS" | head -1 | sed 's/^[a-f0-9]* //')
         fi
     fi
@@ -920,7 +922,6 @@ generate_pr_title() {
     echo "   최종 제목: $PR_TITLE"
 }
 
-# PR 템플릿 로드
 load_pr_template() {
     if [ -f .github/PULL_REQUEST_TEMPLATE.md ]; then
         cat .github/PULL_REQUEST_TEMPLATE.md
@@ -943,9 +944,8 @@ load_pr_template() {
 ## 테스트 방법
 
 ### 로컬 테스트
-```bash
+
 # 재현 단계
-```
 
 ### 예상 결과
 - 
@@ -963,36 +963,28 @@ load_pr_template() {
 
 Closes #
 Related to #
-
-## 추가 컨텍스트
-
-<!-- 필요한 추가 정보 -->
 TEMPLATE_EOF
     fi
 }
 
-# AI로 PR 본문 생성
 generate_pr_body_with_ai() {
     local template="$1"
     
     echo ""
     echo "🤖 AI가 PR 본문을 작성 중..."
     
-    # Git 정보 수집
     local changed_files
     changed_files=$(git diff --name-status "$BASE_BRANCH".."$CURRENT_BRANCH" 2>/dev/null || echo "(정보 없음)")
     
     local diff_stat
     diff_stat=$(git diff "$BASE_BRANCH".."$CURRENT_BRANCH" --stat 2>/dev/null || echo "(정보 없음)")
     
-    # Claude CLI 확인
     if ! command -v claude &> /dev/null; then
         echo "⚠️  Claude CLI 없음. 템플릿 사용"
         echo "$template"
         return 1
     fi
     
-    # Claude 호출
     local pr_body
     pr_body=$(claude 2>/dev/null <<CLAUDE_PROMPT
 다음 Git 변경사항으로 PR 본문을 작성해줘.
@@ -1029,7 +1021,6 @@ CLAUDE_PROMPT
     return 0
 }
 
-# PR 본문 확인 및 수정
 confirm_and_edit_pr_body() {
     local pr_body="$1"
     
@@ -1082,7 +1073,6 @@ confirm_and_edit_pr_body() {
     esac
 }
 
-# PR 본문 생성
 generate_pr_body() {
     echo ""
     echo "📄 PR 본문 생성 중..."
@@ -1104,14 +1094,12 @@ generate_pr_body() {
     FINAL_PR_BODY="$final_pr_body"
 }
 
-# 리뷰어 지정
 assign_reviewers() {
     echo ""
     echo "👥 리뷰어 지정 중..."
     
     REVIEWERS=""
     
-    # CODEOWNERS 확인
     if [ -f .github/CODEOWNERS ]; then
         echo "   CODEOWNERS 파일 발견"
         
@@ -1128,7 +1116,6 @@ assign_reviewers() {
             fi
         done <<< "$changed_files"
         
-        # 중복 제거
         if [ ${#owners[@]} -gt 0 ]; then
             REVIEWERS=$(printf '%s\n' "${owners[@]}" | sort -u | tr '\n' ',' | sed 's/,$//')
         fi
@@ -1154,39 +1141,32 @@ assign_reviewers() {
     fi
 }
 
-# 라벨 추론
 infer_labels() {
     echo ""
     echo "🏷️  라벨 추론 중..."
     
     LABELS=""
     
-    # feature → enhancement
     if [[ $CURRENT_BRANCH == feature/* ]] || echo "$COMMITS" | grep -qi "feat"; then
         LABELS="${LABELS},enhancement"
     fi
     
-    # hotfix/fix → bug
     if [[ $CURRENT_BRANCH == hotfix/* ]] || echo "$COMMITS" | grep -qi "fix"; then
         LABELS="${LABELS},bug"
     fi
     
-    # docs → documentation
     if echo "$COMMITS" | grep -qi "docs"; then
         LABELS="${LABELS},documentation"
     fi
     
-    # test → testing
     if echo "$COMMITS" | grep -qi "test"; then
         LABELS="${LABELS},testing"
     fi
     
-    # refactor → refactoring
     if echo "$COMMITS" | grep -qi "refactor"; then
         LABELS="${LABELS},refactoring"
     fi
     
-    # 앞의 쉼표 제거
     LABELS=$(echo "$LABELS" | sed 's/^,//')
     
     if [ -n "$LABELS" ]; then
@@ -1194,7 +1174,6 @@ infer_labels() {
     fi
 }
 
-# PR 생성 옵션 선택
 select_pr_options() {
     echo ""
     echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
@@ -1212,25 +1191,19 @@ select_pr_options() {
     AUTO_MERGE=false
     
     case "$pr_option" in
-        2)
-            PR_FLAGS="--web"
-            ;;
+        2) PR_FLAGS="--web" ;;
         3)
             PR_FLAGS="--web"
             AUTO_MERGE=true
             ;;
-        *)
-            PR_FLAGS="--draft"
-            ;;
+        *) PR_FLAGS="--draft" ;;
     esac
 }
 
-# PR 생성 실행
 create_pull_request() {
     echo ""
     echo "🚀 PR 생성 중..."
     
-    # PR 생성 명령어 구성
     local create_cmd="gh pr create --title \"$PR_TITLE\" --body \"$FINAL_PR_BODY\" --base \"$BASE_BRANCH\" --head \"$CURRENT_BRANCH\" $PR_FLAGS"
     
     if [ -n "$REVIEWERS" ]; then
@@ -1241,16 +1214,13 @@ create_pull_request() {
         create_cmd="$create_cmd --label \"$LABELS\""
     fi
     
-    # PR 생성 실행
     if eval "$create_cmd"; then
         echo ""
         echo "✅ PR 생성 완료!"
         
-        # PR URL 가져오기
         PR_URL=$(gh pr view --json url -q .url)
         echo "   URL: $PR_URL"
         
-        # Auto-merge 설정
         if [ "$AUTO_MERGE" = true ]; then
             echo ""
             echo "🔄 Auto-merge 활성화 중..."
@@ -1272,7 +1242,6 @@ create_pull_request() {
             echo "   ✅ Auto-merge 활성화 ($METHOD)"
         fi
         
-        # Codex 셀프 리뷰
         if command -v codex &> /dev/null; then
             echo ""
             echo -n "Codex 셀프 리뷰를 실행하시겠습니까? [y/n]: "
@@ -1290,7 +1259,6 @@ create_pull_request() {
             fi
         fi
         
-        # 완료 메시지
         echo ""
         echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
         echo "✅ PR 워크플로우 완료!"
@@ -1335,36 +1303,17 @@ main() {
     create_pull_request
 }
 
-# 스크립트 실행
 main
-````
+```
+{% endraw %}
 
-**설치**: 
-````bash
-# 명령어 디렉토리 생성
-mkdir -p ~/.claude/commands
+---
 
-# 스크립트 파일 생성
-cat > ~/.claude/commands/pr.md << 'EOF'
-[스크립트 내용...]
-EOF
+## 실전 예시
 
-# 실행 권한 부여
-chmod +x ~/.claude/commands/pr.md
-````
+### 예시 1: 기본 워크플로우
 
-**사용법**: 
-````bash
-# Claude CLI에서 실행
-claude
-> /pr
-
-# 또는 직접 실행
-bash ~/.claude/commands/pr.md
-````
-
-**사용 예시 1: 기본 워크플로우**: 
-````bash
+```console
 $ claude
 > /pr
 
@@ -1396,108 +1345,11 @@ Base 브랜치를 선택하세요:
 6c2a8f1 feat(auth): add JWT refresh token
 ─────────────────────────────────────
 커밋 수: 3
-
-📝 PR 제목 생성 중...
-
-제안된 PR 제목:
-  feat(auth): add JWT refresh token
-
-사용하시겠습니까? [y/n/수정]: y
-   최종 제목: feat(auth): add JWT refresh token
-
-📄 PR 본문 생성 중...
-
-🤖 AI가 PR 본문을 작성 중...
-
-─────────────────────────────────────
-## 변경사항 요약
-JWT 토큰 갱신 기능을 추가하여 사용자 세션 관리를 개선했습니다.
-
-## 상세 설명
-
-### 추가된 기능
-- JWT refresh token 발급 및 검증 로직
-- `/api/auth/refresh` 엔드포인트 추가
-- 만료된 토큰 자동 갱신 미들웨어
-
-### 수정된 버그
-- 토큰 만료 시 401 에러 대신 자동 갱신 시도
-
-### 변경된 사항
-- 인증 관련 API 문서 업데이트
-- JWT 토큰 검증 테스트 추가
-
-## 테스트 방법
-
-### 로컬 테스트
-```bash
-# 서버 시작
-npm run dev
-
-# 로그인 후 토큰 확인
-curl -X POST http://localhost:3000/api/auth/login \
-  -H "Content-Type: application/json" \
-  -d '{"email": "test@example.com", "password": "test123"}'
-
-# 토큰 갱신
-curl -X POST http://localhost:3000/api/auth/refresh \
-  -H "Authorization: Bearer {refresh_token}"
 ```
 
-### 예상 결과
-- 로그인 시 access_token과 refresh_token 발급
-- refresh_token으로 새로운 access_token 발급
-- 만료된 토큰 자동 갱신
+실행 결과:
 
-## 체크리스트
-
-- [x] 코드가 프로젝트 스타일 가이드를 따릅니다
-- [x] 자체 코드 리뷰를 수행했습니다
-- [x] 코드에 주석을 추가했습니다
-- [x] 문서를 업데이트했습니다
-- [x] 테스트를 추가/업데이트했습니다
-- [x] 모든 테스트가 통과합니다
-
-## 관련 이슈
-
-Closes #123
-Related to #98
-
-## 추가 컨텍스트
-
-보안을 위해 refresh token은 httpOnly 쿠키로 저장되며, 
-7일의 유효기간을 가집니다.
-─────────────────────────────────────
-
-이 본문을 사용하시겠습니까?
-  y/yes    : 그대로 사용
-  e/edit   : 에디터로 수정
-  m/manual : 수동 입력
-  n/no     : 취소
-
-선택 [y/e/m/n]: y
-
-👥 리뷰어 지정 중...
-   CODEOWNERS 파일 발견
-   추천 리뷰어: john-doe,jane-smith
-
-리뷰어를 수정하시겠습니까? [y/n]: n
-
-🏷️  라벨 추론 중...
-   추론된 라벨: enhancement,documentation,testing
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-PR 생성 옵션
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-1) Draft PR로 생성 (기본)
-2) 즉시 리뷰 요청
-3) Auto-merge 활성화
-
-선택 [1/2/3, 기본=1]: 2
-
-🚀 PR 생성 중...
-
+```console
 ✅ PR 생성 완료!
    URL: https://github.com/user/repo/pull/456
 
@@ -1509,71 +1361,12 @@ PR 생성 옵션
   1) PR 확인: https://github.com/user/repo/pull/456
   2) CI 상태: gh pr checks
   3) 리뷰 대기 또는 추가 커밋
-````
+```
 
-**사용 예시 2: Draft PR 생성 후 Auto-merge**: 
-````bash
+### 예시 2: Auto-merge 활성화
+
+```console
 $ bash ~/.claude/commands/pr.md
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🚀 Pull Request 자동 생성
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-🔍 환경 확인 중...
-✅ 환경 확인 완료
-
-📂 브랜치 설정 중...
-   현재 브랜치: hotfix/fix-login-bug
-   기본 브랜치: main
-
-Base 브랜치를 선택하세요:
-  1) main (기본)
-  2) develop
-  3) 직접 입력
-
-선택 [1/2/3, 기본=1]: 
-
-   → Base: main
-
-📊 커밋 분석 중...
-
-포함될 커밋:
-─────────────────────────────────────
-a1b2c3d fix(auth): resolve login redirect issue
-─────────────────────────────────────
-커밋 수: 1
-
-📝 PR 제목 생성 중...
-
-제안된 PR 제목:
-  fix(auth): resolve login redirect issue
-
-사용하시겠습니까? [y/n/수정]: y
-   최종 제목: fix(auth): resolve login redirect issue
-
-📄 PR 본문 생성 중...
-🤖 AI가 PR 본문을 작성 중...
-
-[...]
-
-선택 [y/e/m/n]: y
-
-👥 리뷰어 지정 중...
-   CODEOWNERS에서 리뷰어를 찾을 수 없습니다
-
-리뷰어를 수정하시겠습니까? [y/n]: y
-리뷰어 입력 (쉼표로 구분): alice,bob
-
-🏷️  라벨 추론 중...
-   추론된 라벨: bug
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-PR 생성 옵션
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-1) Draft PR로 생성 (기본)
-2) 즉시 리뷰 요청
-3) Auto-merge 활성화
 
 선택 [1/2/3, 기본=1]: 3
 
@@ -1589,121 +1382,62 @@ PR 생성 옵션
   3) rebase (리베이스)
 선택 [1/2/3]: 2
    ✅ Auto-merge 활성화 (squash)
+```
 
-Codex 셀프 리뷰를 실행하시겠습니까? [y/n]: y
+---
 
-🤖 Codex 리뷰 시작...
-   ✅ Codex 리뷰 완료
+## 주요 기능
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-✅ PR 워크플로우 완료!
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+- ✅ 환경 자동 확인 (gh, git, 인증)
+- ✅ Base 브랜치 선택 (main/master/develop)
+- ✅ 커밋 분석 및 PR 제목 자동 생성
+- ✅ AI를 활용한 PR 본문 작성 (Claude CLI)
+- ✅ CODEOWNERS 기반 리뷰어 자동 지정
+- ✅ 브랜치/커밋 기반 라벨 추론
+- ✅ Draft/Web/Auto-merge 옵션
+- ✅ Codex 셀프 리뷰 통합
 
-다음 단계:
-  1) PR 확인: https://github.com/user/repo/pull/457
-  2) CI 상태: gh pr checks
-  3) 리뷰 대기 또는 추가 커밋
-````
+## 필요한 도구
 
-**사용 예시 3: PR 제목 수정 & 본문 에디터로 편집**:
-````bash
-$ claude
-> /pr
+### 필수
+- **GitHub CLI** (`gh`) - [[설치 가이드](https://cli.github.com/)](https://cli.github.com)
+- **Git**
 
-[...]
+### 선택
+- **Claude CLI** - PR 본문 AI 생성용
+- **Codex** - 자동 코드 리뷰용
 
-제안된 PR 제목:
-  feat: add new feature
+## 문제 해결
 
-사용하시겠습니까? [y/n/수정]: 수정
-수정할 제목: feat(ui): add responsive navigation menu
-   최종 제목: feat(ui): add responsive navigation menu
+### "원격 브랜치 없음" 에러
 
-[...]
-
-이 본문을 사용하시겠습니까?
-  y/yes    : 그대로 사용
-  e/edit   : 에디터로 수정
-  m/manual : 수동 입력
-  n/no     : 취소
-
-선택 [y/e/m/n]: e
-
-# vim 에디터가 열립니다
-# 수정 후 :wq로 저장
-
-[...]
-
-✅ PR 생성 완료!
-   URL: https://github.com/user/repo/pull/458
-````
-
-**사용 예시 4: 커밋이 없는 경우**:
-
-````bash
-$ bash ~/.claude/commands/pr.md
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🚀 Pull Request 자동 생성
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-🔍 환경 확인 중...
-✅ 환경 확인 완료
-
-📂 브랜치 설정 중...
-   현재 브랜치: feature/empty-branch
-   기본 브랜치: main
-
-Base 브랜치를 선택하세요:
-  1) main (기본)
-  2) develop
-  3) 직접 입력
-
-선택 [1/2/3, 기본=1]: 
-
-   → Base: main
-
-📊 커밋 분석 중...
-❌ 새 커밋이 없습니다
-````
-
-**사용 예시 5: 에러 - GitHub 인증 없음**:
-````bash
-$ bash ~/.claude/commands/pr.md
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-🚀 Pull Request 자동 생성
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-🔍 환경 확인 중...
-❌ GitHub 인증이 필요합니다
-실행: gh auth login
-````
-
-**팁**:
-1. **PR 템플릿 사용**: `.github/PULL_REQUEST_TEMPLATE.md` 파일을 만들어 기본 템플릿 제공
-2. **CODEOWNERS 설정**: `.github/CODEOWNERS` 파일로 자동 리뷰어 지정
-3. **커밋 컨벤션**: `feat:`, `fix:`, `docs:` 등의 접두사로 자동 라벨링
-4. **빠른 실행**: `alias pr='bash ~/.claude/commands/pr.md'`를 `.bashrc`에 추가
-
-**"원격 브랜치 없음" 에러**
-````bash
+```bash
 # 먼저 브랜치를 push 하세요
 git push -u origin <브랜치명>
-````
+```
 
-**"이미 PR 존재" 에러**
-````bash
+### "이미 PR 존재" 에러
+
+```bash
 # 기존 PR 확인
 gh pr list
 
 # 기존 PR 닫기 (필요시)
 gh pr close <PR번호>
-````
+```
 
-**Claude CLI 없음 경고**
-- AI 본문 생성이 스킵되고 템플릿이 사용됩니다
-- Claude CLI를 설치하면 AI 생성 기능을 사용할 수 있습니다
+### Claude CLI 없음 경고
+
+AI 본문 생성이 스킵되고 템플릿이 사용됩니다. Claude CLI를 설치하면 AI 생성 기능을 사용할 수 있습니다.
+
+---
+
+## 팁
+
+1. **PR 템플릿 사용**: `.github/PULL_REQUEST_TEMPLATE.md` 파일 생성
+2. **CODEOWNERS 설정**: `.github/CODEOWNERS` 파일로 자동 리뷰어 지정
+3. **커밋 컨벤션**: `feat:`, `fix:`, `docs:` 등의 접두사로 자동 라벨링
+4. **빠른 실행**: `alias pr='bash ~/.claude/commands/pr.md'`를 `.bashrc`에 추가
 
 ---
 
