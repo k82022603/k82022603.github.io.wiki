@@ -768,7 +768,7 @@ To github.com:user/repo.git
 **파일 생성**: `~/.claude/commands/pr.md`
 
 ````markdown
-test
+ttttt
 ````
 
 **사용 예시**: 
