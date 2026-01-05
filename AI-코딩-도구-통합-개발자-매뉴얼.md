@@ -764,7 +764,7 @@ To github.com:user/repo.git
 
 ### 2.3 /pr: Pull Request 자동 생성
 
-**파일 위치**: `~/.claude/commands/pr.md`
+**파일 생성**: `~/.claude/commands/pr.md`
 
 #### 설치 방법
 
@@ -1679,7 +1679,7 @@ claude
 
 **개발 일지 자동화**:
 
-**파일**: `~/.claude/commands/devlog.md`
+**파일 생성**: `~/.claude/commands/devlog.md`
 
 ````markdown
 ---
@@ -4139,11 +4139,11 @@ EOF
 
 ## 부록 2: 슬래시 커맨드 고급 활용
 
-## 🎯 슬래시 커맨드란?
+**🎯 슬래시 커맨드란?**
 
 **Claude Code에서 사용하는 사용자 정의 단축 명령어**입니다.
 
-### 기본 개념
+**기본 개념:**
 
 ```bash
 # Claude Code 실행
@@ -4156,9 +4156,9 @@ claude
 > /test            # 테스트 자동 생성
 ```
 
-## 📁 어떻게 작동하나?
+**📁 어떻게 작동하나?**
 
-### 1. 커맨드 파일 생성
+**1. 커맨드 파일 생성**
 
 ```bash
 # 위치: ~/.claude/commands/devlog.md
@@ -4197,11 +4197,11 @@ $TODAY_COMMITS
 ## 내일 할 일
 - 
 PROMPT
-```
+
 EOF
 ```
 
-### 2. 사용
+**2. 사용**
 
 ```bash
 claude
@@ -4227,9 +4227,7 @@ claude
 💾 저장: .devlog/2026-01-04.md
 ```
 
-## 💡 왜 "고급 활용"인가?
-
-### 기본 활용 vs 고급 활용
+**💡 왜 "고급 활용"인가?**
 
 **기본 활용** (단순 명령어):
 ```bash
@@ -4247,12 +4245,12 @@ claude
 # → 통계 업데이트
 ```
 
-## 🔥 실전 예시들
+**🔥 실전 예시들**
 
-### 1. 간단한 커맨드 (기본)
+**1. 간단한 커맨드 (기본)**
 
+**파일 생성**: `~/.claude/commands/hello.md`
 ```bash
-# ~/.claude/commands/hello.md
 ---
 description: "인사"
 ---
@@ -4265,15 +4263,15 @@ description: "인사"
 안녕하세요! 😊
 ```
 
-### 2. 복잡한 커맨드 (고급)
+**2. 복잡한 커맨드 (고급)**
+
+**파일 생성**: `~/.claude/commands/deploy.md`
 
 ```bash
-# ~/.claude/commands/deploy.md
 ---
 description: "Staging 환경에 배포하고 Slack 알림"
 ---
 
-```bash
 #!/bin/bash
 
 echo "🚀 배포 시작..."
@@ -4302,7 +4300,7 @@ slack send "#deployments" "
 
 echo "✅ 배포 완료!"
 ```
-```
+
 
 ```bash
 > /deploy
@@ -4318,9 +4316,9 @@ echo "✅ 배포 완료!"
 ```
 
 ### 3. AI 통합 커맨드 (최고급)
+**파일 생성**: `~/.claude/commands/refactor.md`
 
 ```bash
-# ~/.claude/commands/refactor.md
 ---
 description: "AI가 코드 스멜 찾고 자동 리팩토링"
 ---
@@ -4361,12 +4359,13 @@ pytest src/tests/test_user.py
 claude > /commit
 ```
 
-## 🎨 실제 활용 시나리오
+**🎨 실제 활용 시나리오**
 
-### 시나리오: 매일 퇴근 전 루틴
+**매일 퇴근 전(End Of Day) 루틴:**
+
+**파일 생성**: `~/.claude/commands/eod.md`
 
 ```bash
-# ~/.claude/commands/eod.md (End Of Day)
 ---
 description: "퇴근 전 체크리스트 자동 실행"
 ---
@@ -4441,40 +4440,40 @@ M  src/api/users.py
 ✅ 모든 체크 완료! 수고하셨습니다 👋
 ```
 
-## 🚀 "고급"의 의미
+**🚀 "고급"의 의미**
 
-### Level 1: 단순 텍스트
+**Level 1: 단순 텍스트**
 ```bash
 > /hello
 "안녕하세요"
 ```
 
-### Level 2: 스크립트 실행
+**Level 2: 스크립트 실행**
 ```bash
 > /test
 pytest 실행
 ```
 
-### Level 3: AI + 자동화
+**Level 3: AI + 자동화**
 ```bash
 > /commit
 Git 분석 → AI가 커밋 메시지 생성 → 자동 커밋
 ```
 
-### Level 4: 통합 워크플로우 (고급!)
+**Level 4: 통합 워크플로우 (고급!)**
 ```bash
 > /eod
 일지 작성 → 커밋 체크 → PR 확인 → TODO 정리 → Slack 알림
 ```
 
-### Level 5: 팀 전체 자동화 (최고급!)
+**Level 5: 팀 전체 자동화 (최고급!)**
 ```bash
 > /release
 버전 업데이트 → 체인지로그 생성 → 테스트 → 빌드 → 배포 → 
 릴리스 노트 → Slack/Email 알림 → 문서 업데이트
 ```
 
-## 💼 실무 활용 예시
+**💼 실무 활용 예시**
 
 ```bash
 # 아침 출근
@@ -4495,7 +4494,7 @@ Git 분석 → AI가 커밋 메시지 생성 → 자동 커밋
 > /eod             # 체크리스트 실행
 ```
 
-## 결론
+**결론**
 
 **"슬래시 커맨드 고급 활용"** = **반복 작업을 AI + 자동화로 한 방에 처리하는 나만의 도구 만들기**
 
