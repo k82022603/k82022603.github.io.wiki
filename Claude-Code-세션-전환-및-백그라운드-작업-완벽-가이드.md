@@ -4,7 +4,7 @@
 @tags: AI, claude-code, claude.ai, Developer, Claude.write
 -->
 
-# Claude Code 세션 전환 및 백그라운드 작업 완벽 가이드
+# Claude Code 세션 전환 및 백그라운드 작업 완벽 가이드 [#](https://claude.ai/public/artifacts/d267249e-c9fe-4a47-a359-dcad90b8c930)
 
 ## 📋 목차
 
