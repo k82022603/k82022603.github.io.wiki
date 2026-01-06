@@ -4073,7 +4073,7 @@ chmod +x install_commands.sh
 ./install_commands.sh
 ```
 
-### 커맨드 목록
+**커맨드 목록**
 
 | 커맨드 | 설명 | 소요 시간 |
 |--------|------|----------|
