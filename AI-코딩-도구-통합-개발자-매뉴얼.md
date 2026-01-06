@@ -4037,7 +4037,7 @@ gh pr review 789 --approve --body "
 
 ## 부록 1: 커맨드 템플릿 모음
 
-### 템플릿 파일 일괄 설치
+**템플릿 파일 일괄 설치**
 
 ```bash
 #!/bin/bash
@@ -4091,7 +4091,7 @@ chmod +x install_commands.sh
 | /pr-review | PR 전 리뷰 (Codex high) | 2분 |
 | /production-audit | 배포 전 감사 (Codex xhigh) | 5분 |
 
-### 프로젝트별 커스터마이징
+**프로젝트별 커스터마이징**
 
 ````bash
 # 프로젝트 루트에 .claude/commands/ 생성
