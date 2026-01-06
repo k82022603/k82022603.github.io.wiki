@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-06 14:10:00 +0900
 @categories: AI, Vibe Coding
-@tags: AI, claude-code, Claude.ai, Developer, Claude.write
+@tags: AI, claude-code, Claude.ai, Developer, Guide, Claude.write
 -->
 
 # Claude Code 세션 전환 및 백그라운드 작업 완벽 가이드 [#](https://claude.ai/public/artifacts/d267249e-c9fe-4a47-a359-dcad90b8c930)
