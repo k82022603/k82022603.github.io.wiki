@@ -3319,7 +3319,7 @@ esac
 
 **타임라인**: 오전 9시 ~ 오후 3시 (6시간)
 
-#### Step 1: 계획 수립 (Claude Code Plan Mode)
+**Step 1: 계획 수립 (Claude Code Plan Mode)**
 
 ```text
 $ claude --mode plan
@@ -3389,7 +3389,7 @@ User: y
 
 Claude가 자동으로 코드 작성. 각 Phase마다 승인 요청.
 
-#### Step 2: 중간 체크 (Codex Medium)
+**Step 2: 중간 체크 (Codex Medium)**
 
 ```text
 # 12:15 PM - 점심 전 빠른 체크
@@ -3409,7 +3409,7 @@ Codex (medium effort, 30초):
 
 **점심 (1시간)**
 
-#### Step 3: 테스트 작성 (Claude + 자동 커맨드)
+**Step 3: 테스트 작성 (Claude + 자동 커맨드)**
 
 ```text
 # 1:15 PM
@@ -3427,7 +3427,7 @@ claude
 📊 커버리지: 87%
 ```
 
-#### Step 4: 커밋 (자동 분할)
+**Step 4: 커밋 (자동 분할)**
 
 ```text
 # 1:45 PM
@@ -3444,7 +3444,7 @@ claude
 📊 총 변경: +487 -23
 ```
 
-#### Step 5: PR 전 최종 리뷰 (Codex High)
+**Step 5: PR 전 최종 리뷰 (Codex High)**
 
 ```text
 # 2:00 PM
@@ -3476,7 +3476,7 @@ Codex (high effort, 2분):
 권장: HIGH 이슈 수정 후 PR 생성
 ```
 
-#### Step 6: HIGH 이슈 수정
+**Step 6: HIGH 이슈 수정**
 
 ```bash
 # 2:03 PM
@@ -3497,7 +3497,7 @@ claude
 ✅ fix(auth): improve error message security
 ```
 
-#### Step 7: PR 생성 + 자동 리뷰 요청
+**Step 7: PR 생성 + 자동 리뷰 요청**
 
 ```text
 # 2:06 PM
@@ -3522,7 +3522,7 @@ claude
 ✅ Security Scan: 34s
 ```
 
-#### Step 8: 개발 일지 작성
+**Step 8: 개발 일지 작성**
 
 ```text
 # 2:12 PM
@@ -3585,7 +3585,7 @@ claude
 
 **타임라인**: 오후 4:00 ~ 4:35 (35분)
 
-#### 4:00 PM - 버그 리포트
+**4:00 PM - 버그 리포트**
 
 ```text
 고객 신고: 결제 완료 후 재고 차감 안됨
@@ -3593,7 +3593,7 @@ claude
 재현: 100%
 ```
 
-#### 4:02 PM - 긴급 브랜치 생성
+**4:02 PM - 긴급 브랜치 생성**
 
 ```bash
 git checkout main
@@ -3614,7 +3614,7 @@ claude "
 "
 ```
 
-#### 4:05 PM - 원인 파악 (Claude)
+**4:05 PM - 원인 파악 (Claude)**
 
 ```text
 Claude 분석 결과 (3분):
@@ -3647,7 +3647,7 @@ inventoryService.decreaseStock()가 별도 @Transactional
 2. 또는 순서 변경: 재고 → 결제
 ```
 
-#### 4:10 PM - 수정 (Claude)
+**4:10 PM - 수정 (Claude)**
 
 ```bash
 claude "
@@ -3667,7 +3667,7 @@ claude "
 ✅ 순서: 재고 확인 → 재고 차감 → 결제 → 주문 업데이트
 ```
 
-#### 4:12 PM - 로컬 테스트
+**4:12 PM - 로컬 테스트**
 
 ```bash
 # 기존 테스트 실행
@@ -3689,7 +3689,7 @@ mvn test
 ✅ 모든 테스트 통과 (34/34)
 ```
 
-#### 4:18 PM - Codex 긴급 검증 (xhigh)
+**4:18 PM - Codex 긴급 검증 (xhigh)**
 
 ```bash
 codex --effort xhigh "
@@ -3717,7 +3717,7 @@ CRITICAL만 보고. 빠르게.
 배포 GO
 ```
 
-#### 4:20 PM - 커밋 + 푸시
+**4:20 PM - 커밋 + 푸시**
 
 ```bash
 claude
@@ -3736,7 +3736,7 @@ Resolves: 결제 완료 후 재고 차감 안되는 버그
 📤 origin/hotfix/payment-inventory-sync 푸시 완료
 ```
 
-#### 4:22 PM - PR 생성 (긴급)
+**4:22 PM - PR 생성 (긴급)**
 
 ```bash
 gh pr create \
@@ -3763,7 +3763,7 @@ gh pr create \
 gh pr merge --auto --squash
 ```
 
-#### 4:25 PM - 승인 + 배포
+**4:25 PM - 승인 + 배포**
 
 ```text
 4:25 PM - 팀 리드 승인
@@ -3773,7 +3773,7 @@ gh pr merge --auto --squash
 4:32 PM - 프로덕션 배포 완료
 ```
 
-#### 4:35 PM - 검증
+**4:35 PM - 검증**
 
 ```bash
 # 프로덕션 모니터링
@@ -3808,7 +3808,7 @@ curl https://api.example.com/health
 
 **타임라인**: 오전 10:00 ~ 10:20 (20분)
 
-#### 10:00 AM - 리뷰 요청 받음
+**10:00 AM - 리뷰 요청 받음**
 
 ```text
 Slack 알림:
@@ -3816,7 +3816,7 @@ Slack 알림:
 제목: feat(user): add profile image upload
 ```
 
-#### 10:02 AM - Codex로 1차 리뷰
+**10:02 AM - Codex로 1차 리뷰**
 
 ```bash
 # PR 페이지 열기
@@ -3845,7 +3845,7 @@ GitHub PR Comment 형식으로.
 codex ... > /tmp/pr789_review.md
 ```
 
-#### 10:04 AM - Codex 결과 검토
+**10:04 AM - Codex 결과 검토**
 
 ````markdown
 ## 🔍 Code Review
@@ -3921,7 +3921,7 @@ public CompletableFuture<String> resizeImage(String filename) {
 - 주석 부족 (특히 파일 검증 로직)
 ````
 
-#### 10:06 AM - 사람 검토 + 추가 코멘트
+**10:06 AM - 사람 검토 + 추가 코멘트**
 
 ````bash
 # Codex 리뷰는 기술적 이슈 중심
@@ -3962,7 +3962,7 @@ public void updateProfileImage(Long userId, String newImageUrl) {
 EOF
 ````
 
-#### 10:10 AM - 통합 코멘트 작성
+**10:10 AM - 통합 코멘트 작성**
 
 ```bash
 # Codex + 내 코멘트 합치기
@@ -3975,13 +3975,13 @@ gh pr review 789 --request-changes --body "
 "
 ```
 
-#### 10:12 AM - 후배 개발자 수정
+**10:12 AM - 후배 개발자 수정**
 
 ```text
 [후배가 10분간 수정]
 ```
 
-#### 10:22 AM - 재리뷰
+**10:22 AM - 재리뷰**
 
 ```bash
 # 변경사항 확인
@@ -4009,7 +4009,7 @@ $(cat /tmp/pr789_review.md)
 모든 이슈 해결됨!
 ```
 
-#### 10:25 AM - 승인
+**10:25 AM - 승인**
 
 ```bash
 gh pr review 789 --approve --body "
