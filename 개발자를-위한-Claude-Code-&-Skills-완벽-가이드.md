@@ -1697,29 +1697,23 @@ jobs:
 
 ## 9. 팀 협업 전략
 
-### Git 워크플로우
+### 팀 Git 워크플로우
 
-~~~
-# 팀 Git 워크플로우
+**브랜치 전략**
+- **main**: 프로덕션 코드
+- **develop**: 개발 통합 브랜치
+- **feature/***: 새 기능
+- **fix/***: 버그 수정
+- **release/***: 릴리스 준비
 
-## 브랜치 전략
-
-**main**: 프로덕션 코드
-**develop**: 개발 통합 브랜치
-**feature/***: 새 기능
-**fix/***: 버그 수정
-**release/***: 릴리스 준비
-
-## 규칙
-
+**규칙**
 1. **main과 develop는 보호됨** - 직접 푸시 불가
 2. **모든 변경은 PR을 통해** - 최소 1명의 리뷰 필요
 3. **PR에는 Claude 검증 통과 필수**
 4. **CLAUDE.md 업데이트는 별도 커밋**
 
-## PR 템플릿
+**PR 템플릿**
 `.github/pull_request_template.md`:
-
 ```markdown
 ## 변경 사항
 <!-- 무엇을 변경했는지 -->
@@ -1748,21 +1742,18 @@ Closes #
 - [ ] 문서 업데이트
 - [ ] 브레이킹 체인지 여부 표시
 ```
-~~~
 
-### CLAUDE.md 공유
-
-```bash
-# 팀원이 CLAUDE.md 업데이트 제안
-# PR 코멘트에서:
+### 팀원이 CLAUDE.md 업데이트 제안
+**PR 코멘트에서**:
+```markdown
 nit: 여기서 enum 대신 type을 사용하는 게 좋겠습니다
 @claude CLAUDE.md에 추가: enum 사용 금지, 대신 string literal union 사용
+```
 
-# GitHub Action이 자동으로:
+**GitHub Action이 자동으로**:
 1. CLAUDE.md에 규칙 추가
 2. 커밋 생성
 3. PR에 푸시
-```
 
 ---
 
