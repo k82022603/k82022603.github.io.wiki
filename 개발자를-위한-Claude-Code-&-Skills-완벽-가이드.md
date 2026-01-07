@@ -1714,6 +1714,7 @@ jobs:
 
 **PR 템플릿**
 `.github/pull_request_template.md`:
+
 ```markdown
 ## 변경 사항
 <!-- 무엇을 변경했는지 -->
