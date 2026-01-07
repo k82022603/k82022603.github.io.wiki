@@ -1,4 +1,10 @@
-# 개발자를 위한 Claude 완벽 가이드
+<!--
+@date: 2026-01-07 23:05:00 +0900
+@categories: AI, Claude Skills
+@tags: AI, claude-code, claude-skills, agent-skills, Claude.write
+-->
+
+# 개발자를 위한 Claude 완벽 가이드 [#](https://claude.ai/public/artifacts/23166f8e-c850-4599-ad49-ff4ca4758779)
 ## Claude Code & Skills 실전 활용 매뉴얼
 
 ---
@@ -1005,7 +1011,7 @@ gh issue comment $ISSUE_NUM \
 
 **`.claude/subagents/code-simplifier.md`:**
 
-```markdown
+~~~markdown
 # Code Simplifier Subagent
 
 코드를 더 간결하고 읽기 쉽게 리팩토링합니다.
@@ -1189,13 +1195,13 @@ async function createUser(data: CreateUserInput) {
 - 기능 변경 금지 (순수 리팩토링만)
 - 테스트 깨뜨리지 않기
 - 성능 저하 방지
-```
+~~~
 
 ### 보안 체크 에이전트
 
 **`.claude/subagents/security-checker.md`:**
 
-```markdown
+~~~markdown
 # Security Checker Subagent
 
 코드의 보안 취약점을 스캔합니다.
@@ -1379,7 +1385,7 @@ app.delete(
 - Update dependencies
 - Add input validation
 ```
-```
+~~~
 
 ---
 
@@ -1561,7 +1567,7 @@ claude-code --teleport-to-web
 
 **`.claude/commands/verify-changes.md`:**
 
-```markdown
+~~~markdown
 # Verify Changes
 
 변경사항을 자동으로 검증합니다.
@@ -1648,13 +1654,13 @@ None
 - Review bundle size increase
 - Add tests for new utility functions
 ```
-```
+~~~
 
 ### CI/CD 통합
 
 **`.github/workflows/claude-verify.yml`:**
 
-```yaml
+~~~yaml
 name: Claude Verification
 
 on: [push, pull_request]
@@ -1686,7 +1692,7 @@ jobs:
         
       - name: Security audit
         run: bun audit
-```
+~~~
 
 ---
 
@@ -1694,7 +1700,7 @@ jobs:
 
 ### Git 워크플로우
 
-```markdown
+~~~markdown
 # 팀 Git 워크플로우
 
 ## 브랜치 전략
@@ -1757,7 +1763,7 @@ nit: 여기서 enum 대신 type을 사용하는 게 좋겠습니다
 1. CLAUDE.md에 규칙 추가
 2. 커밋 생성
 3. PR에 푸시
-```
+~~~
 
 ---
 
@@ -1765,7 +1771,7 @@ nit: 여기서 enum 대신 type을 사용하는 게 좋겠습니다
 
 ### 프론트엔드 프로젝트 (React + TypeScript)
 
-```markdown
+~~~markdown
 # CLAUDE.md for React Project
 
 ## 기술 스택
@@ -1818,11 +1824,11 @@ export const MyComponent: FC<Props> = ({ title, onAction }) => {
 - TailwindCSS 유틸리티 클래스 우선
 - 재사용 가능한 스타일은 컴포넌트로
 - 인라인 스타일 금지
-```
+~~~
 
 ### 백엔드 프로젝트 (Node.js + Express)
 
-```markdown
+~~~markdown
 # CLAUDE.md for Backend Project
 
 ## 기술 스택
@@ -1886,11 +1892,11 @@ app.use((err, req, res, next) => {
   });
 });
 ```
-```
+~~~
 
 ### 풀스택 프로젝트 (Monorepo)
 
-```markdown
+~~~markdown
 # CLAUDE.md for Monorepo
 
 ## 프로젝트 구조
@@ -1940,7 +1946,7 @@ import type { User } from '@myapp/shared';
 ## 의존성 관리
 - 루트 package.json: 개발 의존성 (TypeScript, ESLint 등)
 - 각 패키지: 런타임 의존성
-```
+~~~
 
 ---
 
