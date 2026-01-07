@@ -1721,7 +1721,7 @@ jobs:
 ## PR 템플릿
 
 `.github/pull_request_template.md`:
-```markdown
+#```markdown
 ## 변경 사항
 <!-- 무엇을 변경했는지 -->
 
@@ -1748,7 +1748,8 @@ Closes #
 - [ ] 커밋 메시지가 Conventional Commits 형식
 - [ ] 문서 업데이트
 - [ ] 브레이킹 체인지 여부 표시
-```
+#```
+
 ~~~
 
 ### CLAUDE.md 공유
