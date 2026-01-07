@@ -4,7 +4,7 @@
 @tags: AI, Cluade.ai, claude-code, claude-skills, agent-skills, Claude.write, Gemini.write
 -->
 
-# Claude Skills 완벽 가이드
+# Claude Skills 완벽 가이드 [#](https://claude.ai/public/artifacts/4bbbd6f7-5708-4a88-b5ef-b92271af8430)
 ## 초보자부터 중급 사용자를 위한 실전 활용법
 
 ---
@@ -96,15 +96,15 @@ Skills와 서브 에이전트의 주요 차이점은 추론 방식입니다. 서
 
 각 기능을 언제 사용해야 하는지 정리하면 다음과 같습니다.
 
-**맞춤형 지침**을 사용하세요: 모든 대화에 적용하고 싶은 일반적인 선호사항이 있을 때 (예: 응답 길이, 말투, 설명 스타일)
+**맞춤형 지침** 을 사용하세요: 모든 대화에 적용하고 싶은 일반적인 선호사항이 있을 때 (예: 응답 길이, 말투, 설명 스타일)
 
-**프로젝트**를 사용하세요: 특정 주제나 작업에 대한 파일과 맥락을 한 곳에 모아두고 싶을 때 (예: 특정 클라이언트 프로젝트, 연구 주제)
+**프로젝트** 를 사용하세요: 특정 주제나 작업에 대한 파일과 맥락을 한 곳에 모아두고 싶을 때 (예: 특정 클라이언트 프로젝트, 연구 주제)
 
-**MCP**를 사용하세요: 외부 도구나 데이터베이스에 연결하고 싶을 때 (예: 회사 문서 검색, CRM 데이터 접근)
+**MCP** 를 사용하세요: 외부 도구나 데이터베이스에 연결하고 싶을 때 (예: 회사 문서 검색, CRM 데이터 접근)
 
-**Skills**를 사용하세요: 반복적인 작업을 일관되게 수행하고 싶을 때 (예: 특정 형식의 보고서 작성, 코드 리뷰, 브랜드 가이드라인 적용)
+**Skills** 를 사용하세요: 반복적인 작업을 일관되게 수행하고 싶을 때 (예: 특정 형식의 보고서 작성, 코드 리뷰, 브랜드 가이드라인 적용)
 
-**서브 에이전트**를 사용하세요: 복잡한 작업을 독립적인 부분으로 나누어 병렬 처리하고 싶을 때 (예: 대규모 코드베이스 분석, 다각도 리서치)
+**서브 에이전트** 를 사용하세요: 복잡한 작업을 독립적인 부분으로 나누어 병렬 처리하고 싶을 때 (예: 대규모 코드베이스 분석, 다각도 리서치)
 
 ---
 
@@ -1199,15 +1199,15 @@ Claude Skills는 단순한 기능이 아니라, AI와 함께 일하는 방식 �
 
 ### 1. 새로운 패러다임의 등장: 에이전트에서 '기술(Skills)'로의 전환
 
-과거에는 각 분야(도메인)마다 서로 다른 도구와 구조를 가진 별개의 에이전트를 만들어야 한다고 생각했습니다 [01:16](http://www.youtube.com/watch?v=CEvIs9y1uog&t=76). 하지만 Anthropic 팀은 연구를 통해 에이전트 자체는 생각보다 범용적이라는 사실을 깨달았습니다. 그들은 '코드(Code)'가 디지털 세계와 상호작용하는 보편적인 인터페이스임을 확인했고, 이제는 에이전트 전체를 새로 만드는 대신 에이전트가 활용할 수 있는 **'기술(Skills)'**을 구축하는 데 집중하고 있습니다 [01:45](http://www.youtube.com/watch?v=CEvIs9y1uog&t=105).
+과거에는 각 분야(도메인)마다 서로 다른 도구와 구조를 가진 별개의 에이전트를 만들어야 한다고 생각했습니다 [01:16](http://www.youtube.com/watch?v=CEvIs9y1uog&t=76). 하지만 Anthropic 팀은 연구를 통해 에이전트 자체는 생각보다 범용적이라는 사실을 깨달았습니다. 그들은 '코드(Code)'가 디지털 세계와 상호작용하는 보편적인 인터페이스임을 확인했고, 이제는 에이전트 전체를 새로 만드는 대신 에이전트가 활용할 수 있는 **'기술(Skills)'** 을 구축하는 데 집중하고 있습니다 [01:45](http://www.youtube.com/watch?v=CEvIs9y1uog&t=105).
 
 ### 2. 에이전트에게 필요한 것은 '지능'보다 '전문성'
 
-현재의 AI 에이전트는 지능은 뛰어나지만 특정 업무에 대한 '전문성'이 부족한 경우가 많습니다. 영상에서는 이를 "300 IQ를 가진 천재"와 "경험 많은 세무 전문가"의 비유로 설명합니다 [02:09](http://www.youtube.com/watch?v=CEvIs9y1uog&t=129). 복잡한 세금 계산을 할 때 천재가 처음부터 원리를 파고드는 것보다, 해당 분야의 절차를 잘 아는 전문가가 훨씬 효율적이고 정확한 것과 같습니다. 즉, 에이전트에게 필요한 것은 매번 새롭게 추론하는 능력이 아니라, 일관되게 실행할 수 있는 **도메인 전문 지식**입니다 [02:29](http://www.youtube.com/watch?v=CEvIs9y1uog&t=149).
+현재의 AI 에이전트는 지능은 뛰어나지만 특정 업무에 대한 '전문성'이 부족한 경우가 많습니다. 영상에서는 이를 "300 IQ를 가진 천재"와 "경험 많은 세무 전문가"의 비유로 설명합니다 [02:09](http://www.youtube.com/watch?v=CEvIs9y1uog&t=129). 복잡한 세금 계산을 할 때 천재가 처음부터 원리를 파고드는 것보다, 해당 분야의 절차를 잘 아는 전문가가 훨씬 효율적이고 정확한 것과 같습니다. 즉, 에이전트에게 필요한 것은 매번 새롭게 추론하는 능력이 아니라, 일관되게 실행할 수 있는 **도메인 전문 지식** 입니다 [02:29](http://www.youtube.com/watch?v=CEvIs9y1uog&t=149).
 
 ### 3. '에이전트 기술(Agent Skills)'이란 무엇인가?
 
-기술(Skills)은 에이전트를 위해 패키징된 **절차적 지식의 모음**입니다 [03:04](http://www.youtube.com/watch?v=CEvIs9y1uog&t=184). 기술적인 관점에서 이는 매우 단순하게 '폴더' 형태를 띱니다.
+기술(Skills)은 에이전트를 위해 패키징된 **절차적 지식의 모음** 입니다 [03:04](http://www.youtube.com/watch?v=CEvIs9y1uog&t=184). 기술적인 관점에서 이는 매우 단순하게 '폴더' 형태를 띱니다.
 
 * **구성:** 폴더 안에는 에이전트가 수행해야 할 지침(Instruction)이 담긴 마크다운 파일과 실제 실행 가능한 스크립트(Tool)들이 들어 있습니다 [04:54](http://www.youtube.com/watch?v=CEvIs9y1uog&t=294).
 * **장점:** 코드로 작성된 기술은 스스로를 설명(Self-documenting)할 수 있고, 수정이 가능하며, 필요할 때만 파일 시스템에서 읽어오기 때문에 에이전트의 컨텍스트 창(Context Window)을 효율적으로 관리할 수 있습니다 [03:49](http://www.youtube.com/watch?v=CEvIs9y1uog&t=229).
@@ -1227,8 +1227,8 @@ Claude Skills는 단순한 기능이 아니라, AI와 함께 일하는 방식 �
 
 * **에이전트 루프(Agent Loop):** 사고와 실행을 반복하는 핵심 지능.
 * **실행 환경(Runtime):** 코드를 읽고 쓸 수 있는 파일 시스템 환경.
-* **MCP(Model Context Protocol):** 외부 데이터 및 도구와의 **'연결'**을 담당 [08:14](http://www.youtube.com/watch?v=CEvIs9y1uog&t=494).
-* **기술(Skills):** 업무를 수행하는 구체적인 **'전문 지식'**을 담당.
+* **MCP(Model Context Protocol):** 외부 데이터 및 도구와의 **'연결'** 을 담당 [08:14](http://www.youtube.com/watch?v=CEvIs9y1uog&t=494).
+* **기술(Skills):** 업무를 수행하는 구체적인 **'전문 지식'** 을 담당.
 
 결과적으로, 새로운 도메인에 에이전트를 적용할 때 에이전트를 새로 만드는 것이 아니라, 적절한 MCP 서버와 기술 라이브러리를 장착해 주는 것만으로 충분하게 됩니다 [10:01](http://www.youtube.com/watch?v=CEvIs9y1uog&t=601).
 
@@ -1254,7 +1254,7 @@ Claude Skills는 단순한 기능이 아니라, AI와 함께 일하는 방식 �
 
 ### 1. Claude Skills의 핵심 개념
 
-Claude Skills는 한마디로 **'필요할 때만 호출되는 모듈형 작업 지침'**입니다 [00:55](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=55). 이전까지는 모든 대화에 적용되는 '맞춤형 지침(Custom Instructions)'이나 특정 프로젝트에 묶인 지침을 사용했다면, Skills는 특정 작업(예: 보고서 작성, 브랜드 스타일 적용 등)이 필요할 때만 Claude가 꺼내 쓰는 **'미니 프로그램'**과 같습니다 [01:03](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=63).
+Claude Skills는 한마디로 **'필요할 때만 호출되는 모듈형 작업 지침'** 입니다 [00:55](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=55). 이전까지는 모든 대화에 적용되는 '맞춤형 지침(Custom Instructions)'이나 특정 프로젝트에 묶인 지침을 사용했다면, Skills는 특정 작업(예: 보고서 작성, 브랜드 스타일 적용 등)이 필요할 때만 Claude가 꺼내 쓰는 **'미니 프로그램'** 과 같습니다 [01:03](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=63).
 
 영상의 제작자 Ali는 이를 통해 Claude에게 사용자의 고유한 워크플로우, 브랜드 톤, 특정 보고서 양식 등을 가르쳐서 훨씬 정밀하고 일관된 결과물을 얻을 수 있다고 설명합니다 [00:06](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=6).
 
@@ -1268,7 +1268,7 @@ Claude Skills는 한마디로 **'필요할 때만 호출되는 모듈형 작업 
 
 ### 3. 기본적인 활용과 '브랜드 가이드라인'
 
-Claude 설정의 'Capabilities' 탭에서 Skills를 활성화할 수 있습니다 [03:14](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=194). Anthropic에서 미리 제공하는 기본 기술 중 하나인 **'Brand Guidelines'**를 사용하면, Claude가 작성하는 모든 문서(Artifacts)에 Anthropic 고유의 색상과 폰트가 적용된 전문적인 결과물을 만들어줍니다 [03:48](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=228).
+Claude 설정의 'Capabilities' 탭에서 Skills를 활성화할 수 있습니다 [03:14](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=194). Anthropic에서 미리 제공하는 기본 기술 중 하나인 **'Brand Guidelines'** 를 사용하면, Claude가 작성하는 모든 문서(Artifacts)에 Anthropic 고유의 색상과 폰트가 적용된 전문적인 결과물을 만들어줍니다 [03:48](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=228).
 
 예를 들어, 엔비디아의 연례 보고서를 요약해달라고 하면서 이 기술을 사용하면, 매우 깔끔하고 정제된 디자인의 보고서가 생성됩니다 [05:42](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=342). 다만, 텍스트 기반의 보고서는 훌륭하지만 시각적 요소가 많이 필요한 파워포인트(PPT) 덱 구축에는 아직 한계가 있다는 점도 언급됩니다 [06:56](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=416).
 
@@ -1277,7 +1277,7 @@ Claude 설정의 'Capabilities' 탭에서 Skills를 활성화할 수 있습니�
 이 영상의 핵심은 사용자가 직접 자신만의 기술을 만드는 과정입니다.
 
 1. **지시 (Prompting):** Claude에게 "나만의 브랜드 기술을 만들어줘"라고 요청하며, 참고할 파일(PPT 템플릿 등)과 구체적인 스타일 가이드(로고 색상, 글쓰기 원칙, 구조 등)를 제공합니다 [09:52](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=592).
-2. **파일 생성:** Claude는 이 요청을 바탕으로 기술의 내용이 담긴 **마크다운(.md) 파일**과 설명서가 포함된 ZIP 파일을 생성해줍니다 [13:34](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=814).
+2. **파일 생성:** Claude는 이 요청을 바탕으로 기술의 내용이 담긴 **마크다운(.md) 파일** 과 설명서가 포함된 ZIP 파일을 생성해줍니다 [13:34](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=814).
 3. **업로드:** 생성된 ZIP 파일을 설정의 'Capabilities'에 업로드하면, 나만의 커스텀 기술이 목록에 추가됩니다 [16:17](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=977).
 
 이렇게 만든 기술을 사용하면 Claude가 단순히 정보를 요약하는 것을 넘어, 사용자가 선호하는 "결론부터 말하기(So What?)" 방식이나 특정 기업의 디자인 레이아웃을 그대로 복제하여 결과물을 내놓습니다 [18:15](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=1095).
@@ -1286,7 +1286,7 @@ Claude 설정의 'Capabilities' 탭에서 Skills를 활성화할 수 있습니�
 
 사용자는 직접 기술을 만들 수도 있지만, GitHub 등에서 다른 사람이 만든 기술을 다운로드하여 사용할 수도 있습니다 [21:04](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=1264). 예를 들어 '이미지 개선(Image Enhancer)' 기술을 가져와 흐릿한 사진을 보정하는 작업을 수행할 수 있습니다 [24:38](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=1478).
 
-하지만 Ali는 **보안 문제**를 강조합니다. 공개된 기술을 사용할 때는 악성 코드가 포함되어 있지 않은지 주의해야 하며, 특히 브라우저 제어 권한을 갖는 도구와 결합될 때 발생할 수 있는 위험성(Comet jacking 등)을 인지해야 합니다 [25:21](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=1521).
+하지만 Ali는 **보안 문제** 를 강조합니다. 공개된 기술을 사용할 때는 악성 코드가 포함되어 있지 않은지 주의해야 하며, 특히 브라우저 제어 권한을 갖는 도구와 결합될 때 발생할 수 있는 위험성(Comet jacking 등)을 인지해야 합니다 [25:21](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=1521).
 
 ### 6. 전문가를 위한 4가지 베스트 프랙티스
 
@@ -1299,7 +1299,7 @@ Claude Skills를 더 효율적으로 사용하기 위한 팁도 제공됩니다:
 
 ### 요약
 
-이 영상은 Claude Skills가 단순히 글을 잘 쓰는 AI를 넘어, 사용자의 업무 스타일과 전문 지식을 학습하여 **'모듈화된 자동화 도구'**로 진화하고 있음을 보여줍니다. 사용자는 이제 AI를 매번 가르칠 필요 없이, 잘 만들어진 '기술' 꾸러미를 갈아 끼우며 복잡한 워크플로우를 처리할 수 있게 되었습니다 [29:25](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=1765).
+이 영상은 Claude Skills가 단순히 글을 잘 쓰는 AI를 넘어, 사용자의 업무 스타일과 전문 지식을 학습하여 **'모듈화된 자동화 도구'** 로 진화하고 있음을 보여줍니다. 사용자는 이제 AI를 매번 가르칠 필요 없이, 잘 만들어진 '기술' 꾸러미를 갈아 끼우며 복잡한 워크플로우를 처리할 수 있게 되었습니다 [29:25](http://www.youtube.com/watch?v=a3uMv1S-1tM&t=1765).
 
 **관련 영상 URL:** [https://youtu.be/a3uMv1S-1tM](https://youtu.be/a3uMv1S-1tM)
 
@@ -1309,7 +1309,7 @@ Claude Skills를 더 효율적으로 사용하기 위한 팁도 제공됩니다:
 
 ### 1. Claude Skills: 에이전트 구축의 새로운 패러다임
 
-영상의 핵심 주제인 **Claude Skills** 는 프로젝트나 개별 채팅 수준에서 전역적으로 적용할 수 있는 **자동화된 워크플로우이자 기술 세트**입니다 [03:44](http://www.youtube.com/watch?v=G-5bInklwRQ&t=224). 기존의 '프로젝트' 기능이 특정 워크스페이스 내에서 지침과 문맥을 공유하는 방식이었다면, Skills는 특정 작업에 최적화된 전문 지식과 실행 가능한 스크립트를 패키징하여 필요할 때만 호출하는 **'강화된 능력치'**라고 볼 수 있습니다 [03:59](http://www.youtube.com/watch?v=G-5bInklwRQ&t=239).
+영상의 핵심 주제인 **Claude Skills** 는 프로젝트나 개별 채팅 수준에서 전역적으로 적용할 수 있는 **자동화된 워크플로우이자 기술 세트** 입니다 [03:44](http://www.youtube.com/watch?v=G-5bInklwRQ&t=224). 기존의 '프로젝트' 기능이 특정 워크스페이스 내에서 지침과 문맥을 공유하는 방식이었다면, Skills는 특정 작업에 최적화된 전문 지식과 실행 가능한 스크립트를 패키징하여 필요할 때만 호출하는 **'강화된 능력치'** 라고 볼 수 있습니다 [03:59](http://www.youtube.com/watch?v=G-5bInklwRQ&t=239).
 
 특히, Skills는 모든 정보를 한꺼번에 입력하여 모델의 성능을 떨어뜨리는 '컨텍스트 부패(Context Rot)' 문제를 해결합니다. 작업에 꼭 필요한 맥락만을 선별적으로 불러오기 때문에 할루시네이션(환각 현상)을 줄이고 작업의 정확도를 극대화할 수 있습니다 [05:22](http://www.youtube.com/watch?v=G-5bInklwRQ&t=322).
 
@@ -1319,7 +1319,7 @@ Amir는 사용자들이 혼동하기 쉬운 기능들을 다음과 같이 명확
 
 * **프로젝트(Projects):** 커스텀 지침, 특정 맥락, 파일들을 모아둔 일종의 공동 작업 공간입니다 [01:22](http://www.youtube.com/watch?v=G-5bInklwRQ&t=82).
 * **서브 에이전트(Sub-agents):** 복잡한 작업을 프론트엔드, 백엔드 담당 에이전트처럼 개별적인 전문 에이전트로 쪼개어 실행하는 방식입니다 [02:44](http://www.youtube.com/watch?v=G-5bInklwRQ&t=164).
-* **기술(Skills):** 전문가의 가이드라인과 제약 조건을 기반으로 한 **'결정론적(Deterministic) 실행'**에 초점을 맞춥니다. 즉, 모델이 매번 다르게 추론하는 것이 아니라, 사용자가 정의한 스크립트와 규칙에 따라 일관된 결과물을 내놓는 도구입니다 [10:37](http://www.youtube.com/watch?v=G-5bInklwRQ&t=637).
+* **기술(Skills):** 전문가의 가이드라인과 제약 조건을 기반으로 한 **'결정론적(Deterministic) 실행'** 에 초점을 맞춥니다. 즉, 모델이 매번 다르게 추론하는 것이 아니라, 사용자가 정의한 스크립트와 규칙에 따라 일관된 결과물을 내놓는 도구입니다 [10:37](http://www.youtube.com/watch?v=G-5bInklwRQ&t=637).
 
 ### 3. 영상에서 시연된 AI 에이전트(Skills) 사례
 
@@ -1340,7 +1340,7 @@ Skills를 만드는 과정은 생각보다 단순하며 코드로 작성된 기�
 
 ### 5. 결론: AI 유창성(Fluency)의 중요성
 
-마지막으로 영상은 기술 자체보다 **'사람'**의 중요성을 강조합니다. 현재 AI 도구의 사용률이 정체되는 이유는 기술적 한계보다는 사용자의 **AI 유창성(AI Fluency)**과 제대로 된 프롬프팅 교육의 부재 때문이라는 지적입니다 [31:31](http://www.youtube.com/watch?v=G-5bInklwRQ&t=1891). Claude Skills와 같은 도구는 AI를 단순한 채팅 상대가 아닌, 전문가의 지시를 정확히 따르는 **'디지털 직원'**으로 변모시키며, 이를 잘 다루는 능력이 미래 비즈니스의 핵심이 될 것임을 시사하며 마무리됩니다 [32:10](http://www.youtube.com/watch?v=G-5bInklwRQ&t=1930).
+마지막으로 영상은 기술 자체보다 **'사람'**의 중요성을 강조합니다. 현재 AI 도구의 사용률이 정체되는 이유는 기술적 한계보다는 사용자의 **AI 유창성(AI Fluency)** 과 제대로 된 프롬프팅 교육의 부재 때문이라는 지적입니다 [31:31](http://www.youtube.com/watch?v=G-5bInklwRQ&t=1891). Claude Skills와 같은 도구는 AI를 단순한 채팅 상대가 아닌, 전문가의 지시를 정확히 따르는 **'디지털 직원'**으로 변모시키며, 이를 잘 다루는 능력이 미래 비즈니스의 핵심이 될 것임을 시사하며 마무리됩니다 [32:10](http://www.youtube.com/watch?v=G-5bInklwRQ&t=1930).
 
 **관련 영상 URL:** [https://youtu.be/G-5bInklwRQ](https://youtu.be/G-5bInklwRQ)
 
@@ -1350,22 +1350,22 @@ Skills를 만드는 과정은 생각보다 단순하며 코드로 작성된 기�
 
 ### 1. Claude Skills의 정의와 필요성
 
-**Claude Skills**란 Claude가 필요할 때 자동으로 접근하여 사용할 수 있는 **'재사용 가능한 특별 지침(Instructions)과 도구의 묶음'**을 의미합니다 [00:23](http://www.youtube.com/watch?v=vEvytl7wrGM&t=23).
+**Claude Skills**란 Claude가 필요할 때 자동으로 접근하여 사용할 수 있는 **'재사용 가능한 특별 지침(Instructions)과 도구의 묶음'** 을 의미합니다 [00:23](http://www.youtube.com/watch?v=vEvytl7wrGM&t=23).
 
-이 기능이 중요한 이유는 대규모 언어 모델(LLM)의 특성상 **지침이 명확할수록 결과물의 품질이 높아지기 때문**입니다 [00:49](http://www.youtube.com/watch?v=vEvytl7wrGM&t=49). 기존에는 매번 복잡한 프롬프트를 직접 입력하거나 메모장 등에서 복사해 붙여넣어야 했지만, Skills를 활용하면 특정 워크플로우(예: 기술 개념 튜터, 비즈니스 아이디어 검증 등)를 한 번만 정의해두고 Claude가 상황에 맞춰 스스로 꺼내 쓰게 할 수 있습니다 [01:49](http://www.youtube.com/watch?v=vEvytl7wrGM&t=109).
+이 기능이 중요한 이유는 대규모 언어 모델(LLM)의 특성상 **지침이 명확할수록 결과물의 품질이 높아지기 때문** 입니다 [00:49](http://www.youtube.com/watch?v=vEvytl7wrGM&t=49). 기존에는 매번 복잡한 프롬프트를 직접 입력하거나 메모장 등에서 복사해 붙여넣어야 했지만, Skills를 활용하면 특정 워크플로우(예: 기술 개념 튜터, 비즈니스 아이디어 검증 등)를 한 번만 정의해두고 Claude가 상황에 맞춰 스스로 꺼내 쓰게 할 수 있습니다 [01:49](http://www.youtube.com/watch?v=vEvytl7wrGM&t=109).
 
 ### 2. 기술의 구조와 '점진적 공개(Progressive Disclosure)'
 
-Claude Skills는 물리적으로는 **단순한 폴더와 파일의 구조**를 가집니다 [02:46](http://www.youtube.com/watch?v=vEvytl7wrGM&t=166).
+Claude Skills는 물리적으로는 **단순한 폴더와 파일의 구조** 를 가집니다 [02:46](http://www.youtube.com/watch?v=vEvytl7wrGM&t=166).
 
 * **폴더 구성:** 기술의 이름이 폴더명이 되며, 그 안에 `skill.md` 파일이 필수적으로 포함됩니다.
 * **파일 내용:** `skill.md`에는 기술의 이름과 짧은 설명을 담은 **메타데이터**, 그리고 구체적인 행동 지침을 담은 **본문(Body)**이 들어갑니다.
 * **확장성:** 필요에 따라 추가적인 마크다운 파일(지침)이나 파이썬/자바스크립트 스크립트(도구)를 하위 폴더에 포함할 수 있습니다 [06:27](http://www.youtube.com/watch?v=vEvytl7wrGM&t=387).
 
-여기서 핵심적인 개념은 **점진적 공개(Progressive Disclosure)**입니다 [08:25](http://www.youtube.com/watch?v=vEvytl7wrGM&t=505). Claude는 대화 시작 시 모든 기술의 세부 내용을 컨텍스트 창에 채우지 않습니다.
+여기서 핵심적인 개념은 **점진적 공개(Progressive Disclosure)** 입니다 [08:25](http://www.youtube.com/watch?v=vEvytl7wrGM&t=505). Claude는 대화 시작 시 모든 기술의 세부 내용을 컨텍스트 창에 채우지 않습니다.
 
 1. **1단계:** 약 100토큰 내외의 짧은 **메타데이터**만 먼저 읽어 들입니다 [08:58](http://www.youtube.com/watch?v=vEvytl7wrGM&t=538).
-2. **2단계:** 현재 대화와 관련이 있다고 판단될 때만 약 5,000토큰 분량의 **본문 지침**을 호출합니다 [09:05](http://www.youtube.com/watch?v=vEvytl7wrGM&t=545).
+2. **2단계:** 현재 대화와 관련이 있다고 판단될 때만 약 5,000토큰 분량의 **본문 지침** 을 호출합니다 [09:05](http://www.youtube.com/watch?v=vEvytl7wrGM&t=545).
 3. **3단계:** 더 깊은 정보가 필요할 때만 하위 폴더의 **추가 파일**들을 읽습니다 [09:20](http://www.youtube.com/watch?v=vEvytl7wrGM&t=560).
 이 방식 덕분에 수천 개의 기술을 보유하더라도 컨텍스트 창이 낭비되지 않고 효율적으로 관리됩니다.
 
@@ -1378,7 +1378,7 @@ Claude Skills는 물리적으로는 **단순한 폴더와 파일의 구조**를 
 
 ### 4. Claude Code와 서브 에이전트의 결합
 
-터미널 기반 에이전트인 **Claude Code**에서는 Skills와 서브 에이전트가 조화롭게 작동합니다 [12:36](http://www.youtube.com/watch?v=vEvytl7wrGM&t=756). 메인 에이전트는 전체 세션의 Skills와 MCP 서버 정보를 가지고 있으며, 특정 작업을 위해 별도의 컨텍스트 창을 가진 **서브 에이전트**를 생성할 때도 해당 Skills에 접근 권한을 줄 수 있습니다 [14:11](http://www.youtube.com/watch?v=vEvytl7wrGM&t=851). 이를 통해 복잡한 연구나 코드 작성을 메인 대화 흐름을 방해하지 않고 독립적으로 수행할 수 있습니다.
+터미널 기반 에이전트인 **Claude Code** 에서는 Skills와 서브 에이전트가 조화롭게 작동합니다 [12:36](http://www.youtube.com/watch?v=vEvytl7wrGM&t=756). 메인 에이전트는 전체 세션의 Skills와 MCP 서버 정보를 가지고 있으며, 특정 작업을 위해 별도의 컨텍스트 창을 가진 **서브 에이전트** 를 생성할 때도 해당 Skills에 접근 권한을 줄 수 있습니다 [14:11](http://www.youtube.com/watch?v=vEvytl7wrGM&t=851). 이를 통해 복잡한 연구나 코드 작성을 메인 대화 흐름을 방해하지 않고 독립적으로 수행할 수 있습니다.
 
 ### 5. 실제 구현 사례: AI 튜터와 유튜브 도구
 
@@ -1390,7 +1390,7 @@ Claude Skills는 물리적으로는 **단순한 폴더와 파일의 구조**를 
 
 ### 요약 및 결론
 
-Claude Skills는 단순한 프롬프트 저장을 넘어, AI가 스스로 전문 지식을 학습하고 필요할 때 적절한 도구(Python 등)를 꺼내 쓰는 **'모듈형 지능'**을 구축하는 방법입니다. 사용자는 복잡한 설정을 매번 반복할 필요 없이, 잘 설계된 기술 폴더를 Claude의 경로에 넣어두는 것만으로도 자신만의 강력한 AI 비서를 완성할 수 있습니다 [23:12](http://www.youtube.com/watch?v=vEvytl7wrGM&t=1392).
+Claude Skills는 단순한 프롬프트 저장을 넘어, AI가 스스로 전문 지식을 학습하고 필요할 때 적절한 도구(Python 등)를 꺼내 쓰는 **'모듈형 지능'** 을 구축하는 방법입니다. 사용자는 복잡한 설정을 매번 반복할 필요 없이, 잘 설계된 기술 폴더를 Claude의 경로에 넣어두는 것만으로도 자신만의 강력한 AI 비서를 완성할 수 있습니다 [23:12](http://www.youtube.com/watch?v=vEvytl7wrGM&t=1392).
 
 **관련 영상 URL:** [http://www.youtube.com/watch?v=vEvytl7wrGM](http://www.youtube.com/watch?v=vEvytl7wrGM)
 
@@ -1402,7 +1402,7 @@ Claude Skills는 단순한 프롬프트 저장을 넘어, AI가 스스로 전문
 
 ### 1. Claude Skills의 정의와 강력한 효율성
 
-**Claude Skills** 는 반복적이고 구체적인 작업을 수행하기 위해 구조화된 **마크다운(Markdown) 파일들의 모음**입니다 [01:06](http://www.youtube.com/watch?v=thxXGxYIwUI&t=66).
+**Claude Skills** 는 반복적이고 구체적인 작업을 수행하기 위해 구조화된 **마크다운(Markdown) 파일들의 모음** 입니다 [01:06](http://www.youtube.com/watch?v=thxXGxYIwUI&t=66).
 
 기본적인 Claude Code가 모든 일을 적당히 잘하는 '제너럴리스트'라면, Skills를 장착한 Claude는 프론트엔드 디자인이나 결제 시스템 구축 같은 특정 분야의 '스페셜리스트'가 됩니다 [01:01](http://www.youtube.com/watch?v=thxXGxYIwUI&t=61). 특히 기존의 'Claude Rules' 방식은 모든 대화마다 지침을 불러와서 비용과 컨텍스트(기억 용량)를 낭비하는 반면, Skills는 **해당 작업이 필요할 때만 선택적으로 로드**되기 때문에 훨씬 경제적이고 지능적입니다 [01:36](http://www.youtube.com/watch?v=thxXGxYIwUI&t=96).
 
