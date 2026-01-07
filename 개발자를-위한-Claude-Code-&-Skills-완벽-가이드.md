@@ -4,7 +4,7 @@
 @tags: AI, claude-code, claude-skills, agent-skills, Claude.write
 -->
 
-# 개발자를 위한 Claude 완벽 가이드 [#](https://claude.ai/public/artifacts/23166f8e-c850-4599-ad49-ff4ca4758779)
+# 개발자를 위한 Claude Code & Skills 완벽 가이드 [#](https://claude.ai/public/artifacts/23166f8e-c850-4599-ad49-ff4ca4758779)
 ## Claude Code & Skills 실전 활용 매뉴얼
 
 ---
