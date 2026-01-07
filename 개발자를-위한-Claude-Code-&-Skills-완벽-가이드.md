@@ -8,6 +8,7 @@
 ## Claude Code & Skills 실전 활용 매뉴얼
 
 ---
+
 ## 목차
 
 1. [환경 설정](#1-환경-설정)
@@ -1659,7 +1660,7 @@ None
 
 **`.github/workflows/claude-verify.yml`:**
 
-~~~yaml
+```yaml
 name: Claude Verification
 
 on: [push, pull_request]
@@ -1691,7 +1692,7 @@ jobs:
         
       - name: Security audit
         run: bun audit
-~~~
+```
 
 ---
 
@@ -1748,7 +1749,7 @@ Closes #
 - [ ] 문서 업데이트
 - [ ] 브레이킹 체인지 여부 표시
 ```
-```
+~~~
 
 ### CLAUDE.md 공유
 
@@ -1762,7 +1763,7 @@ nit: 여기서 enum 대신 type을 사용하는 게 좋겠습니다
 1. CLAUDE.md에 규칙 추가
 2. 커밋 생성
 3. PR에 푸시
-~~~
+```
 
 ---
 
