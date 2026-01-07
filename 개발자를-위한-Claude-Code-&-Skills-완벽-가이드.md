@@ -1,4 +1,4 @@
-# 개발자를 위한 Claude Code & Skills 완벽 가이드
+# 개발자를 위한 Claude 완벽 가이드
 ## Claude Code & Skills 실전 활용 매뉴얼
 
 ---
@@ -99,7 +99,7 @@ your-project/
 
 ### 기본 템플릿
 
-```markdown
+~~~markdown
 # Claude Development Guide
 
 ## 프로젝트 개요
@@ -247,7 +247,7 @@ type Status = "active" | "inactive";
 - API 문서: `/docs/api.md`
 - 데이터베이스 스키마: `/docs/schema.md`
 - 배포 가이드: `/docs/deployment.md`
-```
+~~~
 
 ### WHAT, WHY, HOW 프레임워크
 
@@ -258,7 +258,7 @@ type Status = "active" | "inactive";
 ### 조건부 규칙
 
 **`.claude/rules/api-rules.md`:**
-```markdown
+~~~markdown
 ---
 paths: src/api/**/*.ts
 ---
@@ -293,7 +293,7 @@ export async function handler(
 ## 인증/인가
 - 모든 보호된 엔드포인트에 `@authenticated` 데코레이터
 - 권한 체크는 미들웨어에서
-```
+~~~
 
 ---
 
@@ -316,7 +316,7 @@ my-skill/
 
 **`.claude/skills/frontend-design/skill.md`:**
 
-```markdown
+~~~markdown
 ---
 name: Frontend Design
 description: 현대적이고 전문적인 UI/UX를 생성하는 Skill
@@ -477,13 +477,13 @@ transition-timing-function: ease-in;
 - 로그인 페이지: `examples/login-page.tsx`
 - 대시보드: `examples/dashboard.tsx`
 - 랜딩 페이지: `examples/landing.tsx`
-```
+~~~
 
 ### API 생성기 Skill
 
 **`.claude/skills/api-generator/skill.md`:**
 
-```markdown
+~~~markdown
 ---
 name: API Generator
 description: RESTful API 엔드포인트를 표준 형식으로 생성
@@ -752,7 +752,7 @@ app.use('/api/users', userRoutes);
 - [ ] API 문서 업데이트
 - [ ] 입력 검증 스키마 작성
 - [ ] 에러 핸들링 구현
-```
+~~~
 
 ---
 
@@ -762,7 +762,7 @@ app.use('/api/users', userRoutes);
 
 **`.claude/commands/commit-push-pr.md`:**
 
-```markdown
+~~~markdown
 # Commit, Push, and Create PR
 
 작업을 커밋하고 푸시한 후 PR을 자동 생성합니다.
@@ -885,13 +885,13 @@ if ! command -v gh &> /dev/null; then
   exit 0
 fi
 ```
-```
+~~~
 
 ### GitHub 이슈 수정 명령어
 
 **`.claude/commands/fix-github-issue.md`:**
 
-```markdown
+~~~markdown
 # Fix GitHub Issue
 
 GitHub 이슈를 읽고 자동으로 수정합니다.
@@ -995,7 +995,7 @@ gh issue comment $ISSUE_NUM \
 2. 해결 전략 수립
 3. 영향 범위 파악
 4. 승인 후 실행
-```
+~~~
 
 ---
 
@@ -1974,4 +1974,4 @@ import type { User } from '@myapp/shared';
 
 ---
 
-**이 문서는 계속 진화합니다. 새로운 팁이나 개선사항을 발견하면 CLAUDE.md처럼 이 가이드도 업데이트하세요!**</parameter>
+**이 문서는 계속 진화합니다. 새로운 팁이나 개선사항을 발견하면 CLAUDE.md처럼 이 가이드도 업데이트하세요!**
