@@ -4043,3 +4043,582 @@ description: 클릭 가능한 HTML 프로토타입 생성
 - 회사의 **표준 템플릿**으로 발전
 
 **Good Luck!** 🚀</parameter>
+
+---
+
+Claude에서 PPT를 만드는 방법과 양식 정의/호출/사용 방법을 상세히 설명해드리겠습니다.
+
+## Claude에서 PPT 작업하는 3가지 방법
+
+### 방법 1: 마크다운으로 내용 생성 → PowerPoint로 변환
+
+**Skill 파일에 양식 정의:**
+
+```markdown
+---
+name: Company PPT Template
+description: 회사 표준 PPT 양식
+---
+
+# 회사 PPT 양식
+
+## 슬라이드 구조
+
+### 표지
+- 로고 위치: 좌측 상단
+- 제목: 중앙, 48pt, 굵게
+- 부제: 중앙, 24pt
+- 발표자/날짜: 우측 하단
+
+### 목차
+- 제목: "목차" (좌측 상단)
+- 번호 리스트 (좌측 정렬)
+- 각 항목은 2줄 이내
+
+### 내용 슬라이드
+- 제목: 상단, 32pt
+- 본문: 3-5 불릿 포인트
+- 이미지 영역: 우측 또는 하단
+- 페이지 번호: 우측 하단
+
+## 디자인 가이드
+
+### 색상
+- Primary: #0066FF
+- Secondary: #00D9C0
+- Text: #1A1A1A
+- Background: #FFFFFF
+
+### 폰트
+- 제목: Pretendard Bold
+- 본문: Pretendard Regular
+
+### 레이아웃 규칙
+- 여백: 상하좌우 2cm
+- 제목과 본문 간격: 1cm
+- 불릿 포인트 간격: 0.5cm
+```
+
+**사용 방법:**
+
+```
+"Company PPT Template Skill을 사용해서 
+'AI 도입 제안서' 발표 자료를 만들어줘. 
+총 10장, 15분 발표용"
+```
+
+**Claude 출력 (마크다운):**
+
+```markdown
+# Slide 1: 표지
+---
+제목: AI 도입 제안서
+부제: 업무 효율 3배 향상 프로젝트
+발표자: 홍길동
+날짜: 2026.01.08
+
+[디자인 노트]
+- 배경: 화이트
+- 로고: 좌측 상단 배치
+- 제목 색상: #0066FF
+
+---
+
+# Slide 2: 목차
+---
+1. 현재 문제점
+2. AI 도입 필요성
+3. 제안 솔루션
+4. 기대 효과
+5. 실행 계획
+
+---
+
+# Slide 3: 현재 문제점
+---
+## 업무 비효율 현황
+
+• 반복 작업에 주당 15시간 소요
+• 문서 작성 일관성 부족
+• 팀 간 커뮤니케이션 비용 증가
+
+[그래프 영역]
+- 막대 그래프: 업무별 시간 소요
+- 데이터: 반복작업 40%, 회의 25%, 문서작성 20%...
+```
+
+**PowerPoint로 변환:**
+1. 이 마크다운을 복사
+2. PowerPoint 열기
+3. 템플릿 선택 (또는 빈 프레젠테이션)
+4. 각 슬라이드에 내용 붙여넣기
+5. 회사 디자인 가이드 적용
+
+---
+
+### 방법 2: HTML 프레젠테이션 (Reveal.js) - 즉시 사용 가능
+
+**Skill 정의 + 즉시 생성:**
+
+Claude에게 요청:
+
+```
+"회사 디자인으로 HTML 프레젠테이션을 만들어줘.
+
+양식:
+- Primary 색상: #0066FF
+- 폰트: Pretendard
+- 슬라이드 전환: 페이드
+
+내용:
+1. 표지: 'AI 도입 제안서'
+2. 목차
+3. 문제점 (3가지)
+4. 솔루션 (핵심 기능 3가지)
+5. ROI 분석 (표 형식)
+6. 일정
+7. Q&A
+
+Reveal.js 사용해서 바로 볼 수 있게 만들어줘"
+```
+
+**Claude가 생성하는 Artifact (HTML):**
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>AI 도입 제안서</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/white.css">
+  <style>
+    :root {
+      --primary-color: #0066FF;
+      --text-color: #1A1A1A;
+    }
+    
+    .reveal h1, .reveal h2 {
+      color: var(--primary-color);
+      font-family: 'Pretendard', sans-serif;
+    }
+    
+    .reveal {
+      font-family: 'Pretendard', sans-serif;
+      font-size: 32px;
+    }
+    
+    .reveal .slides section {
+      text-align: left;
+      padding: 40px;
+    }
+    
+    .title-slide {
+      text-align: center !important;
+    }
+    
+    .title-slide h1 {
+      font-size: 72px;
+      margin-bottom: 20px;
+    }
+    
+    /* 표 스타일 */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    
+    th {
+      background: var(--primary-color);
+      color: white;
+      padding: 15px;
+    }
+    
+    td {
+      padding: 15px;
+      border-bottom: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      
+      <!-- Slide 1: 표지 -->
+      <section class="title-slide">
+        <h1>AI 도입 제안서</h1>
+        <h3>업무 효율 3배 향상 프로젝트</h3>
+        <p style="margin-top: 100px;">
+          <small>발표자: 홍길동 | 2026.01.08</small>
+        </p>
+      </section>
+      
+      <!-- Slide 2: 목차 -->
+      <section>
+        <h2>목차</h2>
+        <ol style="font-size: 36px; line-height: 1.8;">
+          <li>현재 문제점</li>
+          <li>AI 도입 필요성</li>
+          <li>제안 솔루션</li>
+          <li>기대 효과 (ROI)</li>
+          <li>실행 계획</li>
+        </ol>
+      </section>
+      
+      <!-- Slide 3: 문제점 -->
+      <section>
+        <h2>현재 문제점</h2>
+        <ul style="font-size: 32px; line-height: 1.8;">
+          <li>⏰ 반복 작업에 주당 15시간 소요</li>
+          <li>📝 문서 작성 일관성 부족</li>
+          <li>💬 팀 간 커뮤니케이션 비용 증가</li>
+        </ul>
+        <div style="margin-top: 50px; text-align: center;">
+          <p style="font-size: 48px; color: var(--primary-color); font-weight: bold;">
+            → 생산성 40% 저하
+          </p>
+        </div>
+      </section>
+      
+      <!-- Slide 4: 솔루션 -->
+      <section>
+        <h2>제안 솔루션</h2>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 40px;">
+          <div style="background: #f5f5f5; padding: 30px; border-radius: 10px;">
+            <h3 style="color: var(--primary-color);">🤖 AI 문서 생성</h3>
+            <p>기획서, 보고서 자동 작성</p>
+          </div>
+          <div style="background: #f5f5f5; padding: 30px; border-radius: 10px;">
+            <h3 style="color: var(--primary-color);">📊 데이터 분석</h3>
+            <p>자동 인사이트 도출</p>
+          </div>
+          <div style="background: #f5f5f5; padding: 30px; border-radius: 10px;">
+            <h3 style="color: var(--primary-color);">💡 아이디어 발굴</h3>
+            <p>브레인스토밍 지원</p>
+          </div>
+          <div style="background: #f5f5f5; padding: 30px; border-radius: 10px;">
+            <h3 style="color: var(--primary-color);">✅ 품질 검증</h3>
+            <p>자동 리뷰 및 개선안</p>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Slide 5: ROI -->
+      <section>
+        <h2>기대 효과 (ROI)</h2>
+        <table style="margin-top: 30px;">
+          <thead>
+            <tr>
+              <th>항목</th>
+              <th>현재</th>
+              <th>AI 도입 후</th>
+              <th>개선율</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>기획서 작성 시간</td>
+              <td>3일</td>
+              <td>1일</td>
+              <td style="color: var(--primary-color); font-weight: bold;">▼ 67%</td>
+            </tr>
+            <tr>
+              <td>회의 준비 시간</td>
+              <td>2시간</td>
+              <td>30분</td>
+              <td style="color: var(--primary-color); font-weight: bold;">▼ 75%</td>
+            </tr>
+            <tr>
+              <td>주간 절약 시간</td>
+              <td>-</td>
+              <td>15시간</td>
+              <td style="color: var(--primary-color); font-weight: bold;">+37.5%</td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="margin-top: 40px; text-align: center; font-size: 42px;">
+          <strong style="color: var(--primary-color);">ROI: 6개월 내 300%</strong>
+        </p>
+      </section>
+      
+      <!-- Slide 6: 일정 -->
+      <section>
+        <h2>실행 계획</h2>
+        <div style="margin-top: 40px;">
+          <div style="margin-bottom: 30px;">
+            <h3 style="color: var(--primary-color);">Phase 1 (1-2월)</h3>
+            <ul>
+              <li>팀 교육 및 온보딩</li>
+              <li>파일럿 프로젝트 (기획팀)</li>
+            </ul>
+          </div>
+          <div style="margin-bottom: 30px;">
+            <h3 style="color: var(--primary-color);">Phase 2 (3-4월)</h3>
+            <ul>
+              <li>전사 확대 적용</li>
+              <li>Skills 라이브러리 구축</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="color: var(--primary-color);">Phase 3 (5-6월)</h3>
+            <ul>
+              <li>성과 측정 및 최적화</li>
+              <li>고급 기능 도입</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Slide 7: Q&A -->
+      <section class="title-slide">
+        <h1>Q&A</h1>
+        <p style="font-size: 36px; margin-top: 100px;">
+          질문 있으신가요?
+        </p>
+      </section>
+      
+    </div>
+  </div>
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      transition: 'fade',
+      controls: true,
+      progress: true,
+      center: false,
+      width: 1280,
+      height: 720,
+    });
+  </script>
+</body>
+</html>
+```
+
+**장점:**
+- ✅ 즉시 브라우저에서 프레젠테이션 가능
+- ✅ 키보드 화살표로 슬라이드 넘기기
+- ✅ 모바일/태블릿에서도 작동
+- ✅ PDF로 출력 가능 (브라우저 인쇄 기능)
+
+---
+
+### 방법 3: Google Slides API 연동 (고급)
+
+**실무 워크플로우:**
+
+```markdown
+1. Skill에서 슬라이드 내용 생성
+2. Google Slides API로 자동 생성
+3. 회사 템플릿 자동 적용
+```
+
+**Skill 정의:**
+
+```markdown
+---
+name: Google Slides Generator
+description: Google Slides로 자동 생성
+---
+
+# Google Slides 생성 Skill
+
+## 출력 형식
+
+JSON 형식으로 슬라이드 데이터 생성:
+
+```json
+{
+  "presentation": {
+    "title": "프레젠테이션 제목",
+    "theme": "company_template",
+    "slides": [
+      {
+        "type": "title",
+        "title": "메인 제목",
+        "subtitle": "부제목"
+      },
+      {
+        "type": "content",
+        "title": "슬라이드 제목",
+        "bullets": [
+          "포인트 1",
+          "포인트 2"
+        ]
+      },
+      {
+        "type": "table",
+        "title": "데이터 테이블",
+        "data": [...]
+      }
+    ]
+  }
+}
+```
+
+## 템플릿 ID
+- 경영진 보고용: 1a2b3c4d5e
+- 팀 공유용: 6f7g8h9i0j
+- 외부 발표용: k1l2m3n4o5
+```
+
+**사용 시:**
+
+```python
+# Claude Code에서
+import json
+from google.oauth2 import service_account
+from googleapiclient.discovery import build
+
+# 1. Claude에게 내용 생성 요청
+presentation_data = claude.generate_slides_content(
+    topic="AI 도입 제안",
+    template="company_template"
+)
+
+# 2. Google Slides API로 생성
+slides_service = build('slides', 'v1', credentials=creds)
+presentation = slides_service.presentations().create(
+    body=presentation_data
+).execute()
+
+print(f"프레젠테이션 생성 완료: {presentation['presentationId']}")
+```
+
+---
+
+## 실전 팁: 양식 재사용하기
+
+### 방법 A: 프로젝트에 양식 저장
+
+Claude.ai에서:
+
+1. **프로젝트 생성**: "발표 자료 제작"
+2. **Project Knowledge에 추가**:
+
+```markdown
+# 우리 회사 PPT 표준 양식
+
+[위의 양식 내용 전체 붙여넣기]
+```
+
+3. **사용**: 해당 프로젝트에서 대화 시작
+```
+"표준 양식으로 신제품 출시 발표 자료 만들어줘 (12장)"
+```
+
+### 방법 B: 슬래시 명령어로 빠른 호출
+
+```markdown
+# .claude/commands/ppt.md
+
+표준 PPT 양식으로 프레젠테이션을 만듭니다.
+
+사용법: /ppt [제목] [슬라이드 수] [발표 시간]
+
+예: /ppt "신제품 출시" 15 "20분"
+
+[양식 정의...]
+```
+
+### 방법 C: Skills 파일로 관리
+
+```bash
+.claude/
+├── skills/
+│   └── company-ppt/
+│       ├── skill.md          # 메인 양식
+│       ├── templates/
+│       │   ├── executive.md  # 경영진용
+│       │   ├── internal.md   # 내부용
+│       │   └── external.md   # 외부용
+│       └── examples/
+│           └── sample.md     # 예시
+```
+
+---
+
+## 추천 워크플로우
+
+**일상 업무용 (가장 실용적):**
+
+1. Claude에서 마크다운으로 내용 생성
+2. PowerPoint 템플릿 열기
+3. 내용 복사-붙여넣기
+4. 회사 디자인 적용 (5-10분)
+
+**빠른 프레젠테이션 (데모/워크샵):**
+
+1. Claude에서 HTML 프레젠테이션 생성
+2. 브라우저에서 바로 발표
+3. 필요시 PDF로 저장
+
+**완전 자동화 (개발 가능 시):**
+
+1. Claude Code에서 스크립트 실행
+2. Google Slides API로 자동 생성
+3. 템플릿 자동 적용
+
+---
+
+Claude.ai와 Claude Code에서 PPT를 만드는 방식은 크게 두 가지로 나뉩니다. **(1) 웹 서비스(Claude.ai)의 내장 기능**을 사용하는 방식과 **(2) Claude Code(CLI) 및 Agent Skills API**를 통해 코드로 제어하는 방식입니다.
+
+양식(Template) 정의 및 호출 방법은 각 방식에 따라 아래와 같이 다릅니다.
+
+---
+
+## 1. Claude.ai (웹/데스크탑 앱) 사용 시
+
+Claude.ai의 **'Upgraded file creation'** (실험실 기능)을 활용하는 방법입니다.
+
+* **양식 정의**: 사용자가 평소 사용하는 **기업 표준 PPT 템플릿(`.pptx`) 파일** 자체가 정의서가 됩니다.
+* **호출 및 사용 방법**:
+1. **설정**: `Settings` -> `Features` -> `Experimental`에서 **"Upgraded file creation and analysis"**를 활성화합니다.
+2. **업로드**: 채팅창에 자신의 PPT 템플릿 파일을 업로드합니다.
+3. **호출**: "첨부된 템플릿의 디자인과 레이아웃을 유지하면서 [주제]에 대한 발표 자료를 만들어줘"라고 요청합니다.
+4. **결과**: Claude가 내부적으로 Python 코드를 실행하여 템플릿의 슬라이드 마스터와 스타일을 분석한 뒤, 그 양식에 맞춰 내용을 채운 새 PPT 파일을 생성해 줍니다.
+
+
+
+---
+
+## 2. Claude Code 및 Agent Skills (개발자용)
+
+터미널 기반의 Claude Code나 API를 사용할 때는 **'Skill'**이라는 단위로 기능을 호출합니다.
+
+* **양식 정의**:
+* **SKILL.md**: 기술의 사용법과 워크플로우를 정의하는 문서입니다. 여기에 "템플릿의 특정 인덱스 슬라이드를 복제하라"는 식의 로직을 기술합니다.
+* **Python 스크립트**: 실제 PPT를 조작하는 `python-pptx` 라이브러리 기반의 코드를 작성하여 양식을 제어합니다.
+
+
+* **호출 및 사용 방법**:
+* **내장 Skill 호출**: Claude Code에서 별도의 설정 없이 "Create a presentation from template.pptx"라고 명령하면, Anthropic이 제공하는 기본 `pptx` Skill이 실행됩니다.
+* **사용자 정의 Skill**: `public/pptx/SKILL.md`와 같은 경로에 자신만의 템플릿 처리 로직을 담은 Skill을 생성하고, Claude에게 "이 Skill을 사용해서 PPT를 만들어"라고 지시할 수 있습니다.
+
+
+
+### [표] 방식별 비교
+
+| 구분 | Claude.ai (웹) | Claude Code / Agent Skills |
+| --- | --- | --- |
+| **주요 대상** | 일반 사용자 | 개발자 및 파워 유저 |
+| **양식 지정** | 파일 직접 업로드 | `SKILL.md` 및 소스 코드 정의 |
+| **제어 방식** | 자연어 프롬프트 | CLI 명령어 및 스크립트 실행 |
+| **핵심 라이브러리** | (비공개) | `python-pptx`, `PptxGenJS` 등 |
+
+---
+
+## 3. 실무 팁: 'Artifacts'를 활용한 양식 정의
+
+파일을 직접 생성하기 전에 **HTML/React(Artifacts)** 기능을 사용하여 레이아웃을 먼저 정의할 수도 있습니다.
+
+1. Claude에게 "McKinsey 스타일의 16:9 슬라이드 레이아웃을 React Artifact로 먼저 보여줘"라고 요청합니다.
+2. 디자인이 마음에 들면 "이 레이아웃 구조 그대로 PPT 파일로 변환해줘"라고 요청하여 최종 결과물을 얻는 방식이 가장 가독성이 높습니다.
+
+> **주의**: 현재 이 기능들은 점진적으로 배포 중이므로, 설정에서 해당 옵션이 보이지 않는다면 상위 플랜(Pro, Team 등) 사용 여부를 확인해 보시기 바랍니다.
+
+더 구체적으로 **어떤 라이브러리(python-pptx 등)를 사용한 코드 예시**가 궁금하신가요?
+
+[Claude Code로 PPT 자동화하는 방법](https://www.youtube.com/watch?v=F6JTJ9GeSOY)
+이 영상은 Claude Code의 기술(Skills)을 활용하여 PPT와 같은 문서 생성 과정을 자동화하고 역설계하는 구체적인 워크플로우를 설명해 줍니다.
