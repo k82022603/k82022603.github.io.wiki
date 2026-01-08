@@ -34,7 +34,7 @@
 
 #### 파일명: `meeting-notes.md`
 
-```markdown
+~~~markdown
 ---
 name: 회의록 자동 정리
 description: 메모를 체계적인 회의록으로 변환
@@ -140,7 +140,7 @@ description: 메모를 체계적인 회의록으로 변환
 일시: 2026년 1월 15일 (수) 14:00
 안건: 상세 기획서 검토 및 개발 일정 확정
 ```
-```
+~~~
 
 ---
 
@@ -148,7 +148,7 @@ description: 메모를 체계적인 회의록으로 변환
 
 #### 파일명: `simple-spec.md`
 
-```markdown
+~~~markdown
 ---
 name: 간단한 기획서 템플릿
 description: 5페이지 이내의 간단한 기능 기획서 작성
@@ -283,13 +283,13 @@ description: 5페이지 이내의 간단한 기능 기획서 작성
 - [ ] 리스크를 고려했는가?
 ```
 
----
+~~~
 
 ### SKILL 3: 이메일 작성 도우미
 
 #### 파일명: `email-writer.md`
 
-```markdown
+~~~markdown
 ---
 name: 이메일 작성 도우미
 description: 업무 상황별 적절한 이메일 작성
@@ -481,7 +481,7 @@ API 연동 설계를 위해 관련 문서가 필요합니다.
 
 홍길동
 ```
-```
+~~~
 
 ---
 
@@ -491,7 +491,7 @@ API 연동 설계를 위해 관련 문서가 필요합니다.
 
 #### 파일명: `requirements-spec.md`
 
-```markdown
+~~~markdown
 ---
 name: 상세 요구사항 정의서
 description: 개발팀 전달용 완전한 요구사항 문서 작성
@@ -937,7 +937,7 @@ Product (상품)
 - [ ] 일정 현실적이고 버퍼 포함
 - [ ] 이해관계자 검토 완료
 - [ ] 개발팀 기술 검토 완료
-```
+~~~
 
 ---
 
@@ -945,7 +945,7 @@ Product (상품)
 
 #### 파일명: `user-scenario.md`
 
-```markdown
+~~~markdown
 ---
 name: 사용자 시나리오 생성기
 description: 페르소나 기반 상세 사용자 시나리오 작성
@@ -1185,7 +1185,7 @@ description: 페르소나 기반 상세 사용자 시나리오 작성
 
 5. **실패 경험(품절)의 대응이 이탈을 막는다**
    → 대안 제시가 핵심
-```
+~~~
 
 ---
 
@@ -1193,7 +1193,7 @@ description: 페르소나 기반 상세 사용자 시나리오 작성
 
 #### 파일명: `competitor-analysis.md`
 
-```markdown
+~~~markdown
 ---
 name: 경쟁사 분석 리포트
 description: 체계적인 경쟁사 벤치마킹 문서 작성
@@ -1456,7 +1456,7 @@ Threats (위협):
 
 **업데이트 계획**:
 이 분석은 [날짜]에 업데이트 예정
-```
+~~~
 
 ---
 
@@ -1464,7 +1464,7 @@ Threats (위협):
 
 #### 파일명: `ux-writing.md`
 
-```markdown
+~~~markdown
 ---
 name: UX Writing 가이드
 description: 사용자 경험을 고려한 UI 텍스트 작성
@@ -1775,9 +1775,8 @@ Step 3:
 - [ ] 접근성을 고려했는가? (스크린 리더)
 ```
 
----
+~~~
 
-(계속...)
 
 ## 고급 Skills (전문 작업용)
 
@@ -1785,7 +1784,7 @@ Step 3:
 
 #### 파일명: `information-architecture.md`
 
-```markdown
+~~~markdown
 ---
 name: 정보구조(IA) 설계
 description: 서비스의 정보 구조와 네비게이션 설계
@@ -1999,7 +1998,7 @@ Task: "이번 주 배송 예정인 상품을 확인하세요"
 2. **메뉴 네이밍 가이드**: 각 메뉴의 명칭과 설명
 3. **네비게이션 규칙**: 어떤 상황에서 어떤 네비게이션 사용
 4. **URL 구조**: 정보 구조를 반영한 URL 설계
-```
+~~~
 
 ---
 
@@ -2007,7 +2006,7 @@ Task: "이번 주 배송 예정인 상품을 확인하세요"
 
 #### 파일명: `dev-spec-converter.md`
 
-```markdown
+~~~markdown
 ---
 name: 개발자용 명세서 변환기
 description: 기획서를 개발 명세서로 변환
@@ -2362,7 +2361,7 @@ const handleAddToCart = async (productId: string) => {
 - [ ] 화면별 구현 사항 작성
 - [ ] 우선순위 및 일정 합의
 - [ ] 개발팀 기술 리뷰 완료
-```
+~~~
 
 ---
 
@@ -2370,7 +2369,7 @@ const handleAddToCart = async (productId: string) => {
 
 #### 파일명: `ab-test-design.md`
 
-```markdown
+~~~markdown
 ---
 name: A/B 테스트 설계
 description: 데이터 기반 의사결정을 위한 A/B 테스트 계획
@@ -2683,7 +2682,7 @@ A/B 테스트 시작 전:
 - [ ] 기술적 구현 완료
 - [ ] 분석 도구 설정
 - [ ] 팀 합의 및 승인
-```
+~~~
 
 ---
 
@@ -2693,7 +2692,7 @@ A/B 테스트 시작 전:
 
 #### 파일명: `figma-integration.md`
 
-```markdown
+~~~markdown
 ---
 name: Figma 연계 Skills
 description: 기획 내용을 Figma 작업에 최적화된 형식으로 변환
@@ -2872,7 +2871,7 @@ description: 기획 내용을 Figma 작업에 최적화된 형식으로 변환
 3. 수정 반영
 4. 최종 승인
 5. 개발 핸드오프
-```
+~~~
 
 ---
 
@@ -2883,7 +2882,7 @@ description: 기획 내용을 Figma 작업에 최적화된 형식으로 변환
 
 ### 출력 형식
 
-```markdown
+~~~markdown
 # Figma 컴포넌트 명세서
 
 ## Button 컴포넌트
@@ -2961,13 +2960,13 @@ description: 기획 내용을 Figma 작업에 최적화된 형식으로 변환
   border-radius: 12px;
 }
 ```
-```
+~~~
 
 ---
 
 ## Skill 11-3: Figma 핸드오프 체크리스트
 
-```markdown
+~~~markdown
 # Figma 핸드오프 체크리스트
 
 ## 디자인 완성도
@@ -3044,13 +3043,13 @@ description: 기획 내용을 Figma 작업에 최적화된 형식으로 변환
 - [ ] 질문 받을 시간 확보
 ```
 
----
+~~~
 
 ### SKILL 12: 발표 자료(PPT) 제작
 
 #### 파일명: `presentation-maker.md`
 
-```markdown
+~~~markdown
 ---
 name: 발표 자료(PPT) 제작
 description: 기획 내용을 설득력 있는 프레젠테이션으로 변환
@@ -3259,7 +3258,7 @@ description: 기획 내용을 설득력 있는 프레젠테이션으로 변환
 - 기술 스택
 - 상세 일정표
 - 참고 자료
-```
+~~~
 
 ---
 
@@ -3267,7 +3266,7 @@ description: 기획 내용을 설득력 있는 프레젠테이션으로 변환
 
 ### 구조 (30분 워크샵 형식, 15-20장)
 
-```markdown
+~~~markdown
 ## 표지
 
 # 프로젝트명
@@ -3463,13 +3462,13 @@ CartItem {
 ### 피드백 부탁드립니다
 - 개선할 점
 - 추가로 고려해야 할 것
-```
+~~~
 
 ---
 
 ## Skill 12-3: PPT 디자인 가이드
 
-```markdown
+~~~markdown
 # PPT 디자인 가이드
 
 ## 레이아웃 원칙
@@ -3564,7 +3563,7 @@ CartItem {
 - 1시간 발표: 30-40장
 
 **원칙**: 1장당 1분 (여유있게)
-```
+~~~
 
 ---
 
@@ -3572,7 +3571,7 @@ CartItem {
 
 #### 파일명: `interactive-prototype.md`
 
-```markdown
+~~~markdown
 ---
 name: 인터랙티브 프로토타입
 description: 클릭 가능한 HTML 프로토타입 생성
@@ -4001,7 +4000,7 @@ description: 클릭 가능한 HTML 프로토타입 생성
 - [ ] 이해관계자 피드백 반영
 ```
 
----
+~~~
 
 ## 마무리
 
@@ -4045,8 +4044,6 @@ description: 클릭 가능한 HTML 프로토타입 생성
 **Good Luck!** 🚀</parameter>
 
 ---
-
-Claude에서 PPT를 만드는 방법과 양식 정의/호출/사용 방법을 상세히 설명해드리겠습니다.
 
 ## Claude에서 PPT 작업하는 3가지 방법
 
@@ -4561,6 +4558,8 @@ Claude.ai에서:
 3. 템플릿 자동 적용
 
 ---
+
+**Claude.ai와 Claude Code에서 PPT를 만드는 방식**
 
 Claude.ai와 Claude Code에서 PPT를 만드는 방식은 크게 두 가지로 나뉩니다. **(1) 웹 서비스(Claude.ai)의 내장 기능**을 사용하는 방식과 **(2) Claude Code(CLI) 및 Agent Skills API**를 통해 코드로 제어하는 방식입니다.
 
