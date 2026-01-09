@@ -1,3 +1,9 @@
+<!--
+@date: 2026-01-08 21:00:00 +0900
+@categories: AI, Claude Skills
+@tags: AI, claude-code, claude-skills, Claude.write
+-->
+
 # 웹기획자를 위한 Claude Skills 완벽 가이드 [#](https://claude.ai/public/artifacts/fd0bf59c-46f6-4b96-b6c8-ddfe2106073a)
 ## 기획 업무를 혁신하는 AI 활용법
 
