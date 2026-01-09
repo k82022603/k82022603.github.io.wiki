@@ -7,7 +7,6 @@
 # Claude Code + Antigravity 완전 통합 마스터 가이드 [#](https://claude.ai/public/artifacts/727addac-7908-46bc-a5b6-6e4a56a3cf10)
 
 **2026년 최고의 AI 개발 환경 구축 완전판**
-
 ---
 
 ## 목차
@@ -1403,7 +1402,7 @@ claude "Create Prisma schema for products"
 
 **Generated: `prisma/schema.prisma`**
 
-```prisma
+```
 model Product {
   id          String   @id @default(uuid())
   name        String
