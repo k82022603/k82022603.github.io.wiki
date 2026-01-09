@@ -1,10 +1,9 @@
 <!--
 @date: 2026-01-04 09:20:00 +0900
-@categories: AI, Vibe Coding
+@categories: AI, Claude Code
 @tags: AI, claude-code, sub-agents, vibe-coding, Developer, Medium, Claude.write, Gemini.write
 @mermaid: true
 -->
-
 
 # Claude Code Subagents 완벽 가이드  [#](https://code.claude.com/docs/en/sub-agents)
 
