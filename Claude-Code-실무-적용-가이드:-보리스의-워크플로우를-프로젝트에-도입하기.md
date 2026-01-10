@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-10 07:00:00 +0900
 @categories: AI, Claude Code
-@tags: AI, claude-code,  , Developer, Claude.write
+@tags: AI, claude-code,  , Developer, Claude.write, Gemini.write
 -->
 
 # Claude Code 실무 적용 가이드: 보리스의 워크플로우를 프로젝트에 도입하기
