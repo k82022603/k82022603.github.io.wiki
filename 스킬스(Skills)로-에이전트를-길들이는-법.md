@@ -3,8 +3,7 @@
 @categories: AI, Claude Skills
 @tags: AI, claude-code, agent-skills, sub-agents, agentic-engineers, Claude.write
 -->
-# 스킬스(Skills)로 에이전트를 길들이는 법 [#](https://claude.ai/public/artifacts/ad717523-69dd-471d-b956-03b6d4931b73)
-
+# 스킬스(Skills)로 에이전트를 길들이는 법 [#](https://claude.ai/public/artifacts/64b389c8-ae4b-4166-a57d-37328a533f2a)
 ## 운영 가능한 자율성을 위한 실무 가이드
 
 ---
@@ -126,6 +125,7 @@ outputs:
 다음은 단계 정의입니다. 작업의 흐름을 명시합니다:
 
 ```yaml
+{% raw %}
 steps:
   - id: calculate_date_range
     description: 보고서 기간 계산
@@ -216,6 +216,7 @@ steps:
       text: "{{steps.generate_report.report_text}}"
     outputs:
       - slack_message_id
+{% endraw %}
 ```
 
 마지막으로 제약 조건입니다. 이 스킬이 폭주하지 않도록 경계를 설정합니다:
@@ -577,8 +578,8 @@ John은 버튼을 클릭합니다. 승인하면, Gateway는 실제 쿼리를 실
 
 스킬로 전환하면서, 우리는 명확한 프로세스를 정의했습니다:
 
-{% raw %}
 ```yaml
+{% raw %}
 name: customer-churn-analysis
 description: 고객 이탈 원인 분석 및 리포트 생성
 
@@ -700,8 +701,8 @@ constraints:
   max_execution_time: 600  # 10분
   max_cost_usd: 5.0
   max_api_calls: 30
-```
 {% endraw %}
+```
 
 이 스킬은 매번 정확히 같은 단계를 따릅니다. 100명의 이탈 고객을 조회하고, 사용 패턴을 분석하고, 지원 티켓을 확인하고, 패턴을 찾고, 제안을 만들고, 리포트를 생성합니다. 순서가 고정되어 있습니다.
 
@@ -718,6 +719,7 @@ constraints:
 우리는 리뷰 프로세스를 스킬로 정의했습니다:
 
 ```yaml
+{% raw %}
 name: pr-review
 description: Pull Request 자동 리뷰
 
@@ -825,6 +827,7 @@ policies:
     condition: steps.security_scan.security_issues | length > 0
     action: REQUIRE_APPROVAL
     reason: 보안 취약점이 발견되었습니다
+{% endraw %}
 ```
 
 이 스킬은 6단계를 따릅니다. PR 정보 조회, 보안 스캔, 코드 품질, 테스트 커버리지, AI 리뷰, 댓글 작성. 매번 같은 순서입니다.
@@ -840,6 +843,7 @@ policies:
 스킬로 바꾸면서, "초기 5분 대응"과 "심층 분석"을 분리했습니다:
 
 ```yaml
+{% raw %}
 name: incident-first-response
 description: 장애 초기 대응 (5분 안에 기본 정보 수집)
 
@@ -990,6 +994,7 @@ constraints:
   max_execution_time: 300  # 5분 엄수
   max_cost_usd: 1.0
   max_api_calls: 15
+{% endraw %}
 ```
 
 이 스킬은 5분 안에 끝나도록 설계되었습니다. `max_execution_time: 300`이 강제합니다. 에이전트가 "더 조사하고 싶다"고 생각해도, 5분이 지나면 강제 종료됩니다.
