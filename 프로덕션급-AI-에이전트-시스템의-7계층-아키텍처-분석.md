@@ -1,9 +1,8 @@
 <!--
 @date: 2026-01-02 14:18:00
 @categories: AI, AI Architecture
-@tags: AI, Material, ai-agent-architecture, Medium, Claude.write
+@tags: AI, Architecture, Material, ai-agent-architecture, Medium, Claude.write
 -->
-
 # 프로덕션급 AI 에이전트 시스템의 7계층 아키텍처 분석
 
 [**Building the 7 Layers of a Production-Grade Agentic AI System**](https://levelup.gitconnected.com/building-the-7-layers-of-a-production-grade-agentic-ai-system-37ee5d941f1c) - Service Layer, Middleware, Context Management and more
