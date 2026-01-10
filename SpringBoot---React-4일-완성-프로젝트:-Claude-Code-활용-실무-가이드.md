@@ -2323,7 +2323,7 @@ Claude Code에게 "사용자 가이드를 작성해줘. 회원가입, 상품 검
 
 운영팀을 위한 가이드를 작성한다. "운영 가이드를 작성해줘. 배포 방법, 모니터링, 로그 확인, 일반적인 문제 해결, 백업/복구 절차를 포함해."
 
-```markdown
+~~~markdown
 # E-Commerce 플랫폼 운영 가이드
 
 ## 1. 배포
@@ -2452,9 +2452,9 @@ docker-compose exec -T postgres psql -U $DB_USER $DB_NAME < backup.sql
 - 프론트엔드 개발자: frontend-team@example.com
 - PL: pl@example.com
 - 인프라: infra@example.com
-```
+~~~
 
-### 6.4 최종 데모와 인수 (17:00-18:00)**
+### 6.4 최종 데모와 인수 (17:00-18:00)
 
 **PM 및 QA와 최종 데모 (17:00-17:30)**
 
