@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-10 08:00:00 +0900
 @categories: AI, Claude Code
-@tags: AI, claude-code,  , MCP, agent-skills, sub-agents, agentic-engineers, Claude.write
+@tags: AI, claude-code, MCP, agent-skills, sub-agents, agentic-engineers, Claude.write
 -->
 
 # MCP, Skill, Agent 완전 가이드 [#](https://claude.ai/public/artifacts/eeb149ce-d367-4ade-aff8-0bf6b5037c32)
