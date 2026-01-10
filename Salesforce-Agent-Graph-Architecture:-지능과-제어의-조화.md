@@ -1,8 +1,9 @@
 <!--
 @date: 2025-12-25 10:12:00
 @categories: AI, AI Architecture
-@tags: AI, Salesforce, agent-graph, ai-agent, Claude.write
+@tags: AI, Architecture, Salesforce, agent-graph, ai-agent, Claude.write
 -->
+
 # Salesforce Agent Graph Architecture: 지능과 제어의 조화 [#](https://claude.ai/public/artifacts/e84df0e3-f23b-4ba2-bc04-7c05863e1288)
 
 ![agent_graph_detailed_architecture](https://raw.githubusercontent.com/k82022603/k82022603.github.io/43073a44ada955a7fbc5eaa0de71171af73eb499/assets/img/agent_graph_detailed_architecture.png)
