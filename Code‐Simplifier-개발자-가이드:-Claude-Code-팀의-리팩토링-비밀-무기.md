@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-09 22:10:00 +0900
 @categories: AI, Claude Code
-@tags: AI, claude-code,  sub-agents, code-refactoring, Developers, Claude.write
+@tags: AI, claude-code,  sub-agents, code-refactoring, Developer, Claude.write
 -->
 
 # Code-Simplifier 개발자 가이드: Claude Code 팀의 리팩토링 비밀 무기 [#](https://claude.ai/public/artifacts/7c1eb609-7547-470a-87c1-2fb3c2d4e624)
-
 ## 들어가며: Claude Code 창시자가 매일 사용하는 도구
 
 ```
