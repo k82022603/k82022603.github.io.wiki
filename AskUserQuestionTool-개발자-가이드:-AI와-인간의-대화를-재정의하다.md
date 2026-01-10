@@ -1,10 +1,11 @@
 <!--
 @date: 2026-01-09 22:00:00 +0900
 @categories: AI, Claude Code
-@tags: AI, claude-code,  claude-code-tools, Developers, Claude.write, Gemini.write
+@tags: AI, claude-code,  claude-code-tools, Developer, Claude.write, Gemini.write
 -->
 
 # AskUserQuestionTool 개발자 가이드: AI와 인간의 대화를 재정의하다 [#](https://claude.ai/public/artifacts/a664337d-dddb-4be0-9027-a59dbb344997)
+
 ## AskUserQuestionTool 개요
 
 **AskUserQuestionTool**은 Anthropic의 개발용 AI CLI 도구인 **Claude Code**에서 제공하는 내장 기능(Tool)으로, AI가 작업을 수행하기 전 사용자에게 필요한 정보를 **역으로 질문**할 때 사용됩니다. (AskUserQuestionTool is a specialized built-in tool for Claude Code, Anthropic's agentic command-line interface (CLI) for developers. It allows the AI to pause its execution and "interview" the user to gather missing information, clarify requirements, or refine technical specifications.)
