@@ -1,6 +1,6 @@
 <!--
 @date: 2025-12-25 10:12:00
-@categories: AI, Architecture
+@categories: AI, AI Architecture
 @tags: AI, Salesforce, agent-graph, ai-agent, Claude.write
 -->
 
