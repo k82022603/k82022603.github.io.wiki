@@ -3,6 +3,7 @@
 @categories: AI, Claude Code
 @tags: AI, Guide, Claude, claude-code, Antigravity, GSD, MCP, Guide, Claude.write
 -->
+
 # GSD Daily Work Log 활용 및 Claude Code + Google Antigravity 통합 전략 가이드 [#](https://claude.ai/public/artifacts/eea8df6a-3086-48b7-84a5-eb59c270d603)
 
 ## 목차
@@ -60,7 +61,7 @@ GSD는 기본적으로 작업 기록을 자동으로 생성하는 시스템입�
 GSD는 프로젝트 진행 중 세 가지 핵심 문서를 지속적으로 업데이트합니다:
 
 **STATE.md - 현재 상태 기록**
-```markdown
+~~~markdown
 # 프로젝트 상태 - 2026년 1월 11일
 
 ## 현재 단계
@@ -99,7 +100,7 @@ Phase 3: 사용자 인증 시스템 구현 (진행 중)
 - 커밋 수: 18개
 - 테스트 커버리지: 72%
 - 평균 작업 완료 시간: 25분/작업
-```
+~~~
 
 **Git 커밋 히스토리 - 자동 생성되는 상세 로그**
 ```bash
@@ -109,6 +110,7 @@ b7e4f2a test(03-03): 세션 만료 테스트 추가
 8c6d1e3 feat(03-02): 로그인 페이지 UI 구현
 5a9b2c7 docs(03-02): 로그인 페이지 완료 요약
 2f8e4a1 feat(03-01): Google OAuth 콜백 처리
+
 ```
 
 **SUMMARY.md - 작업 완료 후 생성되는 요약**
