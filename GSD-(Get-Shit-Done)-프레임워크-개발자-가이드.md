@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-11 12:00:00 +0900
 @categories: AI, Claude Code
-@tags: AI, Guide, Claude, claude-code, context-rot, context-engineering, GSD, Framework, Claude.write, Gemini.write
+@tags: AI, Guide, Claude, claude-code, context-rot, context-engineering, GSD, Framework, Claude.write
 -->
 
 # GSD (Get Shit Done) 프레임워크 개발자 가이드
