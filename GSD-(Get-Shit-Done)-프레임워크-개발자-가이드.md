@@ -3,6 +3,7 @@
 @categories: AI, Claude Code
 @tags: AI, Guide, Claude, claude-code, context-rot, context-engineering, GSD, Framework, claude-code-plugin, Claude.write
 -->
+
 # GSD (Get Shit Done) 프레임워크 개발자 가이드
 
 ## 목차
@@ -26,8 +27,8 @@ GSD(Get Shit Done)는 Claude Code를 위해 설계된 메타 프롬프팅, 컨�
 - 대규모 언어 모델(LLM)은 대화가 길어질수록(컨텍스트 창이 채워질수록) 효율성이 떨어지는 '컨텍스트 부패' 현상이 발생합니다
 - GSD는 각 작업을 개별 서브 에이전트(Sub-agent) 컨텍스트에서 실행하여, 매번 신선한 컨텍스트 창(약 20만 토큰)을 활용함으로써 이 문제를 해결합니다
 
->- 참고 동영상 : [**The New Claude Code Meta**](https://www.youtube.com/watch?v=SqmXS8q_2BM)
->- GSD (Get Shit Done) is a context engineering framework that sits on top of Claude Code and solves the biggest problems solo developers face when building full products — context degradation, shoddy memory between sessions, and Claude having to guess your intent.  
+- GSD (Get Shit Done) is a context engineering framework that sits on top of Claude Code and solves the biggest problems solo developers face when building full products — context degradation, shoddy memory between sessions, and Claude having to guess your intent.  
+- 참고 동영상 : [**The New Claude Code Meta**](https://www.youtube.com/watch?v=SqmXS8q_2BM)
 
 
 ### GSD의 핵심 가치
@@ -74,6 +75,7 @@ GSD의 설치는 매우 간단합니다. npx를 통해 최신 버전을 직접 �
 
 ```bash
 npx get-shit-done-cc
+
 ```
 
 설치 프로그램이 실행되면 다음 중 하나를 선택할 수 있습니다:
@@ -96,6 +98,7 @@ npx get-shit-done-cc -g
 npx get-shit-done-cc --local
 # 또는
 npx get-shit-done-cc -l
+
 ```
 
 #### 방법 3: GitHub에서 직접 클론 (개발자용)
@@ -106,6 +109,7 @@ GSD의 소스 코드를 수정하거나 기여하고 싶다면 GitHub에서 직�
 git clone https://github.com/glittercowboy/get-shit-done.git
 cd get-shit-done
 node bin/install.js --local
+
 ```
 
 이 방법은 `./.claude/` 디렉토리에 설치되며, 기여하기 전에 수정 사항을 테스트하는 데 유용합니다.
@@ -116,6 +120,7 @@ node bin/install.js --local
 
 ```bash
 /gsd:help
+
 ```
 
 GSD의 모든 명령어 목록과 사용법이 표시되면 설치가 성공적으로 완료된 것입니다.
@@ -130,6 +135,7 @@ Claude Code를 실행할 때 다음 플래그를 사용합니다:
 
 ```bash
 claude --dangerously-skip-permissions
+
 ```
 
 이 방법은 모든 명령어를 자동으로 승인하므로 GSD가 중단 없이 작동합니다.
