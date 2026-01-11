@@ -1,16 +1,22 @@
-# Claude SKILL 파일 배치 및 실행 개발자 가이드
+<!--
+@date: 2026-01-11 19:00:00 +0900
+@categories: AI, Claude Skills
+@tags: AI, Guide, claude-skills, Developer, Claude.write
+-->
+
+# Claude SKILL 파일 배치 및 실행 개발자 가이드 [#](https://claude.ai/public/artifacts/c4f92dbf-6e42-433f-a47e-cb2d33bbc94f)
 
 ## 목차
-1. [SKILL 시스템 개요](#skill-시스템-개요)
-2. [SKILL 파일 구조](#skill-파일-구조)
-3. [SKILL 작성 기본](#skill-작성-기본)
-4. [SKILL 배치 방법](#skill-배치-방법)
-5. [SKILL 실행 및 트리거](#skill-실행-및-트리거)
-6. [고급 SKILL 패턴](#고급-skill-패턴)
-7. [SKILL 디버깅](#skill-디버깅)
-8. [실전 예시 모음](#실전-예시-모음)
-9. [팀 협업 및 공유](#팀-협업-및-공유)
-10. [트러블슈팅](#트러블슈팅)
+- [SKILL 시스템 개요](#skill-시스템-개요)
+- [SKILL 파일 구조](#skill-파일-구조)
+- [SKILL 작성 기본](#skill-작성-기본)
+- [SKILL 배치 방법](#skill-배치-방법)
+- [SKILL 실행 및 트리거](#skill-실행-및-트리거)
+- [고급 SKILL 패턴](#고급-skill-패턴)
+- [SKILL 디버깅](#skill-디버깅)
+- [실전 예시 모음](#실전-예시-모음)
+- [팀 협업 및 공유](#팀-협업-및-공유)
+- [트러블슈팅](#트러블슈팅)
 
 ---
 
@@ -200,7 +206,7 @@ def get_user(user_id):
 
 ### 3. 고급 SKILL 예시 (조건부 로직 포함)
 
-```markdown
+~~~markdown
 # 다국어 기술 문서 작성
 
 ## 목적
@@ -292,7 +298,7 @@ Git 브랜치는 마치 나무의 가지처럼, 메인 코드에서 분리하여
 - 사용자가 독자 수준을 명시하면 그대로 따름
 - 첫 응답 후 사용자 반응으로 수준 재조정
 - 기술 문서는 코드 예시 필수 포함
-```
+~~~
 
 ---
 
@@ -599,7 +605,7 @@ override: true  # 다른 SKILL보다 우선
 
 ### 디버깅 모드 SKILL
 
-```markdown
+~~~markdown
 # SKILL 디버깅 모드
 
 ## 목적
@@ -649,11 +655,11 @@ Claude:
 --- 실제 응답 ---
 [코드 리뷰 결과]
 ```
-```
+~~~
 
 ### SKILL 성능 측정
 
-```markdown
+~~~markdown
 # SKILL 효과성 측정
 
 ## 메트릭
@@ -673,7 +679,7 @@ Claude:
 ## 개선 제안
 만족도가 낮은 경우:
 "SKILL을 어떻게 개선하면 좋을까요?"
-```
+~~~
 
 ---
 
@@ -681,7 +687,7 @@ Claude:
 
 ### 예시 1: Git 커밋 메시지 SKILL
 
-```markdown
+~~~markdown
 # Git 커밋 메시지 작성
 
 ## 목적
@@ -738,11 +744,11 @@ docs(readme): Add installation instructions
 Include step-by-step guide for local development setup
 covering npm install and environment configuration.
 ```
-```
+~~~
 
 ### 예시 2: SQL 쿼리 최적화 SKILL
 
-```markdown
+~~~markdown
 # SQL 쿼리 최적화
 
 ## 목적
@@ -792,11 +798,11 @@ covering npm install and environment configuration.
 
 ### 예상 성능 개선
 - 실행 시간: X초 → Y초 (Z% 개선)
-```
+~~~
 
 ### 예시 3: 에러 메시지 분석 SKILL
 
-```markdown
+~~~markdown
 # 에러 메시지 분석 및 해결
 
 ## 목적
@@ -897,7 +903,7 @@ npm install
 - package.json의 dependencies에 express 버전 명시
 - .gitignore에 node_modules 추가
 - CI/CD에서 npm ci 사용
-```
+~~~
 
 ---
 
@@ -942,7 +948,7 @@ team-skills/
 
 ### README.md 예시
 
-```markdown
+~~~markdown
 # 팀 SKILL 저장소
 
 ## 사용 방법
@@ -991,7 +997,7 @@ ls skills/backend/python/
 2. 최소 2명의 승인 필요
 3. CI 통과 확인
 4. Merge
-```
+~~~
 
 ### SKILL 공유 프로세스
 
