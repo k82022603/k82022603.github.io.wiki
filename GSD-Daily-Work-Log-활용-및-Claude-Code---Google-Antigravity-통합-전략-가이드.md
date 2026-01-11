@@ -3,8 +3,7 @@
 @categories: AI, Claude Code
 @tags: AI, Guide, Claude, claude-code, Antigravity, GSD, MCP, Guide, Claude.write
 -->
-
-# GSD Daily Work Log 활용 및 Claude Code + Google Antigravity 통합 전략 가이드
+# GSD Daily Work Log 활용 및 Claude Code + Google Antigravity 통합 전략 가이드 [#](https://claude.ai/public/artifacts/eea8df6a-3086-48b7-84a5-eb59c270d603)
 
 ## 목차
 1. [개요](#개요)
