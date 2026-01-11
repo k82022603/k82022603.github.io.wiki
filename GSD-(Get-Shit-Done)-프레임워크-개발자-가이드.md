@@ -1,6 +1,6 @@
 <!--
 @date: 2026-01-11 12:00:00 +0900
-@categories: AI, Guide
+@categories: AI, Claude Code
 @tags: AI, Guide, Claude, claude-code, context-rot, context-engineering, Framework, Claude.write, Gemini.write
 -->
 
