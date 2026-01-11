@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-11 12:00:00 +0900
 @categories: AI, Claude Code
-@tags: AI, Guide, Claude, claude-code, context-rot, context-engineering, Framework, Claude.write, Gemini.write
+@tags: AI, Guide, Claude, claude-code, context-rot, context-engineering, GSD, Framework, Claude.write, Gemini.write
 -->
 
 # GSD (Get Shit Done) 프레임워크 개발자 가이드
@@ -22,6 +22,10 @@
 
 ## GSD란 무엇인가
 GSD(Get Shit Done)는 Claude Code를 위해 설계된 메타 프롬프팅, 컨텍스트 엔지니어링, 그리고 스펙 기반 개발 시스템입니다. 이 프레임워크는 AI 도구가 가진 고질적인 문제들을 해결하고, 개발자가 아이디어를 실제 배포 가능한 애플리케이션으로 체계적이고 반복 가능하게 변환할 수 있도록 돕습니다.
+
+**핵심 해결 과제: 컨텍스트 부패 (Context Rot)**
+- 대규모 언어 모델(LLM)은 대화가 길어질수록(컨텍스트 창이 채워질수록) 효율성이 떨어지는 '컨텍스트 부패' 현상이 발생합니다
+- GSD는 각 작업을 개별 서브 에이전트(Sub-agent) 컨텍스트에서 실행하여, 매번 신선한 컨텍스트 창(약 20만 토큰)을 활용함으로써 이 문제를 해결합니다
 
 >- 참고 동영상 : [**The New Claude Code Meta**](https://www.youtube.com/watch?v=SqmXS8q_2BM)
 >- GSD (Get Shit Done) is a context engineering framework that sits on top of Claude Code and solves the biggest problems solo developers face when building full products — context degradation, shoddy memory between sessions, and Claude having to guess your intent.  
