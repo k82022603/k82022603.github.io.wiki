@@ -3,7 +3,6 @@
 @categories: AI, Claude Code
 @tags: AI, Guide, Claude, claude-code, context-rot, context-engineering, GSD, Framework, Claude.write
 -->
-
 # GSD (Get Shit Done) 프레임워크 개발자 가이드
 
 ## 목차
