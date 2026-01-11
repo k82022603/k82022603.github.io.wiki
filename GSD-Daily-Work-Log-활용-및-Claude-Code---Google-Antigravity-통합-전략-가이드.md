@@ -1,3 +1,9 @@
+<!--
+@date: 2026-01-11 13:00:00 +0900
+@categories: AI, Claude Code
+@tags: AI, Guide, Claude, claude-code, Antigravity, GSD, MCP, Guide, Claude.write
+-->
+
 # GSD Daily Work Log 활용 및 Claude Code + Google Antigravity 통합 전략 가이드
 
 ## 목차
@@ -148,7 +154,7 @@ GSD의 자동 기록을 활용하여 체계적인 Daily Work Log를 만드는 �
 GSD 커스텀 명령어를 생성하여 하루 작업을 요약합니다:
 
 `.claude/commands/daily-log.md`:
-```markdown
+~~~markdown
 # /daily-log 명령어
 
 오늘 수행한 모든 작업을 Daily Work Log 형식으로 요약합니다.
@@ -205,7 +211,7 @@ GSD 커스텀 명령어를 생성하여 하루 작업을 요약합니다:
 
 ## 파일 저장 위치
 `.planning/daily-logs/YYYY-MM-DD.md`
-```
+~~~
 
 #### 사용 방법
 
@@ -226,7 +232,7 @@ GSD는 자동으로:
 일일 로그를 기반으로 주간 및 월간 요약을 생성하는 명령어:
 
 `.claude/commands/weekly-summary.md`:
-```markdown
+~~~markdown
 # /weekly-summary 명령어
 
 지난 주의 모든 Daily Work Log를 분석하여 주간 요약을 생성합니다.
@@ -271,7 +277,7 @@ Phase 3: ██░░░░░░░░ 25%
 - [ ] [우선순위 2]
 - [ ] [우선순위 3]
 ```
-```
+~~~
 
 #### 3단계: 팀 공유 및 협업
 
@@ -280,7 +286,7 @@ GSD의 Daily Work Log를 팀과 공유하는 워크플로우:
 **Slack 통합 예시**
 
 `.claude/commands/share-daily-log.md`:
-```markdown
+~~~markdown
 # /share-daily-log 명령어
 
 오늘의 Daily Work Log를 Slack 채널에 공유합니다.
@@ -329,7 +335,7 @@ GSD의 Daily Work Log를 팀과 공유하는 워크플로우:
   ]
 }
 ```
-```
+~~~
 
 #### 4단계: 성과 추적 대시보드
 
@@ -2488,7 +2494,7 @@ echo "Dashboard available at: http://localhost:8000/activity-dashboard.html"
 **Slack 자동 포스팅:**
 
 `.claude/commands/auto-share-daily-log.md`:
-```markdown
+~~~markdown
 # /auto-share-daily-log 설정
 
 매일 자동으로 Daily Work Log를 생성하고 Slack에 공유합니다.
@@ -2532,7 +2538,7 @@ chmod +x .claude/scripts/auto-daily-share.sh
 # 매일 오후 6시 30분에 실행
 30 18 * * * cd /path/to/project && .claude/scripts/auto-daily-share.sh
 ```
-```
+~~~
 
 ---
 
