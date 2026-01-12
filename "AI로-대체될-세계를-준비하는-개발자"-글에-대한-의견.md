@@ -1,10 +1,9 @@
 <!--
-@date: 2026-01-14 00:11:00 +0900
+@date: 2026-01-13 00:11:00 +0900
 @categories: AI, Material
 @tags: AI, Developer, Claude.write
 -->
-
-# AI로 대체될 세계를 준비하는 개발자-글에 대한 의견 [#](https://claude.ai/public/artifacts/5d6461c8-997f-4705-bb78-61bf5a6f95f8)
+# "AI로 대체될 세계를 준비하는 개발자" 글에 대한 의견 [#](https://claude.ai/public/artifacts/5d6461c8-997f-4705-bb78-61bf5a6f95f8)
 
 ## 글의 핵심 가치와 의의
 
