@@ -3,11 +3,12 @@
 @categories: AI, Material
 @tags: AI, Developer, Claude.write
 -->
+
 # AI로 대체될 세계를 준비하는 개발자 글에 대한 의견 [#](https://claude.ai/public/artifacts/5d6461c8-997f-4705-bb78-61bf5a6f95f8)
 
 ## 글의 핵심 가치와 의의
 
-[**AI로 대체될 세계를 준비하는 개발자**](https://velog.io/@jeonjay/AI%EB%A1%9C-%EB%8C%80%EC%B2%B4%EB%90%A0-%EC%84%B8%EA%B3%84%EB%A5%BC-%EC%A4%80%EB%B9%84%ED%95%98%EB%8A%94-%EA%B0%9C%EB%B0%9C%EC%9E%90)
+
 
 이 글은 현재 개발자 커뮤니티에서 혼재되어 있는 AI 시대 준비론을 OpenAI의 AGI 로드맵이라는 시간축 위에 체계적으로 배치했다는 점에서 큰 의미가 있다. 대부분의 논의가 "지금 당장 무엇을 해야 하는가"에 집중하는 반면, 이 글은 2027년 Agents 시대, 2029년 Innovators 시대, 2031년 Organizations 시대로 구분하여 각 시기별로 필요한 역량이 근본적으로 다르다는 점을 명확히 했다. 특히 "현재 이야기되는 AI 활용 역량들이 고작 3-5년의 유효기간을 가진다"는 지적은 많은 개발자들이 놓치고 있는 중요한 통찰이다.
 
