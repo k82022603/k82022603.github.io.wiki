@@ -3,11 +3,12 @@
 @categories: AI, Material
 @tags: AI, claude-code, vibe-coding, Claude.write
 -->
+
 # 비개발 PM의 Claude Code 활용기에 대한 분석과 의견 [#](https://claude.ai/public/artifacts/0a00fa89-d2bd-44de-9aaa-02bc71e4d2c0)
 
 ## 들어가며
 
-[기획에서 배포까지: 비개발 PM의 클로드 코드 활용기 | 요즘IT](https://yozm.wishket.com/magazine/detail/3546/)
+[기획에서 배포까지: 비개발 PM의 클로드 코드 활용기](https://yozm.wishket.com/magazine/detail/3546/)
 
 라인플러스 정덕범 PM의 Claude Code 활용 사례는 2025년 이후 AI 시대의 소프트웨어 개발 패러다임 전환을 보여주는 상징적인 이야기입니다. 문과 출신 비개발자가 6,000라인이 넘는 코드를 관리하며 실제 서비스를 운영하게 된 과정은, 단순히 개인의 성공담을 넘어 AI가 가져올 업무 환경의 근본적 변화를 예고하고 있습니다.
 
