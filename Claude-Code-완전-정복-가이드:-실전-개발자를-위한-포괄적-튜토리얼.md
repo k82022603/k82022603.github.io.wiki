@@ -8,6 +8,8 @@
 
 ## 들어가며
 
+[**The complete claude code tutorial**](https://x.com/eyad_khrais/status/2010076957938188661?s=46)
+
 이 가이드는 7년차 소프트웨어 엔지니어이자 현직 스타트업 CTO가 Amazon, Disney, Capital One에서의 경험과 엔터프라이즈 에이전트 개발 실무를 통해 습득한 Claude Code 활용 노하우를 집대성한 것입니다. 수백만 명의 사용자를 대상으로 하는 시스템을 구축하면서 배운 실전 지식을, Claude Code를 통해 견고한 프로덕션 시스템을 만들고자 하는 개발자들을 위해 공유합니다.
 
 ## 1. 코딩하기 전에 먼저 생각하라
