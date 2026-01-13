@@ -400,7 +400,7 @@ COMMUNITY_SUMMARY_PROMPT = """당신은 지식 그래프 커뮤니티 분석 전
     ]
 }}
 """
-
+{% endraw %}
 def generate_community_summary(llm_client, entities, relationships):
     """단일 커뮤니티에 대한 LLM 요약 생성"""
     
@@ -433,7 +433,7 @@ def generate_community_summary(llm_client, entities, relationships):
         logger.debug(f"응답 내용: {response.content}")
         return None
 ```
-{% endraw %}
+
 ### 3.4 배치 처리 및 비용 최적화
 
 수십 개의 커뮤니티를 요약하려면 상당한 LLM 비용이 발생할 수 있습니다. DeepSeek을 활용하면 이 비용을 크게 줄일 수 있습니다.
