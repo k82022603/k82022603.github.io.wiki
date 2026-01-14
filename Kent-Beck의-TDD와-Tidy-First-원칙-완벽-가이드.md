@@ -3,7 +3,6 @@
 @categories: AI, Vibe Coding
 @tags: AI,  vibe-coding, KentBeck, TDD, tidy-first, Developer, Guide, Claude.write
 -->
-
 # Kent Beck의 TDD와 Tidy First 원칙 완벽 가이드 [#](https://claude.ai/public/artifacts/c2dc7193-77ba-44ba-9455-2f8bf83f5fb2)
 
 ## 들어가며
