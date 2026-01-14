@@ -1,9 +1,11 @@
 <!--
 @date: 2026-01-14 22:30:00 +0900
 @categories: AI, Vibe Coding
-@tags: AI,  vibe-coding, KentBeck, augmented-coding, Developer, Claude.write
+@tags: AI, vibe-coding, KentBeck, augmented-coding, Developer, Claude.write
 -->
+
 # Kent Beck의 Augmented Coding: AI 시대의 새로운 프로그래밍 패러다임 [#](https://claude.ai/public/artifacts/71c637f5-2f47-4b70-ab2b-c19c85f6a306)
+
 
 - 관련글 : [Kent Beck의 TDD와 Tidy First 원칙 완벽 가이드](https://k82022603.github.io/posts/kent-beck%EC%9D%98-tdd%EC%99%80-tidy-first-%EC%9B%90%EC%B9%99-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C/)
 
