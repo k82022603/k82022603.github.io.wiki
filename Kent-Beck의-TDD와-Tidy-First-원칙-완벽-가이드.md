@@ -1,10 +1,11 @@
 <!--
 @date: 2025-12-24 19:00:00 +0900
-@categories: AI, Vibe Coding
-@tags: AI, vibe-coding, KentBeck, TDD, tidy-first, Guide, Claude.write
+@categories: TechStack, Software Architecture
+@tags: software-methodology, software-design, KentBeck, TDD, tidy-first, Guide, Claude.write
 -->
 
 # Kent Beck의 TDD와 Tidy First 원칙 완벽 가이드 [#](https://claude.ai/public/artifacts/c2dc7193-77ba-44ba-9455-2f8bf83f5fb2)
+
 ## 들어가며
 
 Kent Beck은 소프트웨어 개발 방법론의 선구자입니다. 그가 만든 **Test-Driven Development(TDD)** 와 **Tidy First** 원칙은 단순히 코드를 작성하는 방법이 아니라, 코드의 품질과 유지보수성을 근본적으로 향상시키는 철학입니다.
