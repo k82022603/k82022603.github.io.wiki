@@ -1,7 +1,7 @@
 <!--
 @date: 2025-12-24 18:00:00 +0900
 @categories: AI, Vibe Coding
-@tags: AI,  vibe-coding, 후카츠-프롬프트, fukatsu-prompt, Developer, Guide, Claude.write
+@tags: AI,  vibe-coding, fukatsu-prompt, Developer, Guide, Claude.write
 -->
 
 # 바이브코딩 개발자 가이드: AI와 함께하는 효과적인 개발 전략 [#](https://claude.ai/public/artifacts/7151bb4d-4786-4fcc-a87e-c4072894bb5c)
