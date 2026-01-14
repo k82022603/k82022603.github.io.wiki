@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-14 14:00:00 +0900
 @categories: AI, Claude Code
-@tags: AI, Claude, claude-code, self-hosting, Guide, Claude.write
+@tags: AI, Claude, claude-code, claude-agent-sdk, self-hosting, progressive-disclosure, Immich, Vaultwarden, Readeck, Guide, Claude.write
 -->
 
 # 2026년, 셀프 호스팅의 새로운 시대: Claude Code가 바꾼 홈 서버의 풍경 [#](https://claude.ai/public/artifacts/b6237734-e6df-41b2-bb78-36848a8e3ff4)
