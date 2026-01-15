@@ -1,11 +1,10 @@
 <!--
 @date: 2025-12-24 20:10:00 +0900
-@categories: AI, Claude Code
+@categories: AI, MCP
 @tags: AI, Claude, claude-code, MCP, claude-skills, playwright-mcp, Claude.write
 -->
 
 # Claude Code 실습 프로젝트: 스마트 문서 분석 및 보고서 생성 시스템 [#](https://claude.ai/public/artifacts/0647a22f-4153-4a7e-855b-5c500c53fe02)
-
 ## 목차
 1. [프로젝트 개요](#프로젝트-개요)
 2. [시스템 설계](#시스템-설계)
