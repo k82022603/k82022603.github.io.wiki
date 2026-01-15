@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-11 09:00:00 +0900
-@categories: AI, Claude Skills
+@categories: AI, Agent Skills
 @tags: AI, Material, claude-code, claude-skills, Claude.write
 -->
 
 # SKILL은 왜 잘 작동할까: 원리와 실천의 개발자 가이드 [#](https://claude.ai/public/artifacts/ad7a927e-723e-44fa-b637-ec77c2147115)
-
 ## 들어가며: 질문의 시작
 
 2025년 말에 시작된 하나의 질문이 있습니다. "SKILL은 왜 잘 작동할까?" 이 질문은 단순해 보이지만, AI 시스템의 작동 원리, 프롬프팅의 본질, 그리고 인지 과정의 근본까지 닿아있는 깊은 탐구입니다. 2026년 초에도 이 질문은 계속 진화하고 있으며, "원리와 친해지는 프롬프팅", "원리를 생각하는 프롬프팅"이라는 화두로 이어지고 있습니다.
