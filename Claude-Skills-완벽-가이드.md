@@ -1,12 +1,15 @@
 <!--
 @date: 2026-01-07 11:46:00 +0900
-@categories: AI, Claude Skills
+@categories: AI, Agent Skills
 @tags: AI, Claude.ai, claude-code, claude-skills, agent-skills, Claude.write, Gemini.write
 -->
+
 # Claude Skills 완벽 가이드
+
 ## 초보자부터 중급 사용자를 위한 실전 활용법
 
 ---
+
 
 ## 목차
 
