@@ -1,10 +1,11 @@
 <!--
 @date: 2025-12-24 20:00:00 +0900
-@categories: AI, Claude Code
+@categories: AI, MCP
 @tags: AI, Claude, claude-code, MCP, claude-skills, playwright-mcp, Claude.write
 -->
 
 # Claude Code 기반 지식 관리 에이전트 개발 가이드 [#](https://claude.ai/public/artifacts/efeb0deb-32ce-4aff-ae65-66dd75ed49dd)
+
 ## 개요
 
 Claude Code를 활용하여 문서와 웹 콘텐츠를 자동으로 수집, 분석, 저장하고 재가공하는 지식 관리 에이전트를 구축하는 방법을 소개합니다. 이 시스템은 다양한 형식의 입력 소스를 처리하여 Obsidian, Notion 등의 지식 관리 도구에 자동으로 저장하고, 이를 다시 새로운 콘텐츠로 변환하는 완전 자동화된 워크플로우를 제공합니다.
