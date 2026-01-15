@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-08 20:00:00 +0900
-@categories: AI, Claude Skills
+@categories: AI, Agent Skills
 @tags: AI, claude-code, claude-skills, Claude.write
 -->
 
 # 웹기획자를 위한 Claude Skills 샘플 모음집 [#](https://claude.ai/public/artifacts/0e459e2e-e4d7-4714-8826-4144269317d1)
-
 ## 바로 사용 가능한 실전 Skills
 ---
 
