@@ -459,7 +459,7 @@ Git MCP를 사용하면 Claude Code가 직접 Git 명령을 실행할 수 있습
 
 ### 커스텀 스킬: github_publisher.md
 
-```markdown
+~~~markdown
 # GitHub Publisher Skill
 
 ## 목적
@@ -566,7 +566,7 @@ git_pull --rebase
   }
 }
 ```
-```
+~~~
 
 ### GitHub Actions 설정 (선택)
 
@@ -638,7 +638,7 @@ jobs:
 
 ### CLAUDE.md 설정
 
-```markdown
+~~~markdown
 # Medium Archive Project
 
 당신은 Medium 콘텐츠 수집 및 GitHub 아카이빙 전문 에이전트입니다.
@@ -711,7 +711,7 @@ github_publisher (Git commit & push)
 articles/YYYY/MM/YYYY-MM-DD-article-slug.md
 articles/YYYY/MM/images/article-slug-img-001.png
 ```
-```
+~~~
 
 ### 수집 대상 설정
 
