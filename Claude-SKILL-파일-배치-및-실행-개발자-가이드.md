@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-11 19:00:00 +0900
-@categories: AI, Claude Skills
+@categories: AI, Agent Skills
 @tags: AI, Guide, claude-skills, Developer, Claude.write
 -->
 
 # Claude SKILL 파일 배치 및 실행 개발자 가이드 [#](https://claude.ai/public/artifacts/c4f92dbf-6e42-433f-a47e-cb2d33bbc94f)
-
 ## 목차
 - [SKILL 시스템 개요](#skill-시스템-개요)
 - [SKILL 파일 구조](#skill-파일-구조)
