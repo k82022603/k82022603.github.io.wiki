@@ -1,12 +1,11 @@
 <!--
 @date: 2026-01-11 09:30:00 +0900
-@categories: AI, Claude Skills
+@categories: AI, Agent Skills
 @tags: AI, Guide, claude-skills, Developer, Claude.write
 -->
 
 
 # SKILL 마스터하기: 개발과 활용의 실천 가이드
-
 ## 들어가며: 좋은 SKILL의 조건
 
 SKILL을 만드는 것과 잘 사용하는 것은 동전의 양면입니다. 잘 만들어진 SKILL이라도 적절히 사용하지 못하면 효과가 반감되고, 반대로 평범한 SKILL이라도 상황에 맞게 활용하면 놀라운 결과를 만들 수 있습니다. 이 가이드는 SKILL을 개발하고 활용하는 전 과정을 실천적으로 다룹니다.
