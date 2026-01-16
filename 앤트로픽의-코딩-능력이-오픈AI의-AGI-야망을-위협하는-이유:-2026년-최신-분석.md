@@ -1,12 +1,11 @@
 <!--
 @date: 2026-01-16 08:10:00 +0900
 @categories: AI, Material
-@tags: AI, Material, open-ai, AGI, claude-code, Claude.write
+@tags: AI, Material, Anthropic, OpenAI, AGI, claude-code, Claude.write
 -->
 
 # 앤트로픽의 코딩 능력이 오픈AI의 AGI 야망을 위협하는 이유: 2026년 최신 분석 [#](https://claude.ai/public/artifacts/9e69d962-044e-44f8-9faf-b266b146ffe2)
  
-
 관련기사 [**앤트로픽의 코딩 능력이 오픈AI의 AGI 야망을 위협하는 이유**](https://www.aitimes.com/news/articleView.html?idxno=205538)
 
 ## 서론: 예상보다 빠르게 전개되는 AI 코딩 혁명
