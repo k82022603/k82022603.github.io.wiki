@@ -169,7 +169,7 @@ Antigravity 방식: "OAuth 로그인 기능을 구현해줘. 보안 체크도 �
 ```
 
 **예시 3: 프레임워크 특화 규칙**
-```markdown
+```~markdown
 # React Project Rules
 
 - Use functional components only (no class components)
@@ -615,7 +615,7 @@ export class ApiClient {
 - Test error scenarios
 - Verify retry behavior
 - Check timeout handling
-```
+~~~
 
 #### Skills 설치 위치
 
@@ -658,7 +658,7 @@ export class ApiClient {
 
 Skills 방식:
 - 100개 Skills → 메타데이터만 노출 → 필요한 1개만 로드 → 빠름, 효율적
-~~~
+```
 
 ---
 
