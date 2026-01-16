@@ -1,6 +1,6 @@
 <!--
 @date: 2025-12-07 12:07:46 +0900
-@categories: AI, AI Agent
+@categories: AI, Material
 @tags: AI, deep-mind, Antigravity, Claude.write
 -->
 
