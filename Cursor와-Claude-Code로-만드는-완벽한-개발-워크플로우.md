@@ -1,10 +1,13 @@
 <!--
 @date: 2025-12-27 09:40:00 +0900
-@categories: AI, Vibe Coding, Guide
+@categories: AI, Claude Code
 @tags: AI, Developer, vibe-coding, claude-code, Cursor, Guide, Claude.write
 -->
 
+
+
 # Cursor와 Claude Code로 만드는 완벽한 개발 워크플로우 [#](https://claude.ai/public/artifacts/38c332c7-cd1f-48c3-a687-87c522bf246b)
+
 ## 두 AI의 조화로운 협력을 통한 현대적 소프트웨어 개발
 
 ## 들어가며: 혼자보다 함께일 때
