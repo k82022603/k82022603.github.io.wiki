@@ -1,12 +1,10 @@
 <!--
 @date: 2026-01-15 07:30:00 +0900
-@categories: AI, Claude Code
+@categories: AI, Claude
 @tags: AI, Claude, claude-code, Claude.write
 -->
 
-
 # Claude Pro Max 플랜 완벽 활용 가이드 [#](https://claude.ai/public/artifacts/25e02791-5ba3-4a57-b12a-db5f02d6f605)
-
 ## 개요
 
 Claude Pro Max 플랜(월 $200)은 단순한 AI 챗봇 구독이 아닙니다. 이는 개발 워크플로우를 근본적으로 재구성할 수 있는 통합 AI 협업 환경입니다. 월 $200라는 비용을 지불하고 있다면, Claude가 제공하는 모든 기능을 적극적으로 활용하여 투자 대비 최대 효과를 얻어야 합니다.
