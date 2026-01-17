@@ -5,7 +5,9 @@
 -->
 
 # Claude Agent SDK 완전 가이드 [#](https://claude.ai/public/artifacts/2b10e4b9-5ebe-4b55-81b4-5829845f1e82)
+
 멀티 에이전트 개인 비서 만들기
+
 ---
 
 ## 📋 목차
@@ -927,7 +929,7 @@ Claude Agent SDK는 시스템 프롬프트를 수정하는 여러 방법을 제�
 **1. CLAUDE.md 파일 (프로젝트 수준)**
 
 ```markdown
-<!-- CLAUDE.md -->
+
 # 프로젝트 컨텍스트
 
 이 프로젝트는 전자상거래 플랫폼입니다.
