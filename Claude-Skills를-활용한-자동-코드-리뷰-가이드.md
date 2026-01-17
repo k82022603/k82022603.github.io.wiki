@@ -1,10 +1,12 @@
 <!--
-@date: 2025-11-05 12:00:00 +0900
+@date: 2025-11-05 13:00:00 +0900
 @categories: AI, Agent Skills
-@tags: AI, Guide, Antigravity, claude-code, agent-skills, Claude.write
+@tags: AI, Guide,  claude-code, agent-skills, Claude.write
 -->
 
+
 # Claude Skills를 활용한 자동 코드 리뷰 가이드 [#](https://claude.ai/public/artifacts/a12d9d2a-0c91-45fb-809d-5fbe81e50303)
+
 
 ## 📋 목차
 
