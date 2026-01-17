@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-03 20:00:00 +0900
-@categories: AI, Vibe Coding
+@categories: AI, Claude Code
 @tags: AI, claude-code, vibe-coding, Developer, Guide, Claude.write
 -->
 
 # Boris Cherny의 Claude Code 실전 사용법 완전 가이드 [#](https://claude.ai/public/artifacts/69a1cceb-0dbc-45f9-8282-fbbff2ecf8b2)
-
 ## 서론: Claude Code 창시자가 직접 공개한 실제 업무 방식
 
 Boris Cherny는 Claude Code의 창시자이자 Anthropic의 Head of Claude Code로서, 2025년 다수의 인터뷰와 공식 블로그를 통해 실전 사용법과 베스트 프랙티스를 공개했습니다. 많은 사람들이 Claude Code를 어떻게 활용해야 할지 궁금해하는 가운데, 그는 자신의 설정이 "놀랍도록 평범할 수 있다"고 전제하면서도, 그 안에는 수년간의 AI 기반 개발 경험이 녹아있는 깊이 있는 통찰이 담겨 있습니다.
