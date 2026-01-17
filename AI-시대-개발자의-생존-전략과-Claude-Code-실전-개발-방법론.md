@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-16 08:30:00 +0900
-@categories: AI, Vibe Coding
+@categories: AI, Claude Code
 @tags: AI, Material, vibe-coding, agentic-coding, claude-code, Claude.write
 -->
 
 # AI 시대 개발자의 생존 전략과 Claude Code 실전 개발 방법론 [#](https://claude.ai/public/artifacts/ff309c24-d68d-4fa5-b7b8-81855cd6a671)
-
 ## 관련 영상
 
 [**30년간 변한 것과 변하지 않는 것 - AI시대 살아 남을 개발자가 가져야 할 능력 - 바이브코딩 개발**](https://www.youtube.com/watch?v=kX5aDS3C1cY)
