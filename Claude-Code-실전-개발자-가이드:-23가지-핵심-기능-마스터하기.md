@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-06 21:00:00 +0900
-@categories: AI, Vibe Coding
+@categories: AI, Claude Code
 @tags: AI, claude-code, Developer, Guide, Claude.write
 -->
 
 # Claude Code 실전 개발자 가이드: 23가지 핵심 기능 마스터하기 [#](https://claude.ai/public/artifacts/02941e6c-d131-428b-9fee-5abed1941a1a)
-
 ## 목차
 - [시작하기 전에](#시작하기-전에)
 - [기본 워크플로우 최적화](#기본-워크플로우-최적화)
