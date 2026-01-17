@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-02 18:45:00
-@categories: AI, Vibe Coding
+@categories: AI, Claude Code
 @tags: AI, vibe-coding, claude-code, ai-agent-architecture, Claude.write
 -->
+
 
 # Windows에서 Claude Code로 프로덕션급 AI 에이전트 시스템 만들기 [#](https://claude.ai/public/artifacts/fc32a932-4bf5-44d5-952c-f94551da21b9)
 
@@ -10,7 +11,6 @@
 > 4시간 만에 7계층 아키텍처 완성하는 실전 가이드
 
 ---
-
 ## 프로젝트 개요
 
 ### 무엇을 만드는가?
