@@ -1,4 +1,8 @@
-
+<!--
+@date: 2025-10-10 21:00:00 +0900
+@categories: AI, AI Agent
+@tags: AI, claude-agent-sdk, claude-code, sub-agents, Claude.write
+-->
 
 # Claude Agent SDK 완전 가이드 [#](https://claude.ai/public/artifacts/2b10e4b9-5ebe-4b55-81b4-5829845f1e82)
 멀티 에이전트 개인 비서 만들기
