@@ -4,7 +4,7 @@
 @tags: AI,  ai-agent, ralph-playbook, software-engineering, Claude.write
 -->
 
-# Claude Code 개발 에이전트의 실전 협업: 의사소통, 진척관리, 품질관리
+# Claude Code 개발 에이전트의 실전 협업: 의사소통, 진척관리, 품질관리 [#](https://claude.ai/public/artifacts/de088d39-2f20-4620-af93-f248ca8c21b7)
 
 ## 목차
 1. [서론: 단일 에이전트에서 에이전트 팀으로](#서론-단일-에이전트에서-에이전트-팀으로)
