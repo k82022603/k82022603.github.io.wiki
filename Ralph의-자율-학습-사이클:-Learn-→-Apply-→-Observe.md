@@ -4,7 +4,7 @@
 @tags: AI,  ai-agent, ralph-playbook, software-engineering, Claude.write
 -->
 
-# Ralph의 자율 학습 사이클: Learn → Apply → Observe
+# Ralph의 자율 학습 사이클: Learn → Apply → Observe [#](https://claude.ai/public/artifacts/15750ea6-551a-4951-a1bd-f519537923b3)
 
 ## 목차
 1. [개요](#개요)
