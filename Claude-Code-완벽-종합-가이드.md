@@ -6,6 +6,7 @@
 
 # Claude Code 완벽 종합 가이드 [#](https://claude.ai/public/artifacts/27970963-e5ec-4adb-ae18-7bcc948f9205)
 
+
 > **Claude Code를 제로부터 마스터까지: 2025년 최신 버전 완전 정복**
 
 ## 관련 GitHUB
@@ -365,8 +366,10 @@ claude -p --max-turns 1 "quick query"
 
 **사용자 정의 명령어 예시:**
 
+`.claude/commands/review.md`
+
 ```markdown
-<!-- .claude/commands/review.md -->
+
 ---
 name: review
 description: 코드 리뷰 수행
@@ -1892,8 +1895,10 @@ Skills는 작업별 재사용 가능한 모듈로, 여러 애플리케이션, AP
 
 **Skill 파일 구조:**
 
+`.claude/skills/security-checklist.md`
+
 ```markdown
-<!-- .claude/skills/security-checklist.md -->
+
 ---
 name: security-checklist
 description: "OWASP Top 10 기반 보안 체크리스트"
@@ -1980,8 +1985,10 @@ claude --skills security-checklist,performance-patterns
 
 **1. Git 워크플로우 Skill**
 
+`.claude/skills/git-workflow.md`
+
 ~~~markdown
-<!-- .claude/skills/git-workflow.md -->
+
 ---
 name: git-workflow
 description: "표준 Git 워크플로우"
@@ -2025,8 +2032,10 @@ description: "표준 Git 워크플로우"
 
 **2. API 설계 Skill**
 
+`.claude/skills/api-design.md`
+
 ~~~markdown
-<!-- .claude/skills/api-design.md -->
+
 ---
 name: api-design
 description: "RESTful API 설계 가이드"
@@ -2074,8 +2083,10 @@ DELETE /api/v1/users/:id      # 삭제
 
 **3. 테스트 전략 Skill**
 
+`.claude/skills/testing-strategy.md`
+
 ~~~markdown
-<!-- .claude/skills/testing-strategy.md -->
+
 ---
 name: testing-strategy
 description: "종합 테스트 전략"
