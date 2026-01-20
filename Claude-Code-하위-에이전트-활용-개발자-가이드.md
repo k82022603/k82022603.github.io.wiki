@@ -1,11 +1,10 @@
 <!--
 @date: 2025-10-19 01:00:00 +0900
-@categories: AI, AI Agent
+@categories: AI, Claude Code
 @tags: AI, claude-code, sub-agents, Developer, Claude.write
 -->
 
 # Claude Code 하위 에이전트 활용 개발자 가이드 [#](https://claude.ai/public/artifacts/0ddad35d-b83f-43a4-a9e5-556c60e05750)
-
 ## 들어가며: 컨텍스트 포화 문제와 하위 에이전트의 탄생
 
 현대 AI 기반 개발 도구의 가장 큰 제약은 바로 컨텍스트 윈도우의 한계입니다. Claude Code와 같은 AI 코딩 도구를 사용하다 보면, 프로젝트 규모가 커질수록 AI가 이전 대화를 잊거나 혼란스러워하는 현상을 경험하게 됩니다. 이는 모든 대화와 코드가 하나의 스레드에 축적되면서 발생하는 '컨텍스트 포화' 문제입니다.
