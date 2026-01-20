@@ -8,6 +8,11 @@
 ## AI 코딩의 새로운 패러다임: 멀티 에이전트 개발 워크플로우
 
 ---
+## 관련영상
+
+[**Claude Code가 미쳤습니다: 일주일 만에 역대급 업데이트 총정리!**](https://www.youtube.com/watch?v=kcNYHW5UF-Y)
+
+---
 
 ## 목차
 
