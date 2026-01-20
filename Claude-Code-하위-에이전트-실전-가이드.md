@@ -1,11 +1,10 @@
 <!--
 @date: 2025-10-19 01:10:00 +0900
-@categories: AI, AI Agent
+@categories: AI, Claude Code
 @tags: AI, claude-code, sub-agents, Developer, Guide, Claude.write
 -->
 
 # Claude Code 하위 에이전트 실전 가이드 [#](https://claude.ai/public/artifacts/845f895b-8366-456b-959f-0bcd929d86c8)
-
 ## 빠른 시작: 5분 만에 하위 에이전트 활용하기
 
 ### 기본 명령어
