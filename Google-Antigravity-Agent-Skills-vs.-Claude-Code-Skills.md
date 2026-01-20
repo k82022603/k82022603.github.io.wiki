@@ -1,10 +1,11 @@
 <!--
 @date: 2026-01-16 04:00:00 +0900
-@categories: AI, Agent Skills
+@categories: AI, Claude Code & Google Antigravity
 @tags: AI, Material, Antigravity, claude-code, agent-skills, Claude.write
 -->
 
 # Google Antigravity Agent Skills vs. Claude Code Skills [#](https://claude.ai/public/artifacts/9bc91c6d-b910-4c8b-9fa7-ab93f9e4c4c7)
+
 ## 동일한 표준, 다른 구현 - 완벽 비교 가이드
 
 > **핵심 발견**: 두 시스템 모두 **동일한 오픈 스탠다드**를 사용합니다!  
