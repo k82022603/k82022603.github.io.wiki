@@ -1,10 +1,11 @@
 <!--
 @date: 2026-01-10 20:30:00 +0900
-@categories: AI, Guide
+@categories: AI, Claude Code
 @tags: AI,  claude-code, vibe-coding, Developer, Guide, Claude.write
 -->
 
 # SpringBoot React 4일 완성 프로젝트: Claude Code 활용 실무 가이드 [#](https://claude.ai/public/artifacts/7592134e-f125-472f-8929-8a856e274a1a)
+
 ## 4일 만에 프로덕션 시스템 구축하기
 
 ---
