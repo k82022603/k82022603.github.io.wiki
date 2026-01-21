@@ -8,6 +8,7 @@
 
 ![image](https://github.com/k82022603/k82022603.github.io/blob/9541531ba529e66930c6f3d8da4cdcf640ad1226/assets/img/619445902_17909108307311844_1685198676965929720_n.jpg){: width="400px"}
 
+
 >
 >PRD 를 만들지 말라고?
 >
@@ -17,7 +18,6 @@
 >
 >https://www.threads.com/@focusrefresh/post/DTv6DmEko-v
 >
-
 
 ## 들어가며
 
