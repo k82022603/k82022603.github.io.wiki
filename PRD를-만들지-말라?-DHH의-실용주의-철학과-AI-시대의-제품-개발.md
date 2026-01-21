@@ -6,6 +6,17 @@
 
 # PRD를 만들지 말라? DHH의 실용주의 철학과 AI 시대의 제품 개발 [#](https://claude.ai/public/artifacts/4e4506e2-bbea-4bcb-8b99-6fe5ec9feaf9)
 
+>
+>PRD 를 만들지 말라고?
+>
+>쓴소리 전문 개발자 DHH 에이전트를 정말 좋아한다, 오늘도 Google AI Studio 써서 급하게 웹사이트 데모 만드느라 PRD도 없이 시작했던 것을 늦게 알아차리고 README 하고 지금까지 작업한 implementation들 퀄러티 리뷰하고, next phase development 계획 짤 목적으로 필요한 PRD draft를 지금이라도 쓰는 게 어떻겠냐고 architect agent 한테 먼저 공손히 여쭤봤다. 아키텍트는 당연히 좋은 생각이라고 추천을 하길래, 그럼 그걸 DHH 한테도 물어보라고 했더니 돌아온 답변이다. 
+>
+>어떤 결정을 하든 그건 각자가 가진 경험과 인사이트에 따라 다르겠지만, 이런 가상 에이전트들과 다양한 아이디어들을 시뮬레이션하고 결정할 수 있다는 것 자체가 신기하고 재밌을 따름이다.
+>
+>https://www.threads.com/@focusrefresh/post/DTv6DmEko-v
+>
+
+
 ## 들어가며
 
 소프트웨어 개발의 세계에서 PRD(Product Requirements Document)는 오랫동안 제품 개발의 필수 문서로 여겨져 왔다. 하지만 Ruby on Rails의 창시자이자 Basecamp의 공동 창업자인 [DHH(David Heinemeier Hansson)](https://dhh.dk/)는 이러한 전통적 접근에 정면으로 도전한다. 더 흥미로운 점은 이제 우리가 AI 에이전트를 통해 DHH와 같은 다양한 개발 철학자들의 관점을 시뮬레이션하고, 실시간으로 의사결정 과정에서 그들의 조언을 받을 수 있다는 것이다.
@@ -246,3 +257,19 @@ DHH의 "PRD를 만들지 말라"는 조언은 충격적이고 도발적이다. �
 - **작성 일자**: 2026-01-21
 - **주제 분류**: #소프트웨어개발 #개발방법론 #PRD #DHH #GettingReal #AI에이전트 #의사결정
 - **참고자료**: DHH의 Getting Real 철학, AI 에이전트 활용 사례
+
+---
+
+## 관련글
+
+```
+
+PRD 를 만들지 말라고?
+
+쓴소리 전문 개발자 DHH 에이전트를 정말 좋아한다, 오늘도 Google AI Studio 써서 급하게 웹사이트 데모 만드느라 PRD도 없이 시작했던 것을 늦게 알아차리고 README 하고 지금까지 작업한 implementation들 퀄러티 리뷰하고, next phase development 계획 짤 목적으로 필요한 PRD draft를 지금이라도 쓰는 게 어떻겠냐고 architect agent 한테 먼저 공손히 여쭤봤다. 아키텍트는 당연히 좋은 생각이라고 추천을 하길래, 그럼 그걸 DHH 한테도 물어보라고 했더니 돌아온 답변이다. 
+
+어떤 결정을 하든 그건 각자가 가진 경험과 인사이트에 따라 다르겠지만, 이런 가상 에이전트들과 다양한 아이디어들을 시뮬레이션하고 결정할 수 있다는 것 자체가 신기하고 재밌을 따름이다.
+
+https://www.threads.com/@focusrefresh/post/DTv6DmEko-v
+
+```
