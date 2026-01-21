@@ -6,7 +6,7 @@
 
 # PRD를 만들지 말라? DHH의 실용주의 철학과 AI 시대의 제품 개발 [#](https://claude.ai/public/artifacts/4e4506e2-bbea-4bcb-8b99-6fe5ec9feaf9)
 
-![image](https://github.com/k82022603/k82022603.github.io/blob/9541531ba529e66930c6f3d8da4cdcf640ad1226/assets/img/619445902_17909108307311844_1685198676965929720_n.jpg){: width="400px"}
+![image](https://github.com/k82022603/k82022603.github.io/blob/main/assets/img/619445902_17909108307311844_1685198676965929720_n.jpg?raw=true){: width="400px"; height="800px"}
 
 
 >
