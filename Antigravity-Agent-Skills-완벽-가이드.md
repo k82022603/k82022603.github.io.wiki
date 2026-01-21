@@ -1991,3 +1991,45 @@ Google Antigravity의 Agent Skills는 단순한 기능이 아니라, AI 개발 �
 ---
 
 **작성일자: 2026-01-21**
+
+---
+
+## 관련글 
+
+```
+안티그래비티 Agent Skills 제대로 안 쓰면
+매번 프롬프트 소설 쓰다가 하루 다 감 ㄹㅇ
+
+요약해서 이렇게 씀.
+
+1) 오픈소스 스킬팩 하나는 무조건 깔아둬
+- GitHub에 Antigravity Awesome Skills 레포 있음.
+- 안티그래비티/Claude Code/Cursor 같이 쓰는 130+ 스킬 모음임.
+- 보안 점검, 린트, 테스트 생성, 성능 분석까지 다 들어있음.
+
+내가 기본으로 켜두는 스킬:
+- using-superpowers 
+ → 에이전트가 "지금 어떤 스킬 쓸지 먼저 고르고 실행"하게 강제함.
+- verification-before-completion 
+ → "끝남"이라고 말하기 전에 테스트/빌드부터 돌리게 만듦.
+
+2) 프로젝트에 붙이는 방법
+- 레포에 /.agent/skills/ 폴더 만들어서 스킬들 복사해둬.
+- 전역 룰에 "항상 using-superpowers 먼저 호출해"라고 적어둬.
+- 그러면 답하기 전에 스킬부터 뒤져보고 실행함.
+
+3) 직접 만드는 스킬 예시
+- korean-saas-landing 
+ → 한국 B2B 랜딩 구조/카피 패턴을 SKILL.md에 정리해둬.
+- nextjs-clean-architecture 
+ → 폴더 구조, 네이밍, 훅/서비스 분리 기준 다 정의해둬.
+
+스킬은 한 번 만들어두면
+그 프로젝트에서 하는 대화마다 계속 재사용됨.
+여기서 효율 차이 벌어짐.
+
+새로운게 나오면 맛은 봐야지￼
+
+https://www.threads.com/@akitect_cat/post/DTvVAAykggl
+
+```
