@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-22 08:30:00 +0900
-@categories: AI, Material
-@tags: AI, claude-code, claude-skills, agent-skills, sub-agents, prompt-engineering, context-engineering, Claude.write
+@categories: AI, Vibe Coding
+@tags: AI, vibe-coding, claude-code, claude-skills, agent-skills, sub-agents, prompt-engineering, context-engineering, Claude.write
 -->
 
 # "딸깍했더니 다 해주더라": Claude Code Skills와 소프트웨어 개발의 패러다임 전환 [#](https://claude.ai/public/artifacts/159dd150-bc00-4712-ac01-930e4d72d01a)
