@@ -1,4 +1,4 @@
-# Google Stitch MCP Server 디자인-개발 워크플로우 가이드 [#]()
+# Google Stitch MCP Server 디자인-개발 워크플로우 가이드 [#](https://claude.ai/public/artifacts/b26f1e4c-eaf4-4544-bf6a-18dea64f7b1e)
 
 > 두 AI 도구의 장점을 결합하여 최고의 디자인-개발 워크플로우 구축하기
 
