@@ -1,6 +1,6 @@
 <!--
 @date: 2026-01-23 06:00:00 +0900
-@categories: AI, Guide
+@categories: AI, MCP
 @tags: AI, Guide, Google, google-cloud, Stitch, MCP, Antigravity, claude-code, Claude.write
 -->
 
