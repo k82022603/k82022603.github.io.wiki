@@ -4,7 +4,7 @@
 @tags: AI, Guide, Google, google-cloud, Stitch, MCP, Antigravity, Claude.write
 -->
 
-# Google Stitch MCP × Antigravity 연동 실전 가이드
+# Google Stitch MCP × Antigravity 연동 실전 가이드 [#](https://claude.ai/public/artifacts/be711c5f-5709-4dbb-9b8d-a8ec2295646e)
 
 ## 목차
 1. [개요](#개요)
