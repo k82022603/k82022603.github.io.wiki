@@ -1855,4 +1855,3 @@ Google Stitch MCP와 Antigravity의 조합은 디자인-개발 워크플로우�
 - davideast/stitch-mcp GitHub: https://github.com/davideast/stitch-mcp
 - Google Antigravity 문서 (공식 URL 확인 필요)
 - Model Context Protocol: https://modelcontextprotocol.io
-
