@@ -1,3 +1,9 @@
+<!--
+@date: 2026-01-24 09:00:00 +0900
+@categories: AI, Claude Code & Google Antigravity
+@tags: AI, Guide, Claude.write
+-->
+
 # Claude Code & Antigravity 개발 도구 완전 가이드
 
 > AI Agent 기반 개발 환경 이해와 실전 활용법 | PPT 변환용 구조화 문서
@@ -1038,7 +1044,7 @@ graph TB
 
 Workflows는 마크다운 형식으로 작성되며, 명확한 단계 구조를 가집니다:
 
-```markdown
+~~~markdown
 # 배포 워크플로우
 
 ## 설명
@@ -1063,7 +1069,7 @@ Vercel에 배포합니다.
 ```bash
 vercel --prod
 ```
-```
+~~~
 
 **구조 설명:**
 1. **제목**: Workflow의 이름
@@ -1077,9 +1083,9 @@ Workflows의 강력한 기능은 **다른 Workflow를 호출**할 수 있다는 
 
 ```mermaid
 flowchart LR
-    A[/full-deploy] --> B[/run-tests]
-    B --> C[/build]
-    C --> D[/deploy]
+    A["/full-deploy"] --> B["/run-tests"]
+    B --> C["/build"]
+    C --> D["/deploy"]
     
     style A fill:#E1BEE7
     style B fill:#FFE082
@@ -1168,7 +1174,7 @@ sequenceDiagram
 
 **2. Git 작업 Workflow**
 
-```markdown
+~~~markdown
 # Git Feature Branch
 
 ## 설명
@@ -1190,7 +1196,7 @@ git commit --allow-empty -m "chore: start {feature_name}"
 ```bash
 git push -u origin feature/{feature_name}
 ```
-```
+~~~
 
 ### 슬라이드 요약
 
@@ -1368,7 +1374,7 @@ Use python-docx library
 
 **2. api-design Skill**
 
-```markdown
+~~~markdown
 ---
 name: api-design
 description: Designs REST API endpoints following best practices.
@@ -1401,7 +1407,7 @@ Bad: GET /getUserOrders?userId=123
 - 400: Bad Request
 - 404: Not Found
 - 500: Server Error
-```
+~~~
 
 ### 슬라이드 요약
 
@@ -2439,6 +2445,6 @@ mindmap
 
 ---
 
-*문서 작성일: 2026-01-24*
-*버전: 3.0 (설명 대폭 보강 + Mermaid 오류 수정)*
-*용도: PPT 변환용 교육 자료 - 완전판*
+- *문서 작성일: 2026-01-24*
+- *버전: 3.0 (설명 대폭 보강 + Mermaid 오류 수정)*
+- *용도: PPT 변환용 교육 자료 - 완전판*
