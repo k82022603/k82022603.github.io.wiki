@@ -1,11 +1,15 @@
 <!--
 @date: 2026-01-25 09:00:00 +0900
 @categories: AI, Claude Code & Google Antigravity
-@tags: AI, ai-browser-agent, Antigravity, claude-code, AI-First, Claude.write
+@tags: AI, ai-browser-agent, Antigravity, claude-code, claude-in-chrome, AI-First, Claude.write
 -->
 
 # AI 브라우저 에이전트 완전 가이드 [#](https://claude.ai/public/artifacts/d82a673e-5933-4f9e-9e74-9971b395dfa8)
 ## Claude in Chrome vs Google Antigravity 심층 분석
+
+## 관련글
+
+[**휴일잡상 : '클로드 인 크롬' 사용후기**](https://www.facebook.com/story.php?story_fbid=25555939524065822&id=100002293768238)
 
 ---
 
