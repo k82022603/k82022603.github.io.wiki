@@ -1,3 +1,9 @@
+<!--
+@date: 2026-01-27 07:10:00 +0900
+@categories: AI, MLOps
+@tags: AI, ai-governance, MLOps, LLM, lama.cpp, vLLM, Claude.write
+-->
+
 # 개인 프로젝트에서 LLM 선택: vLLM vs llama.cpp 실전 가이드 [#](https://claude.ai/public/artifacts/3dc19b0b-545c-4a7e-8fa7-ac6fc19098bd)
 
 ## 관련글
