@@ -10,7 +10,7 @@
 
 [Introduction to PostgreSQL Indexes](https://dlt.github.io/blog/posts/introduction-to-postgresql-indexes/)
 
-[PostgreSQL 인덱스 소개](https://dlt.github.io/blog/posts/introduction-to-postgresql-indexes/)
+[PostgreSQL 인덱스 소개](https://news.hada.io/topic?id=26141)
 
 ## 이 문서의 대상 독자
 
