@@ -1,10 +1,11 @@
 <!--
 @date: 2026-01-27 06:30:00 +0900
 @categories: AI, Agent Skills
-@tags: AI,  skills.sh, add-skill, claude-code, Manim-Skill, Claude.write
+@tags: AI, Skills.sh, add-skill, claude-code, Manim-Skill, Claude.write
 -->
 
 # Manim Skill 완벽 가이드 [#](https://claude.ai/public/artifacts/48535020-c15e-4ca6-bb08-6aa757cd2c59)
+
 ## 3Blue1Brown 스타일 수학 애니메이션을 코드 한 줄로 만드는 시대
 
 ## 관련글
