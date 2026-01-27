@@ -7,6 +7,10 @@
 # Manim Skill 완벽 가이드 [#](https://claude.ai/public/artifacts/48535020-c15e-4ca6-bb08-6aa757cd2c59)
 ## 3Blue1Brown 스타일 수학 애니메이션을 코드 한 줄로 만드는 시대
 
+## 관련글
+
+[https://www.facebook.com/reel/1420565746148392](https://www.facebook.com/reel/1420565746148392)
+
 ---
 
 ## 서론: 무언가를 만들고 싶다면, 이제는 적절한 Skill을 찾으면 된다
