@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-28 02:00:00 +0900
-@categories: AI, Material
+@categories: AI, Vibe Coding
 @tags: AI, Material, vibe-coding, Claude.write
 -->
 
 # AI 코딩(Vibecoding)의 환상과 현실: 2년간의 실험이 말해주는 것 [#](https://claude.ai/public/artifacts/e35d81b0-a8ca-4231-a814-01bc9c283b0b)
-
 ## 관련글
 
 [2년간의 ‘vibecoding’을 끝내고 다시 손으로 코드를 쓰기 시작했다](https://news.hada.io/topic?id=26148)
