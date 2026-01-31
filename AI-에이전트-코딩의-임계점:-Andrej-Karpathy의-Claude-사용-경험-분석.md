@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-27 07:20:00 +0900
 @categories: AI, Material
-@tags: AI, Material,  agentic-coding, AndrejKarpathy, Claude, claude-coding, Claude.write
+@tags: AI, Material,  agentic-coding, AndrejKarpathy, Claude, claude-code, Claude.write
 -->
 
 # AI 에이전트 코딩의 임계점: Andrej Karpathy의 Claude 사용 경험 분석 [#](https://claude.ai/public/artifacts/3e82518f-c8ed-4cf1-935e-40381bf9152a)
-
 ## 관련글
 
 [A few random notes from claude coding quite a bit last few weeks.](https://x.com/karpathy/status/2015883857489522876)
