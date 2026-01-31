@@ -6,6 +6,10 @@
 
 # PostgreSQL이 Elasticsearch를 대체할 수 있는가: BM25 전문 검색의 패러다임 전환 [#](https://claude.ai/public/artifacts/66e212d1-c698-44f2-b84d-1f8136b020e3)
 
+## 관련영상
+
+[**Postgres Just Killed Elasticsearch**](https://www.youtube.com/watch?v=XEiQV4zRC-U)
+
 ## 서론: 검색 엔진 아키텍처의 근본적인 재고찰
 
 현대 애플리케이션 개발에서 검색 기능은 더 이상 선택 사항이 아니라 필수 요구사항이 되었다. 사용자들은 구글과 같은 정교한 검색 경험에 익숙해졌으며, 이제 모든 애플리케이션에서 동일한 수준의 검색 품질을 기대한다. 이러한 요구를 충족하기 위해 많은 조직들은 PostgreSQL과 같은 관계형 데이터베이스와 함께 Elasticsearch와 같은 전용 검색 엔진을 별도로 운영하는 이중 데이터 저장소 아키텍처를 채택해 왔다.
