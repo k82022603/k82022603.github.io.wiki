@@ -6,6 +6,10 @@
 
 # AI 시대, 개발자 역량의 재정의: Anthropic 채용 시험 사례가 던지는 근본적 질문 [#](https://claude.ai/public/artifacts/9bee1c5f-20ce-44b9-b97f-ecd7c4e80be2)
 
+## 관련글
+
+[**Anthropic has to keep revising its technical interview test as Claude improves**](https://techcrunch.com/2026/01/22/anthropic-has-to-keep-revising-its-technical-interview-test-so-you-cant-cheat-on-it-with-claude/)
+
 ## 들어가며: 창조자가 자신의 피조물에게 패배하는 역설
 
 "Claude 새 모델이 나올 때마다 채용 시험을 다시 만들어야 합니다." Anthropic 성능 최적화팀 리드 Tristan Hume의 이 고백은 단순한 일화를 넘어, 우리가 지금 목격하고 있는 기술 변화의 본질을 정확히 포착한다. 2024년부터 사용해온 테이크홈 코딩 테스트를 Claude가 계속해서 '돌파'하고 있다는 것이다. Claude Opus 4는 4시간 내에 대부분의 지원자를 능가했고, Opus 4.5는 2시간 만에 최고 수준 지원자와 동등한 성적을 냈다. 결국 Anthropic은 완전히 새로운 방식의 시험을 설계해야 했고, 기존 시험은 공개하면서 "Opus 4.5를 이길 수 있다면 연락 주세요"라고 남겼다.
