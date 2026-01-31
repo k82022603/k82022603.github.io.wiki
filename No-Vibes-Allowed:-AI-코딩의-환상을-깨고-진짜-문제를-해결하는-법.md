@@ -5,7 +5,6 @@
 -->
 
 # No Vibes Allowed: AI 코딩의 환상을 깨고 진짜 문제를 해결하는 법 [#](https://claude.ai/public/artifacts/b0072219-9c3e-4d31-a7ba-0c2033ce0257)
-
 ## 프롤로그: "Vibes"라는 유혹
 
 "Vibe coding"이라는 말이 있다. 직관적으로, 느낌대로 코딩한다는 의미다. 그리고 AI 코딩 도구의 등장 이후, 이 단어는 새로운 의미를 얻었다. AI에게 막연한 요청을 던지고, AI가 뭔가 그럴듯한 코드를 만들어내면, 그것을 받아들이는 방식. 겉보기에는 작동하는 것 같고, 테스트도 통과하는 것 같으니, "느낌상" 괜찮아 보인다. 그래서 머지한다.
@@ -387,10 +386,10 @@ RPI를 지원하는 도구를 만들어라.
 
 ```markdown
 ## Research
-<!-- Link to research document or summary -->
+// Link to research document or summary
 
 ## Plan  
-<!-- Link to plan document or inline plan -->
+// Link to plan document or inline plan
 
 ## Implementation Status
 - [ ] Step 1: ...
@@ -492,7 +491,7 @@ Research. Plan. Implement.
 ---
 
 **참고 자료:**
-- 원 강연 영상: https://youtu.be/rmvDxxNubIg
+- 원 강연 영상: [No Vibes Allowed: Solving Hard Problems in Complex Codebases – Dex Horthy, HumanLayer](https://youtu.be/rmvDxxNubIg)
 - HumanLayer: https://humanlayer.dev
 
 **작성일: 2026-01-28**
