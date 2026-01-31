@@ -227,7 +227,7 @@ Dex의 답은 명확하다. RPI와 같은 체계적인 워크플로우. 각 단�
 
 ## atmoio와 Dex 사이에서
 
-[atmoio](https://k82022603.github.io/posts/ai-%EC%BD%94%EB%94%A9(vibecoding)%EC%9D%98-%ED%99%98%EC%83%81%EA%B3%BC-%ED%98%84%EC%8B%A4-2%EB%85%84%EA%B0%84%EC%9D%98-%EC%8B%A4%ED%97%98%EC%9D%B4-%EB%A7%90%ED%95%B4%EC%A3%BC%EB%8A%94-%EA%B2%83/)와 [Dex Horthy](https://k82022603.github.io/posts/%EC%A4%91%EB%A0%A5%EC%9D%84-%EA%B1%B0%EC%8A%A4%EB%A5%B4%EB%8B%A4-google-deepmind-antigravity%EC%99%80-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%9A%B0%EC%84%A0-%EA%B0%9C%EB%B0%9C%EC%9D%98-%EC%83%88-%EC%8B%9C%EB%8C%80/). 두 사람은 같은 문제를 다른 방식으로 접근했다.
+[**atmoio**](https://k82022603.github.io/posts/ai-%EC%BD%94%EB%94%A9(vibecoding)%EC%9D%98-%ED%99%98%EC%83%81%EA%B3%BC-%ED%98%84%EC%8B%A4-2%EB%85%84%EA%B0%84%EC%9D%98-%EC%8B%A4%ED%97%98%EC%9D%B4-%EB%A7%90%ED%95%B4%EC%A3%BC%EB%8A%94-%EA%B2%83/)와 **Dex Horthy**. 두 사람은 같은 문제를 다른 방식으로 접근했다.
 
 atmoio는 AI 코딩을 시도했다가 실패했다. 그는 "slop"을 만들었고, 결국 다시 손으로 코드를 쓰기로 했다. 그의 결론은 "AI는 아직 준비되지 않았다"였다.
 
