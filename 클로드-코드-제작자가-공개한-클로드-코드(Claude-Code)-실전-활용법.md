@@ -1,11 +1,10 @@
 <!--
 @date: 2026-01-07 16:15:00 +0900
 @categories: AI, Claude Code
-@tags: AI, claude-code, vibe-coding, Developer, Guide, Claude.write
+@tags: AI, BorisCherny, claude-code, vibe-coding, Developer, Guide, Claude.write
 -->
 
 # 클로드 코드 제작자가 공개한 클로드 코드(Claude Code) 실전 활용법 [#](https://claude.ai/public/artifacts/8ab87524-a78d-40cf-83d8-5aa7784f112b)
-
 ## AI 코딩 에이전트를 인간 노동력처럼 활용하는 방법
 
 - **관련기사** : ['클로드 코드' 제작자가 공개한 제품 사용법이 화제가 된 이유는](https://www.aitimes.com/news/articleView.html?idxno=205321)
