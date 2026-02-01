@@ -1,10 +1,11 @@
 <!--
 @date: 2026-01-31 23:50:00 +0900
-@categories: AI, Agentic AI n AI Coding Agents (20260131)
+@categories: AI, Agentic AI & AI Coding Agents (20260131)
 @tags: AI, Material, agentic-ai, agentic-patterns , agentic-architecture, mental-model, Medium, Claude.write
 -->
 
 # Agentic AI 디자인 패턴: 2026년 아키텍트 가이드 [#](https://claude.ai/public/artifacts/60ea9729-470a-40fd-96e0-19bcc132e240)
+
 ## 관련글
 
 [**Agentic AI Design Patterns(2026 Edition)**](https://medium.com/@dewasheesh.rana/agentic-ai-design-patterns-2026-ed-e3a5125162c5)
