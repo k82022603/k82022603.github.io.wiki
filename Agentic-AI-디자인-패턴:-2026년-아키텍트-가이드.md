@@ -1,6 +1,6 @@
 <!--
 @date: 2026-01-31 23:50:00 +0900
-@categories: AI, Agentic AI & AI Coding Agents (20260131)
+@categories: AI, Agentic AI n AI Coding Agents (20260131)
 @tags: AI, Material, agentic-ai, agentic-patterns , agentic-architecture, mental-model, Medium, Claude.write
 -->
 
