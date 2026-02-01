@@ -6,6 +6,10 @@
 
 # PostgreSQL: 단순한 데이터베이스를 넘어 백엔드 아키텍처의 혁명
 
+## 관련영상
+
+[**MySQL 말고 PostgreSQL을 써야 하는 결정적 이유 (백엔드 설계의 혁명)**](https://www.youtube.com/watch?v=Gp_tizXXZM8)
+
 ## 서론: 왜 PostgreSQL이 "기술 스택의 중심"이 되는가
 
 현대 백엔드 아키텍처를 설계할 때 개발자들은 수많은 선택지 앞에 놓인다. 메시지 큐는 RabbitMQ를 쓸 것인가, Kafka를 쓸 것인가? 캐시는 Redis로 갈 것인가? 검색은 Elasticsearch를 도입해야 하는가? 실시간 통신을 위해 Socket.io를 추가해야 하는가? NoSQL은 MongoDB로 할 것인가, DynamoDB로 할 것인가? 이러한 결정들은 각각 새로운 인프라 컴포넌트를 추가하고, 각 컴포넌트는 학습 곡선, 운영 오버헤드, 장애 지점을 가져온다.
