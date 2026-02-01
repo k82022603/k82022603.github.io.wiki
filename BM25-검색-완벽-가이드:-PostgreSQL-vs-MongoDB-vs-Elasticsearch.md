@@ -4,7 +4,7 @@
 @tags: BM25, PostgreSQL, Elasticsearch, MongoDB, Claude.write
 -->
 
-# BM25 검색 완벽 가이드: PostgreSQL vs MongoDB vs Elasticsearch
+# BM25 검색 완벽 가이드: PostgreSQL vs MongoDB vs Elasticsearch [#](https://claude.ai/public/artifacts/87c5a4d3-ed17-452d-ab1f-9d4f331f6470)
 
 ## 서론: BM25가 검색의 표준이 된 이유
 
