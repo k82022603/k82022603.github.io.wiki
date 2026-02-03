@@ -1,7 +1,17 @@
-# Boris Cherny의 Claude Code 생산성 완전 가이드
+<!--
+@date: 2026-02-01 16:00:00 +0900
+@categories: AI, Claude Code
+@tags: AI, Material, claude-code, BorisCherny, Claude.write
+-->
+
+# Boris Cherny의 Claude Code 생산성 완전 가이드 [#](https://claude.ai/public/artifacts/105457a1-684e-49ec-9499-a58f1a7db416)
 
 > Claude Code 창시자 Boris Cherny와 개발팀이 직접 공유하는 실전 생산성 향상 전략  
 > 작성일: 2026-02-01
+
+## 관련글
+
+[https://www.threads.com/@boris_cherny/post/DUMZr4VElyb](https://www.threads.com/@boris_cherny/post/DUMZr4VElyb)
 
 ## 목차
 
@@ -362,7 +372,7 @@ CLAUDE.md는 단순한 스타일 가이드가 아닙니다. 이는 **"실수 교
 
 ### 기본 CLAUDE.md 구조
 
-```markdown
+~~~markdown
 # Project Context
 
 ## 프로젝트 개요
@@ -383,11 +393,11 @@ CLAUDE.md는 단순한 스타일 가이드가 아닙니다. 이는 **"실수 교
 
 ## 배포 프로세스
 - [배포 시 확인사항]
-```
+~~~
 
 ### 실제 CLAUDE.md 예시 1: Node.js API 서버
 
-```markdown
+````markdown
 # E-Commerce API Server - Claude Guidelines
 
 ## 프로젝트 컨텍스트
@@ -397,7 +407,7 @@ PostgreSQL 데이터베이스와 Redis 캐시를 사용합니다.
 ## 아키텍처 원칙
 
 ### 계층 구조 (엄격하게 준수)
-```
+````
 routes/ → controllers/ → services/ → repositories/ → models/
 ```
 - Controllers는 절대 DB에 직접 접근하지 않습니다
@@ -683,11 +693,11 @@ logger.warn('stock.low', { productId, currentStock, threshold });
 
 ### 실제 CLAUDE.md 예시 2: React 프론트엔드
 
-```markdown
+````markdown
 # Dashboard App - Claude Guidelines
 
 ## 프로젝트 구조
-```
+````
 src/
 ├── components/     # 재사용 가능한 UI 컴포넌트
 ├── features/       # 기능별 모듈 (Redux Toolkit 슬라이스 포함)
@@ -1104,14 +1114,14 @@ EOF
 
 ### 실수 교정 워크플로우
 
-```markdown
+````markdown
 # 실수 발생 시 프로세스
 
 1. **Claude가 실수를 함**
    예: Transaction 없이 재고를 업데이트
 
 2. **즉시 CLAUDE.md 업데이트 요청**
-   ```
+````
    이 실수를 다시 하지 않도록 CLAUDE.md를 업데이트해줘.
    
    다음 내용을 포함해:
@@ -1122,7 +1132,7 @@ EOF
    ```
 
 3. **Claude의 CLAUDE.md 업데이트 예시**
-   ```markdown
+````markdown
    ## 재고 관리 규칙 (2026-02-01 추가)
    
    ### 문제
@@ -1165,7 +1175,7 @@ EOF
        });
    }
    ```
-   ```
+````
 
 4. **변경사항 커밋**
    ```bash
@@ -1177,7 +1187,7 @@ EOF
 
 #### PR 체크리스트에 CLAUDE.md 포함
 
-```markdown
+````markdown
 # Pull Request Template
 
 ## 변경사항
@@ -1188,11 +1198,11 @@ EOF
 
 ## CLAUDE.md 업데이트 내용
 <!-- 새로운 규칙을 추가했다면 여기에 설명 -->
-```
+````
 
 #### CLAUDE.md 리뷰 프로세스
 
-~~~markdown
+````markdown
 # CLAUDE.md 변경 리뷰 가이드
 
 ## 확인사항
@@ -1230,7 +1240,7 @@ EOF
 ## 에러 처리
 에러는 적절하게 처리해야 합니다.
 ```
-~~~
+````
 
 ---
 
@@ -2093,7 +2103,7 @@ claude
 
 #### BigQuery Skill 예시
 
-```markdown
+````markdown
 # skills/bigquery/SKILL.md
 
 # BigQuery Analysis Skill
@@ -2205,7 +2215,7 @@ await chart_display({
     title: '일별 활성 사용자 (7일간)'
 });
 ```
-```
+````
 
 ### 실전 분석 예시
 
@@ -2240,7 +2250,7 @@ Claude: BigQuery로 retention 분석을 실행하겠습니다.
 
 ### 슬래시 커맨드로 정기 분석 자동화
 
-```bash
+~~~bash
 # /daily-metrics 슬래시 커맨드 생성
 
 cat > ~/.claude/commands/daily-metrics.md << 'EOF'
@@ -2282,7 +2292,7 @@ GROUP BY date
 - Revenue < 전일 대비 20% 감소
 - Signups < 100
 EOF
-```
+~~~
 
 ---
 
@@ -2303,7 +2313,7 @@ claude config
 
 #### Explanatory 모드 예시
 
-```
+~~~
 User: 이 React 컴포넌트를 최적화해줘.
 
 Claude (Explanatory 모드):
@@ -2359,7 +2369,7 @@ const ListItem = React.memo(({ item, onClick }) => {
 - 메모리 사용량: 변화 없음
 
 이해가 안 되는 부분이 있으면 질문해주세요!
-```
+~~~
 
 ### HTML 프레젠테이션 생성
 
@@ -2625,7 +2635,7 @@ claude mcp configure slack --workspace my-team
 
 #### 버그 수정 워크플로우
 
-```
+~~~
 User: [Slack 버그 쓰레드 URL을 붙여넣기]
 
 Claude: Slack 쓰레드를 분석하겠습니다...
@@ -2702,7 +2712,7 @@ PR 내용:
 - 라벨: bug, p1-critical 추가
 
 Slack 쓰레드에 PR 링크를 댓글로 남겼습니다.
-```
+~~~
 
 ### CI 실패 자동 수정
 
@@ -2753,7 +2763,7 @@ Error: Expected validation to fail for "invalid@"
 
 ### Docker 로그 트러블슈팅
 
-```
+~~~
 User: Docker 컨테이너가 계속 재시작해. 로그를 확인해줘.
 
 Claude: Docker 로그를 분석하겠습니다...
@@ -2822,7 +2832,7 @@ $ docker-compose up -d
 로그 확인:
 [2026-02-01 10:30:45] INFO: Database connected
 [2026-02-01 10:30:46] INFO: Server listening on port 3000
-```
+~~~
 
 ---
 
@@ -2832,7 +2842,7 @@ $ docker-compose up -d
 
 #### 반복 작업 자동화
 
-```markdown
+````markdown
 # 규칙: 하루에 한 번 이상 반복하는 작업 → 스킬/커맨드화
 
 예시:
@@ -2840,11 +2850,11 @@ $ docker-compose up -d
 - /sync-context: 7일치 컨텍스트 수집 (Slack, GDrive, GitHub)
 - /daily-standup: 어제/오늘 작업 요약
 - /pr-checklist: PR 제출 전 체크리스트
-```
+````
 
 #### /techdebt 커맨드 예시
 
-```bash
+~~~bash
 # ~/.claude/commands/techdebt.md
 
 # Technical Debt Scanner
@@ -2884,7 +2894,7 @@ npm test -- --coverage
 
 ## 리포트 형식
 
-```markdown
+````markdown
 ## 기술 부채 리포트 (YYYY-MM-DD)
 
 ### 🔴 높은 우선순위
@@ -2899,8 +2909,8 @@ npm test -- --coverage
 1. 인증 로직 공통 함수로 추출
 2. parser 함수 리팩토링
 3. email service 단위 테스트 추가
-```
-```
+````
+~~~
 
 #### /sync-context 커맨드
 
@@ -2988,7 +2998,7 @@ $ new-feature user-authentication
 
 ### 최적의 모델 선택 전략
 
-```markdown
+````markdown
 # 작업별 최적 모델 가이드
 
 ## Claude Opus 4.5
@@ -3023,7 +3033,7 @@ $ new-feature user-authentication
 
 **예시**:
 > 이 함수에 에러 처리를 추가해줘.
-```
+````
 
 ### 프로덕션 체크리스트 자동화
 
