@@ -9,6 +9,7 @@
 > Claude Code 창시자 Boris Cherny와 개발팀이 직접 공유하는 실전 생산성 향상 전략  
 > 작성일: 2026-02-01
 
+
 ## 목차
 
 1. [핵심 요약](#핵심-요약)
@@ -1194,7 +1195,7 @@ EOF
 - [ ] **CLAUDE.md 업데이트** (새로운 규칙/패턴이 있다면)
 
 ## CLAUDE.md 업데이트 내용
-<!-- 새로운 규칙을 추가했다면 여기에 설명 -->
+//새로운 규칙을 추가했다면 여기에 설명
 ````
 
 #### CLAUDE.md 리뷰 프로세스
@@ -1229,11 +1230,11 @@ EOF
 
 ## 나쁜 규칙의 예
 ```markdown
-<!-- 너무 모호함 -->
+// 너무 모호함
 ## 코드 작성 시 주의사항
 코드를 작성할 때는 항상 조심하세요.
 
-<!-- 구체적 예시 없음 -->
+// 구체적 예시 없음
 ## 에러 처리
 에러는 적절하게 처리해야 합니다.
 ```
@@ -2447,13 +2448,11 @@ Claude: 인터랙티브한 HTML 프레젠테이션을 만들겠습니다.
     </style>
 </head>
 <body>
-    <!-- Slide 1: 제목 -->
     <div class="slide active">
         <h1>React Hooks 완전 정복</h1>
         <p style="font-size: 24px; color: #f0f0f0;">함수형 컴포넌트의 상태 관리</p>
     </div>
 
-    <!-- Slide 2: useState 내부 동작 -->
     <div class="slide">
         <h2>useState는 어떻게 작동할까?</h2>
         <div class="code-block">
@@ -2482,28 +2481,22 @@ function useState(initialValue) {
         </p>
     </div>
 
-    <!-- Slide 3: useEffect 실행 타이밍 -->
     <div class="slide">
         <h2>useEffect 실행 타이밍</h2>
         <div class="diagram">
             <svg width="800" height="300">
-                <!-- Render -->
                 <rect x="50" y="50" width="150" height="80" fill="#61dafb" rx="8"/>
                 <text x="125" y="95" text-anchor="middle" fill="white" font-size="18">Render</text>
                 
-                <!-- DOM Update -->
                 <rect x="250" y="50" width="150" height="80" fill="#764ba2" rx="8"/>
                 <text x="325" y="95" text-anchor="middle" fill="white" font-size="18">DOM 업데이트</text>
                 
-                <!-- Paint -->
                 <rect x="450" y="50" width="150" height="80" fill="#667eea" rx="8"/>
                 <text x="525" y="95" text-anchor="middle" fill="white" font-size="18">화면 그리기</text>
                 
-                <!-- useEffect -->
                 <rect x="650" y="50" width="150" height="80" fill="#f06292" rx="8"/>
                 <text x="725" y="95" text-anchor="middle" fill="white" font-size="18">useEffect</text>
                 
-                <!-- Arrows -->
                 <defs>
                     <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="5" refY="3" orient="auto">
                         <polygon points="0 0, 10 3, 0 6" fill="#333"/>
@@ -2519,7 +2512,6 @@ function useState(initialValue) {
         </p>
     </div>
 
-    <!-- Navigation -->
     <div class="navigation">
         <button onclick="prevSlide()">← 이전</button>
         <button onclick="nextSlide()">다음 →</button>
