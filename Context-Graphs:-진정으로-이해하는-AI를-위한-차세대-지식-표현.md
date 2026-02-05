@@ -1,7 +1,7 @@
 <!--
 @date: 2026-02-05 22:00:00 +0900
 @categories: AI, RAG
-@tags: AI, RAG, LLM, knowledge-graph, context-graph, graph-rag, MISO‐R, Medium, Claude.write
+@tags: AI, RAG, LLM, knowledge-graph, context-graph, multi-hop-reasoning, graph-rag, MISO‐R, Medium, Claude.write
 -->
 
 
@@ -1302,7 +1302,7 @@ ROI = ($110,000 - $45,300) / $45,300 = 143%
 
 ## 결론: Context Graphs의 미래
 
-Context Graphs는 단순한 기술적 진보가 아니라, **AI 시스템이 지식을 표현하고 추론하는 방식의 패러다임 전환**입니다. 
+Context Graphs는 단순한 기술적 진보가 아니라, **AI 시스템이 지식을 표현하고 추론하는 방식의 패러다임 전환** 입니다. 
 
 ### 핵심 인사이트
 
@@ -1354,4 +1354,4 @@ Context Graphs는 일부 투자자들이 말하는 **"조 단위 기회"**일 �
 
 ---
 
-**작성일: 2025-02-06**
+**작성일: 2025-02-05**
