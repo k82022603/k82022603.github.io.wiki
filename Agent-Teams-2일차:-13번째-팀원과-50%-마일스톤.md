@@ -218,10 +218,6 @@
 > **총 참석**: 13명 (PM, TechLead, Backend, Frontend, RAG, ETL, DB, QA, DevOps, Infra, Doc, Web, Architect)
 >
 
-# Agent Teams 2일차: 13번째 팀원과 50% 마일스톤
-
-**Sprint 08 Day 5 | 2026년 2월 9일 일요일**
-
 ---
 
 ## 목차
