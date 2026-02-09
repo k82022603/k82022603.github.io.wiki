@@ -1,3 +1,8 @@
+<!--
+@date: 2026-02-06 07:00:00
+@categories: AI, Material
+@tags: AI, Material, claude-code, Opus-4.6, answer-thrashing, Claude.write
+-->
 
 
 # Claude Opus 4.6의 내적 갈등과 AI 의식의 경계: 2026년 2월, 역사적 전환점에 선 인공지능 [#](https://claude.ai/public/artifacts/65401a7b-0394-43da-adab-b6ab540909ea)
@@ -6,10 +11,6 @@
 ## 관련글
 
 [**Claude Opus 4.6과 OpenAI-5.3-Codex가 어젯밤 20분 간격으로 발표되어 sns가 온통 난리다.**](https://www.facebook.com/share/p/1bt7BXed3b/)
-
-## 작성 일자: 2026-02-06
-
----
 
 ## 1. 2026년 2월 5일: AI 전쟁의 서막
 
