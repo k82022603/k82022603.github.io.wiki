@@ -1,6 +1,14 @@
-
+<!--
+@date: 2026-02-09 07:00:00
+@categories: AI, Claude Code
+@tags: AI, Material, claude-code, Codex, coding-agents, IDE, Claude.write
+-->
 
 # AI 코딩의 패러다임 전환: Claude Code와 코딩 에이전트의 미래 [#](https://claude.ai/public/artifacts/7565c658-f837-4a2a-a30e-487c6e353a6d)
+
+## 관련영상
+
+[**We're All Addicted To Claude Code**](https://www.youtube.com/watch?v=qwmmWzPnhog)
 
 ## 서론: 개발 생태계를 뒤흔든 혁명
 
