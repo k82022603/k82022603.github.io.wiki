@@ -10,9 +10,11 @@
 
 [**앤트로픽 "클로드로 내부 코드 100% 작성...엔지니어 역할도 변화"**](https://www.aitimes.com/news/articleView.html?idxno=206581)
 
+
 ## 관련영상
 
-[**Enterprise & AI | Mike Krieger, Chief Product Officer, Anthropic & Jeetu Patel**](https://www.youtube.com/watch?v=JO9yTr81Juw)
+
+[**Enterprise & AI - Mike Krieger, Chief Product Officer, Anthropic & Jeetu Patel**](https://www.youtube.com/watch?v=JO9yTr81Juw)
 
 ## 서론: 소프트웨어 개발의 근본적 전환
 
