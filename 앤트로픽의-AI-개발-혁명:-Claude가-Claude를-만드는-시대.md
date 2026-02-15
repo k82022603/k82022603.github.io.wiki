@@ -1,11 +1,10 @@
 <!--
 @date: 2026-02-10 20:00:00
-@categories: AI, Claude
+@categories: AI, Material
 @tags: AI, Material, Anthropic, claude-code, Claude.write
 -->
 
 # 앤트로픽의 AI 개발 혁명: Claude가 Claude를 만드는 시대 [#](https://claude.ai/public/artifacts/f7055902-44fa-41f4-b8e6-637a5492e14e)
-
 ## 관련기사
 
 [**앤트로픽 "클로드로 내부 코드 100% 작성...엔지니어 역할도 변화"**](https://www.aitimes.com/news/articleView.html?idxno=206581)
