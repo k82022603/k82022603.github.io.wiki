@@ -1,7 +1,7 @@
 <!--
 @date: 2026-02-14 21:00:00
 @categories: AI, Vibe Coding
-@tags: AI, claude-code, claude-code-agent , agentic-coding, best-practice, Claude.write
+@tags: AI, claude-code, agent-teams, claude-code-agent , agentic-coding, best-practice, Claude.write
 -->
 
 # AI 에이전트 팀 기반 ETL 파이프라인 최적화 사례 분석 [#](https://claude.ai/public/artifacts/3f8ab5da-ddd1-482a-a588-e43d2ab7a9ef)
