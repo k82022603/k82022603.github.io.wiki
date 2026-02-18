@@ -6,6 +6,10 @@
 
 # IBM의 Z세대 신입 채용 확대 전략: AI 시대 인재 전쟁의 새로운 패러다임 [#](https://claude.ai/public/artifacts/51ab69b1-9953-4272-8f29-e31574a816f7)
 
+## 관련글 
+
+[**IBM is tripling the number of Gen Z entry-level jobs after finding the limits of AI adoption**](https://fortune.com/2026/02/13/tech-giant-ibm-tripling-gen-z-entry-level-hiring-according-to-chro-rewriting-jobs-ai-era/)
+
 ## 서론: 역설적 선택의 배경
 
 2026년 2월, 글로벌 테크 기업 IBM이 내놓은 발표는 업계에 상당한 파장을 일으켰다. 시가총액 2,400억 달러 규모의 이 거대 기업은 AI가 신입 직무를 대체할 것이라는 업계의 지배적 담론을 정면으로 반박하며, 오히려 신입 채용을 3배로 확대하겠다고 선언했다. 이는 단순한 인사 정책의 변화가 아니라, AI 시대 기업 경쟁력의 본질에 대한 근본적인 재해석을 의미한다.
