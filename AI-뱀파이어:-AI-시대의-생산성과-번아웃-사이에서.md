@@ -8,7 +8,7 @@
 
 ## 관련글
 
-[**The AI Vampire**] (https://steve-yegge.medium.com/the-ai-vampire-eda6e4f07163)
+[**The AI Vampire**](https://steve-yegge.medium.com/the-ai-vampire-eda6e4f07163)
 
 ## 개요
 
