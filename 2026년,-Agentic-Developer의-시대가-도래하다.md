@@ -1,7 +1,7 @@
 <!--
 @date: 2026-02-18 11:00:00
 @categories: AI, Material
-@tags: AI, ai-agent, agent-orchestrator, multi-agent, agentic-engineers, Claude.write
+@tags: AI, ai-agent, agent-orchestrator, multi-agent, agentic-engineers, Medium, Claude.write
 -->
 
 # 2026년, Agentic Developer의 시대가 도래하다 [#](https://claude.ai/public/artifacts/0626bbb8-6613-4c11-9837-785fd995e81a)
