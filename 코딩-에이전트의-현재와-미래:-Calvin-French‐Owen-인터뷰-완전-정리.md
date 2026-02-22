@@ -1,5 +1,5 @@
 <!--
-@date: 2026-02-07 13:00:00
+@date: 2026-02-22 12:00:00
 @categories: AI, Claude Code
 @tags: AI, claude-code, claude-code-cli, IDE, Codex, Claude.write
 -->
@@ -10,7 +10,12 @@
 > **영상**: https://www.youtube.com/watch?v=qwmmWzPnhog  
 > **게스트**: Calvin French-Owen (Segment 공동창업자, 前 OpenAI Codex 개발자)  
 > **호스트**: Gary (YC 파트너)  
+> **동양상게시일**: 2026-02-07
 ---
+
+## 관련글
+
+[**AI 코딩의 패러다임 전환: Claude Code와 코딩 에이전트의 미래**](https://k82022603.github.io/posts/ai-%EC%BD%94%EB%94%A9%EC%9D%98-%ED%8C%A8%EB%9F%AC%EB%8B%A4%EC%9E%84-%EC%A0%84%ED%99%98-claude-code%EC%99%80-%EC%BD%94%EB%94%A9-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%9D%98-%EB%AF%B8%EB%9E%98/)
 
 ## 목차
 
