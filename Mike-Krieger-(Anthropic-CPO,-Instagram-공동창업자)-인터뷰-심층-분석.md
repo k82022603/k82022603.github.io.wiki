@@ -1,5 +1,5 @@
 <!--
-@date: 2026-02-08 13:00:00
+@date: 2026-02-22 13:00:00
 @categories: AI, Material
 @tags: AI, vibe-coding, non-deterministic-engine, mechanistic-interpretability, enterprise-ai, enterprise-data-stream, Claude.write
 -->
@@ -8,7 +8,7 @@
 ### AI 시대의 소프트웨어 개발, 제품 철학, 그리고 엔터프라이즈 전략
 
 > **출처:** [YouTube 인터뷰](https://www.youtube.com/watch?v=JO9yTr81Juw)  
-> **작성일:** 2026-02-08  
+> **동영상 게시일:** 2026-02-08  
 > **분류:** AI 전략 / 소프트웨어 개발 / 엔터프라이즈 AI
 
 ---
@@ -139,4 +139,4 @@ Krieger는 코딩과 제품 개발 너머에서 Claude가 다음 임팩트를 �
 
 ---
 
-*작성일: 2026-02-08*
+*작성일: 2026-02-22*
