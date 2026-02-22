@@ -5,6 +5,11 @@
 -->
 
 # Mike Krieger (Anthropic CPO, Instagram 공동창업자) 인터뷰 심층 분석 [#](https://claude.ai/public/artifacts/ea79e941-dcaa-40a5-af0d-d74d3c9813a4)
+
+## 관련글
+
+[**앤트로픽의 AI 개발 혁명: Claude가 Claude를 만드는 시대**](https://k82022603.github.io/posts/%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%EC%9D%98-ai-%EA%B0%9C%EB%B0%9C-%ED%98%81%EB%AA%85-claude%EA%B0%80-claude%EB%A5%BC-%EB%A7%8C%EB%93%9C%EB%8A%94-%EC%8B%9C%EB%8C%80/)
+
 ### AI 시대의 소프트웨어 개발, 제품 철학, 그리고 엔터프라이즈 전략
 
 > **출처:** [YouTube 인터뷰](https://www.youtube.com/watch?v=JO9yTr81Juw)  
