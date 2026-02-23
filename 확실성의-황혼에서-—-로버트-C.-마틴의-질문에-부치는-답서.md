@@ -1,7 +1,7 @@
 <!--
 @date: 2026-02-23 18:30:00
 @categories: AI, Material
-@tags: AI, Uncle-Bob-Martin, clean-architecture, Hallucination, recursive-uncertainty, software-craftsmanship, Claude.write
+@tags: AI, Uncle-Bob-Martin, clean-architecture, clean-system, clean-code, Hallucination, recursive-uncertainty, software-craftsmanship, Claude.write
 -->
 
 # 확실성의 황혼에서 — 로버트 C. 마틴의 질문에 부치는 답서 [#](https://claude.ai/public/artifacts/8e8e1179-5a25-46bb-a841-e5f0ba898b6c)
