@@ -1,5 +1,5 @@
 <!--
-@date: 2026-02-23 19:-0:00
+@date: 2026-02-23 19:00:00
 @categories: AI, Claude Code
 @tags: AI, claude-code, sub-agents, multi-agent, agent-teams, claude-teams, Anthropic, Guide, Claude.write
 -->
