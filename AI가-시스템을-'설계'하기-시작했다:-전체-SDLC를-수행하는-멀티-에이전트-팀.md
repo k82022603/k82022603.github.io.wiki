@@ -1,10 +1,12 @@
 <!--
 @date: 2026-01-28 22:00:00 +0900
-@categories: AI, Vibe Coding
+@categories: AI, HRKP (Hybrid RAG Knowledge Platform)
 @tags: AI, Material, Claude, claude-code, agentic-coding, vibe-coding, SDLC, claude-agent, orchestration-agents, Claude.write
 -->
 
 # AI가 시스템을 '설계'하기 시작했다: 전체 SDLC를 수행하는 멀티 에이전트 팀 [#](https://claude.ai/public/artifacts/cc19520b-9227-4693-b164-355eb0ead21e)
+
+
 ## 프롤로그: 오해와 진실 사이에서
 
 처음 이미지들을 봤을 때, 나는 잘못된 가정을 했다. "새벽 2시에 AI 에이전트가 자율적으로 장애를 감지하고 대응했다"고 생각했다. 이것만으로도 충분히 인상적이었다. 그러나 진실은 달랐다. [**장애보고서**](https://github.com/k82022603/hybrid-rag-knowledge-ops/blob/main/knowledge_service/docs/07_maintenance/incidents/2026-01-25_docker_wsl2_permission.md)는 사용자가 "장애보고서 작성해"라고 명령한 후에 생성되었다.
