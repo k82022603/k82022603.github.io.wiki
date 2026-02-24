@@ -1,11 +1,10 @@
 <!--
 @date: 2026-02-09 21:00:00
-@categories: AI, Claude Code
+@categories: AI, HRKP (Hybrid RAG Knowledge Platform)
 @tags: AI, Material, claude-code, Opus-4.6, agent-teams, Claude.write
 -->
 
 # Agent Teams 2일차: 13번째 팀원과 50% 마일스톤 [#](https://claude.ai/public/artifacts/f9363cf1-ca40-4df3-8139-e295bb0e8a34)
-
 ## 관련문서
 
 [**Daily Standup Meeting (마감) - Agent Teams 소감**](https://github.com/k82022603/hybrid-rag-knowledge-ops/blob/main/work_logs/standups/2026/02-February/2026-02-09_21-40.md)
