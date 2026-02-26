@@ -1,7 +1,7 @@
 <!--
 @date: 2026-02-25 20:00:00
 @categories: AI, Claude Code
-@tags: AI, claude-code, claude-code-in-powerpoint, claude-code-in-excel, multi-agent, agent-teams, Claude.write
+@tags: AI, claude-code, claude-code-in-powerpoint, claude-code-in-excel, multi-agent, agent-teams, Cowork, Claude.write
 -->
 
 # Claude in Excel & PowerPoint: 멀티에이전트 협업 시스템의 등장과 실전 활용 심층 분석 [#](https://claude.ai/public/artifacts/3212e17e-97f6-40a1-a5c4-7ff1d05ca5ac)
@@ -9,6 +9,10 @@
 > 작성일: 2026-02-25  
 > 버전: v1.0  
 > 분류: AI 생산성 도구 / 실무 분석
+
+## 관련글
+
+[**Claude in Excel & PowerPoint 가 무서운 속도로 진화하고 있습니다**](https://www.facebook.com/share/p/14Ps2DxFCby/)
 
 ---
 
