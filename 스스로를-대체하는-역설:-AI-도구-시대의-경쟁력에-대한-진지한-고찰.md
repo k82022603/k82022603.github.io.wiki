@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-18 12:00:00
 @categories: AI, Material
-@tags: AI, ai-coding-assistant, desirable-difficulties, ai-generalist, cooperative-ai, Claude.write
+@tags: AI, ai-coding, desirable-difficulties, ai-generalist, cooperative-ai, Claude.write
 -->
+
 
 # 스스로를 대체하는 역설: AI 도구 시대의 경쟁력에 대한 진지한 고찰 [#](https://claude.ai/public/artifacts/28f70ef9-d04b-44c3-90b3-4fbffc071bd4)
 
