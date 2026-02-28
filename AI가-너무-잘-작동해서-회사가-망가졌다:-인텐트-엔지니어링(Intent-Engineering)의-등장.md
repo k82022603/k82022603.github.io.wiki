@@ -4,7 +4,7 @@
 @tags: AI,  prompt-engineering, context-engineering, intent-engineering, enterprise-ai, delegation-frameworks, Claude.write
 -->
 
-# AI가 너무 잘 작동해서 회사가 망가졌다: 인텐트 엔지니어링(Intent Engineering)의 등장
+# AI가 너무 잘 작동해서 회사가 망가졌다: 인텐트 엔지니어링(Intent Engineering)의 등장 [#](https://claude.ai/public/artifacts/088e4115-2cc9-4508-b24a-57a278084987)
 
 > **원문 출처**  
 > - YouTube: [*The AI Worked Too Well* (Nate, 2026)](https://www.youtube.com/watch?v=QWzLPn164w0)  
