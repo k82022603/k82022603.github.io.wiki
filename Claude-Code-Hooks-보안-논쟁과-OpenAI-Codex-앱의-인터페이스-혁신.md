@@ -1,7 +1,7 @@
 <!--
 @date: 2026-03-07 21:00:00
 @categories: AI, Vibe Coding
-@tags: AI, claude-code-hook, cluade-code, Codex, , Claude.write
+@tags: AI, claude-code-hook, cluade-code, Codex, Claude.write
 -->
 
 # Claude Code Hooks 보안 논쟁과 OpenAI Codex 앱의 인터페이스 혁신 [#](https://claude.ai/public/artifacts/33d238ef-be92-4a70-a8e1-0a92cee6f9fe)
@@ -31,9 +31,11 @@
 >
 > [https://www.threads.com/@hxxls_/post/DVj_VkvkRbP](https://www.threads.com/@hxxls_/post/DVj_VkvkRbP)
 
+
 ## 개요
 
 이 문서는 세 가지 주제를 심층 분석한다. 첫째, Claude Code의 Hook 보안 정책을 둘러싼 GPT와 Claude Code(CC) 간의 3자 토론, 둘째, OpenAI Codex 앱을 직접 사용한 개발자의 실전 경험담, 셋째, Codex 앱이 AI 개발 인터페이스의 패러다임 전환을 의미한다는 더 넓은 시각의 분석이다.
+
 
 ---
 
