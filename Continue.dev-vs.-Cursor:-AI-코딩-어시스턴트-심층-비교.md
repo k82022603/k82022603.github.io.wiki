@@ -1,10 +1,12 @@
 <!--
 @date: 2026-01-31 22:30:00 +0900
 @categories: AI, Agentic AI & Agentic Coding (20260131)
-@tags: AI, Continue.dev, Cursor, vibe-coding, ai-coding-platforms, Claude.write
+@tags: AI, Continue.dev, Cursor, vibe-coding, ai-coding-platforms, Composer, Claude.write
 -->
 
+
 # Continue.dev vs. Cursor: AI 코딩 어시스턴트 심층 비교 [#](https://claude.ai/public/artifacts/a02ed653-404f-4c33-a2a0-94ba84fa78c4)
+
 ## 개발자 평가 중심 분석 (2026년 최신 정보)
 
 ---
