@@ -5,7 +5,8 @@
 -->
 # Claude Code Hooks 보안 논쟁과 OpenAI Codex 앱의 인터페이스 혁신 [#](https://claude.ai/public/artifacts/33d238ef-be92-4a70-a8e1-0a92cee6f9fe)
 
-![image](https://raw.githubusercontent.com/k82022603/k82022603.github.io/refs/heads/main/assets/img/Claude_Code_Hooks_20260307.jpg){: width="700" height="400" }
+![image](https://raw.githubusercontent.com/k82022603/k82022603.github.io/refs/heads/main/assets/img/Claude_Code_Hooks_20260307.jpg)
+
 
 >
 >codex 5.4 열심히 돌려봤는데 첨엔 막 우와!! 하다가 결국 또 기승전 클코를 쓰게됨..
@@ -29,6 +30,7 @@
 >codex한테 리뷰 요청하고 3자 토론해서 업뎃함 희희
 >
 > [https://www.threads.com/@hxxls_/post/DVj_VkvkRbP](https://www.threads.com/@hxxls_/post/DVj_VkvkRbP)
+
 
 
 ## 개요
