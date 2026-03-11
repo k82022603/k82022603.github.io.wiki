@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-11 20:30:00
 @categories: AI, Vibe Coding
-@tags: AI, ai-coding, agentic-coding, softWare-engineering, continuous-integration, dual-agent-protocol, Claude.write
+@tags: AI, ai-coding, agentic-coding, software-engineering, continuous-integration, dual-agent-protocol, Claude.write
 -->
+
 
 # SWE-CI: AI 코딩 에이전트의 진짜 실력을 묻다 — 단발성 버그 수정이 아닌 8개월간의 코드 유지보수 능력 평가 [#](https://claude.ai/public/artifacts/c01baf0c-ec93-48fd-949a-44d4b142ac57)
 
