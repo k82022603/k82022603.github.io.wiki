@@ -4,8 +4,6 @@
 @tags:  software-methodology, TDD, Guide, Uncle-Bob-Martin, Claude.write
 -->
 
-
-
 # 🔴🟢♻️ TDD 입문 가이드 — 10년째 벽 앞에 선 당신을 위해 [#](https://claude.ai/public/artifacts/9e756c13-a62d-4a26-bbf9-d258f7e25640)
 
 > "실패하는 테스트가 없으면 프로덕션 코드를 한 줄도 쓰지 않는다."  
@@ -120,8 +118,9 @@ TDD는 이 세 단계를 반복하는 리듬입니다. 보통 한 사이클은 *
 
 #### 환경 준비
 
+- pom.xml에 아래 의존성 추가
+
 ```xml
-<!-- pom.xml에 아래 의존성 추가 -->
 <dependency>
     <groupId>org.springframework.boot</groupId>
     <artifactId>spring-boot-starter-test</artifactId>
