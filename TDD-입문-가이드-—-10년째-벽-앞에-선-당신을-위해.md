@@ -4,6 +4,8 @@
 @tags:  software-methodology, TDD, Guide, Uncle-Bob-Martin, Claude.write
 -->
 
+
+
 # 🔴🟢♻️ TDD 입문 가이드 — 10년째 벽 앞에 선 당신을 위해 [#](https://claude.ai/public/artifacts/9e756c13-a62d-4a26-bbf9-d258f7e25640)
 
 > "실패하는 테스트가 없으면 프로덕션 코드를 한 줄도 쓰지 않는다."  
