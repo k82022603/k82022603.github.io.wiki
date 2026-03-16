@@ -1,8 +1,10 @@
 <!--
-@date: 2026-03-16 14:00:00
+@date: 2026-03-16 07:20:00
 @categories: AI, Material
 @tags: AI, vibe-coding, Planner, Designer, Claude.write
 -->
+
+
 
 # AI 시대에 달라져야 할 기획자·디자이너의 보법 [#](https://claude.ai/public/artifacts/fef9ef3e-2e85-4a8b-9aa6-d136efbacca5)
 ### 「Product Makers Note」 4호 — 상세 해설 및 분석
