@@ -7,8 +7,8 @@
 # game-server 코드 상세 문서 [#](https://claude.ai/public/artifacts/f8c07e63-fa3a-4040-be0d-5029e61b0a4d)
 
 > **대상 파일**
-> - `cmd/server/main.go` — 서버 엔트리포인트
-> - `Dockerfile` — 멀티스테이지 컨테이너 빌드
+> - [`cmd/server/main.go`](https://github.com/k82022603/RummiArena/blob/main/src/game-server/cmd/server/main.go) — 서버 엔트리포인트
+> - [`Dockerfile`](https://github.com/k82022603/RummiArena/blob/main/src/game-server/Dockerfile) — 멀티스테이지 컨테이너 빌드
 
 ---
 
