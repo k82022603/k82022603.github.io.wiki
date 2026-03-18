@@ -4,6 +4,8 @@
 @tags: AI, ai-agent, Harness, claude-code, Cowork, Codex, Manus, Antigravity, perplexity-computer, OpenClaw, CLAUDE.md, AGENTS.md, context-engineering, MEMORY.md, MCP, agent-skills, scheduled-tasks, Claude.ai, Claude.write
 -->
 
+
+
 # 실제로 작동하는 AI 에이전트 구축하기 [#](https://claude.ai/public/artifacts/da5549f9-ced7-438e-83bb-879c822171e1)
 
 > 본 문서는 Remy Gaskell과 Greg Isenberg의 팟캐스트 에피소드 ["The Startup Ideas Podcast – AI 에이전트로 기업 부서 전체 운영하기"](https://www.youtube.com/watch?v=eA9Zf2-qYYM)와 최신 자료(2026년 3월 기준)를 바탕으로 작성된 실전형 가이드입니다.
@@ -473,7 +475,7 @@ Claude Code 2.1.0부터 에이전트와 스킬에 대한 훅(Hooks) 기능이 �
 
 **약점:**
 - 터미널 기반이라 비개발자에게 초기 진입 장벽 있음
-- 컨텍스트 윈도우가 경쟁사(200K) 대비 다소 작음
+- ~~컨텍스트 윈도우가 경쟁사(200K) 대비 다소 작음~~
 
 **사용 시작:**
 ```bash
