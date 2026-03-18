@@ -1,4 +1,8 @@
-
+<!--
+@date: 2026-03-18 07:20:00
+@categories: AI, Claude
+@tags: AI, Dispatch, Cowork, Claude.write
+-->
 
 # Claude Cowork Dispatch 완전 가이드 [#](https://claude.ai/public/artifacts/5f0e2f5b-2056-4b37-b785-f59893ce73a4)
 > **"어디서든 작업을 맡기고, 완성된 결과물로 돌아오세요"**  
