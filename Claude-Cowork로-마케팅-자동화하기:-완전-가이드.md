@@ -1,6 +1,6 @@
 <!--
 @date: 2026-03-16 19:20:00
-@categories: AI, Claude Code
+@categories: AI, Claude Cowork
 @tags: AI, claude-code, Cowork, agent-skills, LinkedIn, MCP, Claude.write
 -->
 
@@ -8,6 +8,8 @@
 
 > **출처:** Ben AI 유튜브 채널 | 2026년 3월 14일 공개  
 > **원본 영상:** https://www.youtube.com/watch?v=FAEKF-nr3D0
+
+
 
 ---
 
