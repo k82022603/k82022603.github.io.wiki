@@ -1,6 +1,6 @@
 <!--
 @date: 2026-03-16 19:10:00
-@categories: AI, Claude Code
+@categories: AI, Claude Cowork
 @tags: AI, claude-code, Cowork, Anthropic, Claude.write
 -->
 
@@ -9,6 +9,8 @@
 > **원문 출처**: "Ultimate Claude Cowork Starter Pack: Every Plugin, Skill, and Workflow You Need"  
 > **작성자**: Corey Ganim (X: [@coreyganim](https://x.com/coreyganim/status/2033206539595461070))  
 > **정리 및 해설**: 원문 + 추가 리서치 기반 상세 해설
+
+
 
 ---
 
