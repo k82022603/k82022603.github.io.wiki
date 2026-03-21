@@ -1,7 +1,7 @@
 <!--
 @date: 2026-03-21 10:10:00
 @categories: AI, Claude
-@tags: AI, Dispatch, Cowork, Claude.write
+@tags: AI, Dispatch, Cowork, OpenClaw, Claude.write
 -->
 
 # Claude Dispatch & Cowork 완전 가이드 [#](https://claude.ai/public/artifacts/58a69b16-ac67-495b-812d-b553e9e1ded4)
