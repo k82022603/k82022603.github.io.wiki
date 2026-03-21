@@ -1,6 +1,6 @@
 <!--
 @date: 2026-03-21 08:00:00
-@categories: AI, Claude
+@categories: AI, Claude Cowork
 @tags: AI, Cowork, Guide, context-files, global-instructions, agent-skills, Skills, Connectors, Plugins, scheduled-tasks, Dispatch, Claude.write
 -->
 
