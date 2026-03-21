@@ -1,8 +1,10 @@
 <!--
 @date: 2026-03-21 08:30:00
 @categories: AI, Material
-@tags: AI, AndrejKarpathy, AutoResearch, Claw, agent-first, PROGRAM.md, Jaggedness, Monoculture, Skills, MicroGPT, Claude.write
+@tags: AI, AndrejKarpathy, Autoresearch, Claw, agent-first, PROGRAM.md, Jaggedness, Monoculture, Skills, MicroGPT, Claude.write
 -->
+
+
 
 # Andrej Karpathy가 말하는 AI 에이전트, AutoResearch, 그리고 루프의 시대 [#](https://claude.ai/public/artifacts/a1d01005-0516-40a1-9088-844665f464f4)
 ## No Priors Podcast 완전 분석 가이드
