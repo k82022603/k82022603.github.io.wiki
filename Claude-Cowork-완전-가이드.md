@@ -1,11 +1,13 @@
 <!--
 @date: 2026-03-18 08:30:00
-@categories: AI, Claude
+@categories: AI, Claude Cowork
 @tags: AI, Cowork, Guide, claude-skills, Connectors, Plugins, scheduled-tasks, global-instructions, sub-agents, Claude.write
 -->
 
 # Claude Cowork 완전 가이드 [#](https://claude.ai/public/artifacts/ed92ea1c-1d50-4147-9b72-c3c46ef620b1)
+
 > **최종 업데이트: 2026년 3월 18일** | [유튜브 영상](https://www.youtube.com/watch?v=vMo-yRCN3QM) + 최신 공식 문서 기반
+
 
 ---
 
