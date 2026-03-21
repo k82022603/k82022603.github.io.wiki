@@ -1,10 +1,12 @@
 <!--
 @date: 2026-01-13 19:30:00 +0900
-@categories: AI, Claude
+@categories: AI, Claude Cowork
 @tags: AI, claude-code, Cowork, claude-desktop, Claude.write
 -->
 
 # Claude Cowork 완전 가이드: 일반 직장인을 위한 AI 에이전트 활용법 [#](https://claude.ai/public/artifacts/ff36d71c-94fd-4c94-86df-399110b3600a)
+
+
 ## 서론: 코딩 도구에서 업무 도구로의 진화
 
 2024년 11월 Claude Code가 출시되었을 때, Anthropic은 개발자들이 코딩 작업에 이를 활용할 것으로 예상했습니다. 실제로 개발자들은 그렇게 했지만, 놀라운 일이 벌어졌습니다. 그들은 곧 Claude Code를 코딩 이외의 거의 모든 작업에 사용하기 시작했습니다. 휴가 계획 조사, 프레젠테이션 제작, 이메일 정리, 구독 취소, 손상된 하드 드라이브에서 결혼식 사진 복구, 식물 성장 모니터링, 심지어 오븐 제어까지 다양한 용도로 활용되었습니다.
