@@ -1,11 +1,13 @@
 <!--
 @date: 2026-03-21 07:10:00
 @categories: AI, Material
-@tags: AI, Meta, claude-blue, Claude, claude-depression, ai-native, vibe-coding, agent-orchestration, specification-document, Claude.write
+@tags: AI, Meta, claude-blue, Claude, claude-depression, ai-native, vibe-coding, agent-orchestration, specification-document, Obsidian, Claude.write
 -->
 
 # Claude Blue: 실리콘밸리 AI 시대의 현실 가이드 [#](https://claude.ai/public/artifacts/45e798f6-e5bc-4779-87d7-c6919715c3e4)
 > 메타 시니어 AI 엔지니어, 실리콘밸리 스타트업 창업자와의 대화를 바탕으로 정리한 2026년 봄의 기록
+
+
 
 ---
 
