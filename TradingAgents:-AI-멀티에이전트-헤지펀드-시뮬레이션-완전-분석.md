@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-23 20:00:00
 @categories: AI, AI Agent
-@tags: AI, multi-agent, LangGraph, GRPO, sub-agents, trading-agent, Claude.write
+@tags: AI, multi-agent, LangGraph, GRPO, sub-agents, trading-agent, Qwen, Claude.write
 -->
+
 
 # TradingAgents: AI 멀티에이전트 헤지펀드 시뮬레이션 완전 분석 [#](https://claude.ai/public/artifacts/19860abc-459f-4e75-8165-ab6e195726da)
 
