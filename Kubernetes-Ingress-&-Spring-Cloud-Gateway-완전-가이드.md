@@ -4,9 +4,9 @@
 @tags: AI, claude-code, vibe-coding, Kubernetes, kubernetes-ingress, spring-cloud-gateway, Claude.write
 -->
 
-# Kubernetes Ingress & Spring Cloud Gateway 완전 가이드 [#](https://claude.ai/public/artifacts/f26d0ad6-baa6-4e61-8197-06c6cd65cdd0)
+# Kubernetes Ingress & Spring Cloud Gateway 완전 가이드
 
-> 이 문서는 `helm/rummikub/templates/ingress.yaml` 예시를 기반으로,  
+> 이 문서는 `helm/templates/ingress.yaml` 예시를 기반으로,  
 > **왜 진입점이 필요한지**부터 시작해 **K8s Ingress**와 **Spring Cloud Gateway**의 개념·장단점·사용 방식,  
 > 두 기술의 심층 비교, 함께 사용하는 패턴, 그리고 Best Practices까지 순서대로 설명합니다.
 
@@ -168,6 +168,22 @@ graph TD
 
 Kubernetes Ingress는 클러스터 외부 HTTP/HTTPS 트래픽을 내부 서비스로 라우팅하는 **인프라 레벨 진입점**입니다.
 
+> #### 🏢 Ingress를 호텔 프런트에 비유하면
+>
+> 호텔(= 쿠버네티스 클러스터)에 들어오는 손님(= 외부 요청)은 반드시 **프런트 데스크(= Ingress Controller)**를 거칩니다.
+>
+> - 손님이 "레스토랑 가고 싶어요" → `/api` → **game-server** 로 안내
+> - 손님이 "수영장 가고 싶어요" → `/ws` → **game-server** (WebSocket) 로 안내
+> - 손님이 "사장님 찾아요" → `/admin` → **admin** 으로 안내
+> - 그냥 들어온 손님 → `/` → **frontend** 로 안내
+>
+> **NodePort 방식**은 호텔 출입구가 서비스마다 따로 있는 것(정문 30080, 후문 30001, 비상구 30081...)이고,  
+> **Ingress 방식**은 출입구 하나(`rummikub.localhost`)에서 프런트가 목적지에 따라 안내해 주는 것입니다.
+>
+> **Ingress Resource** = 프런트 데스크의 안내 규칙표 (어디서 오면 어디로 보내라)  
+> **Ingress Controller** = 실제로 안내를 수행하는 프런트 직원 (Traefik, Nginx 등)  
+> ⚠️ 규칙표(Resource)만 있고 직원(Controller)이 없으면 아무것도 동작하지 않습니다.
+
 ```mermaid
 graph LR
     Internet -->|"rummikub.localhost"| LB["LoadBalancer<br/>단일 진입점<br/>1개만 필요"]
@@ -281,10 +297,46 @@ Ingress 방식:       서비스 N개 = 클라우드 LB 1개 = 월 $1 × LB단가
 
 ### 2.3 예시 분석 — rummikub ingress.yaml
 
-아래는 Rummikub 게임 서비스의 실제 Ingress 설정입니다.
+아래는 Rummikub 게임 서비스의 Ingress 설정입니다. 파일은 `helm/templates/ingress.yaml`에 생성되어 있지만, **현재는 NodePort로 운영 중**이라 아직 활성화하지 않은 상태입니다.
+
+> #### 💡 Ingress를 아직 적용하지 않은 이유
+>
+> `kubectl apply`로 이 파일을 배포해도 Traefik이 자동으로 처리하지는 않습니다.  
+> 실제로 `https://rummikub.localhost`가 동작하려면 아래 **4단계 준비**가 먼저 필요합니다.
+>
+> **Step 1. mkcert로 TLS Secret 생성**
+> ```bash
+> mkcert rummikub.localhost
+> kubectl create secret tls rummikub-tls \
+>   --cert=rummikub.localhost.pem \
+>   --key=rummikub.localhost-key.pem \
+>   -n rummikub
+> ```
+>
+> **Step 2. `/etc/hosts`에 도메인 추가**
+> ```bash
+> # /etc/hosts
+> 127.0.0.1  rummikub.localhost
+> ```
+>
+> **Step 3. Traefik websecure entrypoint 활성화**
+> ```yaml
+> # helm/traefik/values.yaml 에서 websecure(443) entrypoint 활성화 확인
+> ```
+>
+> **Step 4. frontend 환경변수 변경**
+> ```bash
+> # NodePort 방식 (현재)
+> NEXT_PUBLIC_WS_URL=ws://localhost:30080/ws
+>
+> # Ingress 방식 (전환 후)
+> NEXT_PUBLIC_WS_URL=wss://rummikub.localhost/ws
+> ```
+>
+> **지금 당장 적용할 필요는 없습니다.** 클라우드 배포나 단일 도메인 통합이 필요한 시점에 위 4단계를 진행하면 됩니다.
 
 ```yaml
-# helm/rummikub/templates/ingress.yaml
+# helm/templates/ingress.yaml
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
@@ -441,7 +493,7 @@ spec:
 
 ### 3.1 K3s / 로컬 개발 — Traefik
 
-현재 `rummikub/ingress.yaml`이 바로 이 방식입니다. K3s는 Traefik을 기본으로 내장합니다.
+현재 `helm/templates/ingress.yaml`이 바로 이 방식입니다. K3s는 Traefik을 기본으로 내장합니다.
 
 ```yaml
 # 표준 Ingress 방식 (현재 예시 파일과 동일)
@@ -1350,7 +1402,7 @@ public class GatewayAdminController {
 Spring Cloud Gateway 자체가 K8s 위에서 동작하는 Pod입니다.
 
 ```yaml
-# helm/rummikub/templates/gateway-deployment.yaml
+# helm/templates/gateway-deployment.yaml
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -2136,5 +2188,5 @@ mindmap
 
 ---
 
-*이 문서는 `helm/rummikub/templates/ingress.yaml` 예시 기반으로 작성되었습니다.*  
+*이 문서는 `helm/templates/ingress.yaml` 예시 기반으로 작성되었습니다.*  
 *Kubernetes v1.29+ · Traefik v3.x · Spring Cloud Gateway 4.x 기준*
