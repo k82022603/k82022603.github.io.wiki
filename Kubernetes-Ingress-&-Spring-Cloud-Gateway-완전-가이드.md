@@ -6,7 +6,7 @@
 
 # Kubernetes Ingress & Spring Cloud Gateway 완전 가이드
 
-> 이 문서는 `helm/templates/ingress.yaml` 예시를 기반으로,  
+> 이 문서는 [`helm/templates/ingress.yaml`](https://github.com/k82022603/RummiArena/blob/main/helm/templates/ingress.yaml) 예시를 기반으로,  
 > **왜 진입점이 필요한지**부터 시작해 **K8s Ingress**와 **Spring Cloud Gateway**의 개념·장단점·사용 방식,  
 > 두 기술의 심층 비교, 함께 사용하는 패턴, 그리고 Best Practices까지 순서대로 설명합니다.
 
