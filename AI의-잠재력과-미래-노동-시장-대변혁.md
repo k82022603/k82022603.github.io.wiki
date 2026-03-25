@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-25 07:10:00
 @categories: AI, Material
-@tags: AI, individual-contributor, SaaSpocalypse, ai-coding, agentic-ai, Claude.write
+@tags: AI, individual-contributor, SaaSPocalypse, ai-coding, agentic-ai, Claude.write
 -->
+
 
 
 # AI의 잠재력과 미래 노동 시장 대변혁 [#](https://claude.ai/public/artifacts/a926bf0b-cad1-45ec-8346-59affbf0cd0d)
