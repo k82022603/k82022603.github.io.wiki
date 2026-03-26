@@ -1,7 +1,7 @@
 <!--
 @date: 2026-03-26 20:00:00
-@categories: AI, AI Agent
-@tags: AI, Developer, developer-productivity, agentic-debt, agent-slop, Claude.write
+@categories: AI, Claude Code
+@tags: AI, claude-code, ai-agent, Developer, developer-productivity, agentic-debt, agent-slop, Claude.write
 -->
 
 # AI 에이전트 시대의 개발자 생산성 완전 가이드 [#](https://claude.ai/public/artifacts/9c3bb1a1-3837-4808-b93b-689e0c61abba)
