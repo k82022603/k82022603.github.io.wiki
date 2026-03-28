@@ -1,13 +1,15 @@
 <!--
 @date: 2026-03-28 11:30:00
 @categories: AI, Material
-@tags: AI, Material, hyper-micro-wealth, barbell-world, output-wars, Architect, Mason, SaaSPocalypse, Claude.write
+@tags: AI, Material, hyper-micro-wealth, barbell-world, output-wars, Architect, Mason, SaaSPocalypse, ai-influencer, Claude.write
 -->
 
 
 # 🎙️ Gary Vee: "AI 기회는 진짜다 — 그러나 대부분의 사람들은 잘못된 방향으로 보고 있다"
 **Silicon Valley Girl Podcast | 2026년 3월 27일 공개**
 *출연: 게리 바이너척 (Gary Vaynerchuk) × 마리나 모길코 (Marina Mogilko)*
+
+
 
 ---
 
