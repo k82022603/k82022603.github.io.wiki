@@ -1,7 +1,7 @@
 <!--
 @date: 2026-03-28 11:10:00
 @categories: AI, Claude Code
-@tags: AI, claude-code, Remotion, agent-skills, frame-determinism, claude-skills, Sora, remotion-studio, Opus-4.6, React, Claude.write
+@tags: AI, Claude.write
 -->
 
 # Claude Code & Remotion 완전 가이드 [#](https://claude.ai/public/artifacts/9395ebd7-ac09-4223-b943-930c31e2c511)
