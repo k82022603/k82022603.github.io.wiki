@@ -1,4 +1,10 @@
-# Hermes Agent + Ollama 완전 가이드
+<!--
+@date: 2026-03-29 08:00:00
+@categories: AI, AI Agent
+@tags: AI, Ollama, hermes-agent, Claude.write
+-->
+
+# Hermes Agent + Ollama 완전 가이드 [#](https://claude.ai/public/artifacts/65a687a0-bce5-4b7d-b386-1f3a10f23bc7)
 ## API 키 없이 로컬에서 자기개선형 AI 에이전트 구동하기
 
 > **출처**: YouTube — *"Run a Powerful AI Agent Locally — Hermes Agent + Ollama (No API Key Required)"* (Prompt Engineer, 2026년 3월 24일)  
@@ -35,7 +41,7 @@
 
 ## 1. Hermes Agent란 무엇인가
 
-Hermes Agent는 NousResearch가 2026년 2월 26일에 오픈소스(MIT 라이선스)로 공개한 자율 AI 에이전트 프레임워크다. 한 줄로 정의하자면 **"대화가 끝나도 기억이 사라지지 않고, 사용할수록 더 똑똑해지는 AI 에이전트"**다.
+Hermes Agent는 NousResearch가 2026년 2월 26일에 오픈소스(MIT 라이선스)로 공개한 자율 AI 에이전트 프레임워크다. 한 줄로 정의하자면 **"대화가 끝나도 기억이 사라지지 않고, 사용할수록 더 똑똑해지는 AI 에이전트"** 다.
 
 NousResearch는 그동안 Hermes, Nomos, Psyche 등 오픈소스 파인튜닝 모델로 유명한 AI 연구 집단이었다. 이들이 모델 웨이트(weights)를 공개하는 것을 넘어, 이번에는 그 모델을 실제로 '에이전트'로 운용하는 프레임워크 자체를 공개한 것이다. 이는 단순히 API를 래핑한 챗봇 수준이 아니라, 파일 시스템 조작, 웹 브라우징, 코드 실행, 스케줄 자동화, 서브에이전트 파견까지 가능한 운영 수준의 에이전트 인프라다.
 
@@ -43,7 +49,7 @@ NousResearch는 그동안 Hermes, Nomos, Psyche 등 오픈소스 파인튜닝 �
 
 ### 탄생 배경
 
-오늘날 ChatGPT나 Claude 같은 AI 어시스턴트가 직면한 가장 근본적인 한계는 **상태 무결성(statelessness)**이다. 매 대화를 처음부터 시작하고, 어제 나눈 맥락을 오늘 모른다. 이 구조적 망각을 해결하기 위해 설계된 것이 Hermes Agent다. 내부적으로는 FTS5(Full-Text Search 5) 기반 SQLite 데이터베이스에 모든 과거 세션을 저장하고, 에이전트 스스로가 필요할 때 그 기억을 검색하고 요약한다.
+오늘날 ChatGPT나 Claude 같은 AI 어시스턴트가 직면한 가장 근본적인 한계는 **상태 무결성(statelessness)** 이다. 매 대화를 처음부터 시작하고, 어제 나눈 맥락을 오늘 모른다. 이 구조적 망각을 해결하기 위해 설계된 것이 Hermes Agent다. 내부적으로는 FTS5(Full-Text Search 5) 기반 SQLite 데이터베이스에 모든 과거 세션을 저장하고, 에이전트 스스로가 필요할 때 그 기억을 검색하고 요약한다.
 
 ---
 
@@ -82,7 +88,7 @@ Hermes Agent의 자기개선은 세 가지 메커니즘이 맞물려 작동한�
 
 ### 3-3. 자율 스킬 생성과 자기개선
 
-에이전트가 복잡한 작업을 반복적으로 수행하면, 그 과정에서 **절차적 스킬(procedural skill)**을 자동으로 작성한다. "매주 월요일 프로그레스 리포트 생성"을 여러 번 처리하면, 해당 작업 흐름이 재사용 가능한 스킬로 저장된다. 이후 실행 중에 스킬의 특정 부분이 구식임을 감지하면 스스로 수정한다. OpenClaw은 이 메커니즘이 없다.
+에이전트가 복잡한 작업을 반복적으로 수행하면, 그 과정에서 **절차적 스킬(procedural skill)** 을 자동으로 작성한다. "매주 월요일 프로그레스 리포트 생성"을 여러 번 처리하면, 해당 작업 흐름이 재사용 가능한 스킬로 저장된다. 이후 실행 중에 스킬의 특정 부분이 구식임을 감지하면 스스로 수정한다. OpenClaw은 이 메커니즘이 없다.
 
 ---
 
