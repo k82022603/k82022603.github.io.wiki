@@ -7,7 +7,7 @@
 # Hermes Agent + Ollama 완전 가이드 [#](https://claude.ai/public/artifacts/65a687a0-bce5-4b7d-b386-1f3a10f23bc7)
 ## API 키 없이 로컬에서 자기개선형 AI 에이전트 구동하기
 
-> **출처**: YouTube — *"Run a Powerful AI Agent Locally — Hermes Agent + Ollama (No API Key Required)"* (Prompt Engineer, 2026년 3월 24일)  
+> **출처**: YouTube — [*"Run a Powerful AI Agent Locally — Hermes Agent + Ollama (No API Key Required)"*](https://www.youtube.com/watch?v=UTaXIzhXoxI) (Prompt Engineer, 2026년 3월 24일)  
 > **GitHub**: https://github.com/NousResearch/hermes-agent  
 > **공식 문서**: https://hermes-agent.nousresearch.com/docs  
 > **최신 버전**: v0.3.0 (v2026.3.17, 2026년 3월 17일 릴리즈)
