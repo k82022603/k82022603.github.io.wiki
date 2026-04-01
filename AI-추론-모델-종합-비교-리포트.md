@@ -4,6 +4,7 @@
 @tags: AI, reasoning-model, thinking-process, RL, reinforcement-learning, extended-thinking, adaptive-thinking, interleaved-thinking, deep-think, Qwen, DeepSeek, OpenAI, Claude, Gemini, Claude.write
 -->
 
+
 # AI 추론 모델 종합 비교 리포트 [#](https://claude.ai/public/artifacts/9d4981c3-fff5-49d0-a71c-dcdd0f1f28ef)
 **OpenAI / Anthropic Claude / Google Gemini / DeepSeek / Qwen**
 
@@ -367,7 +368,7 @@ config:
         showDataLabel: true
     themeVariables:
         xyChart:
-            titleColor: "#000000" #"#ff0000"
+            titleColor: "#ff0000"
 ---
 xychart-beta
     title "API 가격 비교 (입력 토큰 $1M 기준, USD)"
