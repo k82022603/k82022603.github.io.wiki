@@ -1,3 +1,9 @@
+<!--
+@date: 2026-04-01 07:00:00
+@categories: TechStack, Backend Architecture
+@tags: Spark, Kubernetes, hadoop-YARN, LINE-Ads, kubernetes-cluster, apache-YuniKorn, Claude.write
+-->
+
 # LINE Ads의 대규모 광고 데이터 처리를 위한 Spark on Kubernetes 도입기 [#](https://claude.ai/public/artifacts/8952f8e6-49b1-4635-a7b3-9ad2a0f9a5c3)
 
 > **원문 출처**: LY Corporation Tech Blog — [LINE 서비스의 대규모 광고 데이터를 처리하기 위한 Spark on Kubernetes 적용기](https://techblog.lycorp.co.jp/ko/processing-large-scale-data-with-spark-on-kubernetes) (2026-03-31)  
