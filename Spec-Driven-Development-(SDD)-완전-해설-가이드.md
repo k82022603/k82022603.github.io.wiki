@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-16 19:00:00
 @categories: AI, Vibe Coding
-@tags: AI, coding-agents, SDD, spec-driven-development, agent-agnosticism, Parallelism, Harness, spec-first, Claude.write
+@tags: AI, coding-agents, SDD, spec-driven-development, agent-agnosticism, Parallelism, Harness, spec-first, MartinFowler, Claude.write
 -->
+
 
 # Spec Driven Development (SDD) 완전 해설 가이드 [#](https://claude.ai/public/artifacts/d97b49aa-1940-4e8c-ba7f-35d0b1aef389)
 
