@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-22 22:10:00 +0900
 @categories: AI, Material
-@tags: AI, Material, Martin-Fowler, Extreme-Programming, Claude.write
+@tags: AI, Material, MartinFowler, Extreme-Programming, Claude.write
 -->
+
 
 # Martin Fowler Fragments: 2026년 1월 22일 [#](https://claude.ai/public/artifacts/21068f67-4709-4e6d-90a4-fe1db25e8268)
 
