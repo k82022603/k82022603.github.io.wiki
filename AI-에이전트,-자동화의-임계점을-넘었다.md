@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-25 07:20:00
 @categories: AI, Material
-@tags: AI, ai-agent, autonomous-computing, Claude.write
+@tags: AI, ai-agent, autonomous-computing, agent-washing, Claude.write
 -->
+
 
 # AI 에이전트, 자동화의 임계점을 넘었다
 
