@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-22 22:20:00 +0900
 @categories: AI, Material
-@tags: AI, Material, Martin-Fowler, Thoughtworks, agentic-coding, AI-First , Claude.write
+@tags: AI, Material, MartinFowler, Thoughtworks, agentic-coding, AI-First , Claude.write
 -->
+
 
 # Martin Fowler Fragments 2026년 1월 22일 분석: AI 개발 도구 실무 적용의 세 가지 핵심 시그널 [#](https://claude.ai/public/artifacts/17fe0c5a-d5e9-41cb-bfcf-abda2a67041a)
 
