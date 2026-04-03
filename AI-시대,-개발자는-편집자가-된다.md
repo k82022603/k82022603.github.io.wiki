@@ -1,8 +1,10 @@
 <!--
-@date: 2026-04-03 00:30:00
+@date: 2026-04-02 22:00:00
 @categories: AI, Material
 @tags: AI, vibe-coding, Hallucination, k-shaped-economy, AI-First, technical-debt, Claude.write
 -->
+
+
 
 # AI 시대, 개발자는 '편집자'가 된다 [#](https://claude.ai/public/artifacts/16ddb368-cbd6-411b-80f9-e0587b1caab0)
 ## — 코드를 치는 손에서 시스템을 조율하는 눈으로
