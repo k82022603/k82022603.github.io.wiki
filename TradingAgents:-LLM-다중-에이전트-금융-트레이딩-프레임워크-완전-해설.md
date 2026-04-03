@@ -4,6 +4,7 @@
 @tags:  AI, multi-agent, LangGraph, GRPO, sub-agents, trading-agent, role-specialization, structured-debate, LxM, Claude.write
 -->
 
+
 # TradingAgents: LLM 다중 에이전트 금융 트레이딩 프레임워크 완전 해설 [#](https://claude.ai/public/artifacts/0df6ea05-0e90-4c3b-a0df-298260086c58)
 
 > **⚠️ 면책 조항 (Disclaimer)**
@@ -216,21 +217,24 @@ TradingAgents에서 가장 독창적인 설계 요소는 **구조화된 변증�
 flowchart TB
     INPUT["← 애널리스트 4개 보고서 수신"]
 
-    subgraph BULL["📈 강세 연구팀 (Bullish)"]
+    subgraph BULL ["📈 강세 연구팀 (Bullish)"]
         BG["목표: Apple Inc.의 투자 잠재력 평가"]
-        BR["Apple Investment Outlook\n\n✅ Growth Potential\n   AI 기반 스마트홈 확장 → 신규 수익원\n✅ Strong Financials\n   탄탄한 현금흐름·대차대조표\n✅ Market Sentiment\n   소셜·기관 투자자의 긍정적 전망"]
+        BR["Apple Investment Outlook\n\n✅ Growth Potential\nAI 기반 스마트홈 확장 → 신규 수익원\n✅ Strong Financials\n탄탄한 현금흐름·대차대조표\n✅ Market Sentiment\n소셜·기관 투자자의 긍정적 전망"]
         BG --> BR
     end
 
-    subgraph BEAR["📉 약세 연구팀 (Bearish)"]
+    subgraph BEAR ["📉 약세 연구팀 (Bearish)"]
         BEG["목표: Apple Inc. 투자 리스크 평가"]
-        BER["Apple Investment Risks\n\n⚠️ Competitive Challenges\n   스마트홈 시장 후발 진입 (vs 구글·아마존)\n⚠️ Geopolitical Tensions\n   중국 의존도 高 → 미중 갈등 리스크\n⚠️ Valuation & Liquidity\n   고평가 + 시장 변동 시 유동성 리스크"]
+        BER["Apple Investment Risks\n\n⚠️ Competitive Challenges\n스마트홈 시장 후발 진입 (vs 구글·아마존)\n⚠️ Geopolitical Tensions\n중국 의존도 高 → 미중 갈등 리스크\n⚠️ Valuation & Liquidity\n고평가 + 시장 변동 시 유동성 리스크"]
         BEG --> BER
     end
 
     DEBATE{{"🔄 Debate\n(양방향 반박·보완)"}}
 
-    INPUT --> BULL & BEAR
+    %% 서브그래프 내부의 첫 노드로 연결을 명시
+    INPUT --> BG
+    INPUT --> BEG
+    
     BR <--> DEBATE
     BER <--> DEBATE
 
