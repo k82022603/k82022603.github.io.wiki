@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-02 20:00:00
 @categories: AI, Material
-@tags: AI, vibe-coding, claude-blue, ai-hiring-pause, Claude.write
+@tags: AI, vibe-coding, claude-blue, ai-hiring-pause, k-shaped-economy, Claude.write
 -->
+
 
 # 실리콘밸리 AI 개발자들의 우울 [#](https://claude.ai/public/artifacts/91c0866a-35b8-4406-b379-3dce114ab125)
 ### 조선일보 강다은 특파원 칼럼 (2026.04.01) — 상세 분석 및 배경 해설
