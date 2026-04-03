@@ -1,8 +1,9 @@
 <!--
-@date: 2026-04-03 00:30:00
+@date: 2026-04-02 22:30:00
 @categories: AI, Claude Code
 @tags: AI, vibe-coding, product-design, ai-agent, Research, ux-writing, ui-design, Critique, Handoff, user-agent, central-policy, Claude.write
 -->
+
 
 # AI 에이전트, 디자인 프로세스에 들어오다 [#](https://claude.ai/public/artifacts/36542d8e-80e7-4772-9a61-38ad364effdb)
 ## 팀스파르타 디자인팀의 AI 에이전트 구조 완전 분석
