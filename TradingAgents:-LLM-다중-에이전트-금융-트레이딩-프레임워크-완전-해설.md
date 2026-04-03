@@ -4,9 +4,7 @@
 @tags:  AI, multi-agent, LangGraph, GRPO, sub-agents, trading-agent, role-specialization, structured-debate, LxM, Claude.write
 -->
 
-
 # TradingAgents: LLM 다중 에이전트 금융 트레이딩 프레임워크 완전 해설 [#](https://claude.ai/public/artifacts/0df6ea05-0e90-4c3b-a0df-298260086c58)
-
 > **⚠️ 면책 조항 (Disclaimer)**
 > 이 문서는 TradingAgents 프로젝트의 기술적 구조와 연구적 의미를 탐구하기 위해 작성된 분석 문서입니다. 특정 자산에 대한 투자를 권유하거나 금융 투자 조언을 제공하려는 목적으로 작성된 것이 아닙니다. TradingAgents는 연구 목적으로 설계된 시뮬레이션 프레임워크이며, 실제 금융 거래에 직접 활용해서는 안 됩니다.
 
