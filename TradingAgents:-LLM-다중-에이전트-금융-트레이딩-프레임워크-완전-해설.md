@@ -215,31 +215,35 @@ TradingAgents에서 가장 독창적인 설계 요소는 **구조화된 변증�
 
 ```mermaid
 flowchart TB
+    %% 노드 정의
     INPUT["← 애널리스트 4개 보고서 수신"]
+    DEBATE{{"🔄 Debate\n(양방향 반박·보완)"}}
+    OUT_B["Buy Evidence ➡️ Trader"]
+    OUT_S["Sell Evidence ➡️ Trader"]
 
+    %% 강세팀 구성
     subgraph BULL ["📈 강세 연구팀 (Bullish)"]
         BG["목표: Apple Inc.의 투자 잠재력 평가"]
-        BR["Apple Investment Outlook\n\n✅ Growth Potential\nAI 기반 스마트홈 확장 → 신규 수익원\n✅ Strong Financials\n탄탄한 현금흐름·대차대조표\n✅ Market Sentiment\n소셜·기관 투자자의 긍정적 전망"]
+        BR["Apple Investment Outlook\n\n- AI 기반 스마트홈 확장\n- 탄탄한 현금흐름\n- 긍정적 시장 전망"]
         BG --> BR
     end
 
+    %% 약세팀 구성
     subgraph BEAR ["📉 약세 연구팀 (Bearish)"]
         BEG["목표: Apple Inc. 투자 리스크 평가"]
-        BER["Apple Investment Risks\n\n⚠️ Competitive Challenges\n스마트홈 시장 후발 진입 (vs 구글·아마존)\n⚠️ Geopolitical Tensions\n중국 의존도 高 → 미중 갈등 리스크\n⚠️ Valuation & Liquidity\n고평가 + 시장 변동 시 유동성 리스크"]
+        BER["Apple Investment Risks\n\n- 스마트홈 시장 후발 주자\n- 중국 의존도 리스크\n- 고평가 및 유동성 리스크"]
         BEG --> BER
     end
 
-    DEBATE{{"🔄 Debate\n(양방향 반박·보완)"}}
-
-    %% 서브그래프 내부의 첫 노드로 연결을 명시
+    %% 연결 (가장 안전한 개별 연결 방식)
     INPUT --> BG
     INPUT --> BEG
     
     BR <--> DEBATE
     BER <--> DEBATE
 
-    DEBATE --> OUT_B["Buy Evidence ➡️ Trader"]
-    DEBATE --> OUT_S["Sell Evidence ➡️ Trader"]
+    DEBATE --> OUT_B
+    DEBATE --> OUT_S
 ```
 
 ### 5.1 강세 연구팀 (Bullish Researchers)
