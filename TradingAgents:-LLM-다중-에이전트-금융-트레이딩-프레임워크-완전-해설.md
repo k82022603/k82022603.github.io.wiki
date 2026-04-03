@@ -4,7 +4,10 @@
 @tags:  AI, multi-agent, LangGraph, GRPO, sub-agents, trading-agent, role-specialization, structured-debate, LxM, Claude.write
 -->
 
+
 # TradingAgents: LLM 다중 에이전트 금융 트레이딩 프레임워크 완전 해설 [#](https://claude.ai/public/artifacts/0df6ea05-0e90-4c3b-a0df-298260086c58)
+
+
 > **⚠️ 면책 조항 (Disclaimer)**
 > 이 문서는 TradingAgents 프로젝트의 기술적 구조와 연구적 의미를 탐구하기 위해 작성된 분석 문서입니다. 특정 자산에 대한 투자를 권유하거나 금융 투자 조언을 제공하려는 목적으로 작성된 것이 아닙니다. TradingAgents는 연구 목적으로 설계된 시뮬레이션 프레임워크이며, 실제 금융 거래에 직접 활용해서는 안 됩니다.
 
@@ -213,35 +216,27 @@ TradingAgents에서 가장 독창적인 설계 요소는 **구조화된 변증�
 
 ```mermaid
 flowchart TB
-    %% 노드 정의
     INPUT["← 애널리스트 4개 보고서 수신"]
-    DEBATE{{"🔄 Debate\n(양방향 반박·보완)"}}
-    OUT_B["Buy Evidence ➡️ Trader"]
-    OUT_S["Sell Evidence ➡️ Trader"]
 
-    %% 강세팀 구성
-    subgraph BULL ["📈 강세 연구팀 (Bullish)"]
+    subgraph BULL["📈 강세 연구팀 (Bullish)"]
         BG["목표: Apple Inc.의 투자 잠재력 평가"]
-        BR["Apple Investment Outlook\n\n- AI 기반 스마트홈 확장\n- 탄탄한 현금흐름\n- 긍정적 시장 전망"]
+        BR["Apple Investment Outlook\n✅ Growth Potential: AI 기반 스마트홈 확장\n✅ Strong Financials: 탄탄한 현금흐름\n✅ Market Sentiment: 기관 투자자 긍정 전망"]
         BG --> BR
     end
 
-    %% 약세팀 구성
-    subgraph BEAR ["📉 약세 연구팀 (Bearish)"]
+    subgraph BEAR["📉 약세 연구팀 (Bearish)"]
         BEG["목표: Apple Inc. 투자 리스크 평가"]
-        BER["Apple Investment Risks\n\n- 스마트홈 시장 후발 주자\n- 중국 의존도 리스크\n- 고평가 및 유동성 리스크"]
+        BER["Apple Investment Risks\n⚠️ Competitive Challenges: 스마트홈 후발 진입\n⚠️ Geopolitical Tensions: 미중 갈등 리스크\n⚠️ Valuation & Liquidity: 고평가 + 유동성 리스크"]
         BEG --> BER
     end
 
-    %% 연결 (가장 안전한 개별 연결 방식)
-    INPUT --> BG
-    INPUT --> BEG
-    
-    BR <--> DEBATE
-    BER <--> DEBATE
+    DEBATE["🔄 Debate - 양방향 반박·보완"]
 
-    DEBATE --> OUT_B
-    DEBATE --> OUT_S
+    INPUT --> BULL & BEAR
+    BR --> DEBATE
+    BER --> DEBATE
+    DEBATE --> OUT_B["Buy Evidence ➡️ Trader"]
+    DEBATE --> OUT_S["Sell Evidence ➡️ Trader"]
 ```
 
 ### 5.1 강세 연구팀 (Bullish Researchers)
