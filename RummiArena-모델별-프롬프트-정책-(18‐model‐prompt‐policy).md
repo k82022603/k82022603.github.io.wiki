@@ -1,5 +1,5 @@
 <!--
-@date: 2026-04-04 20:00:00
+@date: 2026-04-05 20:00:00
 @categories: AI, RummiArena
 @tags: AI, claude-code, vibe-coding, deepSeek-reasoner, retrieval-augmented, role-based-prompting, runtime-context, scalable-agent, self-refinement, semantic-search, shanon-entropy, Claude.write
 -->
@@ -7,6 +7,8 @@
 # RummiArena 모델별 프롬프트 정책 (18-model-prompt-policy) [#](https://claude.ai/public/artifacts/fb80e914-df79-415d-9bd4-197ff1754f56)
 
 > **원본 문서**: [GitHub — k82022603/RummiArena](https://github.com/k82022603/RummiArena/blob/main/docs/02-design/18-model-prompt-policy.md)  
+
+
 
 ---
 
