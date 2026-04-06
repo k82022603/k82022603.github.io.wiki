@@ -1,10 +1,11 @@
 <!--
 @date: 2026-02-17 08:10:00
 @categories: AI, HRKP (Hybrid RAG Knowledge Platform)
-@tags: AI, RAG, graph-rag, hybrid-rag, Microsoft-GraphRAG, claude-code, agent-teams, agentic-engineers, vibe-coding, agentic-coding, DeepSeek, Claude.write
+@tags: AI, RAG, graph-rag, hybrid-rag, microsoft-graph, claude-code, agent-teams, agentic-engineers, vibe-coding, agentic-coding, DeepSeek, Claude.write
 -->
 
 # Claude Code 바이브코딩으로 구축한 고급 RAG 시스템에 대한 고찰 [#](https://claude.ai/public/artifacts/3127933d-f9d4-40e6-a882-df3c0d446624)
+
 
 ## 관련 프로젝트
 
