@@ -1,10 +1,11 @@
 <!--
 @date: 2026-01-13 20:30:00 +0900
 @categories: AI, RAG
-@tags: AI, RAG, graph-rag, Neo4j, Microsoft-GraphRAG, community-based-global-search, Material, Medium, Claude.write
+@tags: AI, RAG, graph-rag, Neo4j, microsoft-graph, community-based-global-search, Material, Medium, Claude.write
 -->
 
 # Microsoft GraphRAG 커뮤니티 기반 Global Search 구현 가이드 [#](https://claude.ai/public/artifacts/d181d8a7-b0f4-43aa-8e12-f4fa036a950b)
+
 
 ## 문서 정보
 - **작성일**: 2026-01-13
