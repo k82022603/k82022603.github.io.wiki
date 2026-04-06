@@ -213,7 +213,7 @@ INVALID GROUP examples:
 ```
 
 **설계 원칙**:
-- 탐색 단계(1~3) -> 필터링 단계(4~5) -> 결정 단계(6~7) -> 출력 단계(8~9)의 자연스러운 흐름
+- 탐색 단계(1 ~ 3) -> 필터링 단계(4 ~ 5) -> 결정 단계(6 ~ 7) -> 출력 단계(8 ~ 9)의 자연스러운 흐름
 - 6번의 "MOST tiles" 기준이 모델의 의사결정에 명확한 방향을 제공
 - 마지막 단계(9번)에서 검증 체크리스트와 연결하여 원칙 2와 시너지
 
@@ -383,7 +383,7 @@ flowchart TB
 | `max_completion_tokens` | 8192 | GPT는 자체 최적화로 reasoning 절단이 드물다 |
 | `response_format` | `{ type: "json_object" }` | API 수준 JSON 강제로 파싱 실패 0% |
 | `temperature` | 1 (고정) | 추론 모델에서 변경 불가 |
-| timeout | 120,000ms | 평균 응답 20.9~64.6s |
+| timeout | 120,000ms | 평균 응답 20.9 ~ 64.6s |
 
 **GPT 특화 포인트**:
 - `response_format: json_object`가 있으므로 프롬프트에서의 JSON 강제 지시는 보조적 역할
@@ -422,7 +422,7 @@ flowchart TB
 | `max_tokens` | 16000 | thinking + text 합산 |
 | `budget_tokens` | 10000 | thinking 예산 별도 제어 |
 | `temperature` | 비활성 | thinking 모드에서 설정 불가 |
-| timeout | 120,000ms | 평균 응답 52.3~63.8s (변동 16.8~170.5s) |
+| timeout | 120,000ms | 평균 응답 52.3 ~ 63.8s (변동 16.8 ~ 170.5s) |
 
 **Claude 특화 포인트**:
 - v2 프롬프트의 자기 검증 체크리스트와 extended thinking의 **시너지가 최대** -- thinking 블록 안에서 7항목을 하나씩 검증하는 패턴이 관찰됨
