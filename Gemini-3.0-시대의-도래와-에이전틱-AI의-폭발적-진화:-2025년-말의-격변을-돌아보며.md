@@ -1,10 +1,11 @@
 <!--
 @date: 2026-01-10 12:00:00 +0900
 @categories: AI, Material
-@tags: AI, Gemini,  Antigravity, OpenAI, Anthropic, Opus, DeepSeek, Qwen, Claude.write, Gemini.write
+@tags: AI, Gemini,  Antigravity, OpenAI, Anthropic, Opus, DeepSeek, Qwen, BFactory, Claude.write, Gemini.write
 -->
 
 # Gemini 3.0 시대의 도래와 에이전틱 AI의 폭발적 진화: 2025년 말의 격변을 돌아보며
+
 ## 서론: 예측이 현실이 된 2개월
 
 2025년 11월 23일, 노정석 님과 최승준 님이 진행한 팟캐스트에서 Gemini 3와 Antigravity의 등장이 가져올 충격을 예측했을 때, 많은 이들은 이것이 단순한 기술적 업그레이드에 그칠 것이라고 생각했습니다. 그러나 그로부터 불과 한 달 반이 지난 지금, 우리가 목격한 것은 단순한 업그레이드가 아닌 AI 산업 전체의 패러다임 대전환이었습니다.
