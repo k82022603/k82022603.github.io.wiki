@@ -4,6 +4,7 @@
 @tags: AI, claude-code, reasoning-model, vibe-coding, agentic-engineering, dark-factory, software-engineer, 10x-developer, TDD, prompt-injection, lethal-trifecta, OpenClaw, cognitive-debt, SimonWillison, Claude.write
 -->
 
+
 # Simon Willison × Lenny's Podcast 완전 분석 리포트 [#](https://claude.ai/public/artifacts/197eb7bb-63d2-4bf8-9e26-65cf50afc5aa)
 ### "Why AI came for coders first, automation timelines, and how we're inside the AI inflection"
 
