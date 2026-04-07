@@ -8,6 +8,7 @@
 # 팔란티어 프론트엔드 엔지니어링 × Claude
 ### 전선(戰線)에서 IDE까지 — 두 회사가 만드는 AI 개발 생태계의 해부
 
+
 > **작성일**: 2026-04-06  
 > **범위**: Palantir Frontend Engineering 블로그 시리즈 + Claude/Anthropic 기술 통합 사례 전체 분석  
 > **독자**: Palantir AIP를 다루는 개발자, AI 플랫폼 아키텍트, 기술 전략 의사결정자
