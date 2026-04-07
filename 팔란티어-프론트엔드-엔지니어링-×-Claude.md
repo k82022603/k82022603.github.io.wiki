@@ -1,7 +1,7 @@
 <!--
 @date: 2026-04-07 20:30:00
 @categories: AI, Claude
-@tags: AI, Palantir, frontend-engineering, Anthropic, claude-code, palantir-mcp, FedRAMP, ontology-mcp, claude-skills, claude-coWork, palantir-aip, Claude.write
+@tags: AI, Palantir, frontend-engineering, Anthropic, claude-code, palantir-mcp, FedRAMP, ontology-mcp, claude-skills, claude-cowork, palantir-aip, Claude.write
 -->
 
 
