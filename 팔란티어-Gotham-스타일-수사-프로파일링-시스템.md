@@ -4,8 +4,9 @@
 @tags: AI, Ontology, palantir-ontology, palantir-gotham, Neo4j, FastAPI, Next.js, microsoft-graph, POLE, OWL, Cypher, GDS, CRIS, criminal-intelligence-system, microsoft-office, Claude.write
 -->
 
-# 팔란티어 Gotham 스타일 수사 프로파일링 시스템
+# 팔란티어 Gotham 스타일 수사 프로파일링 시스템 [#](https://claude.ai/public/artifacts/d90e4a50-ac85-4896-8078-e134479e037d)
 ### Neo4j + FastAPI + Next.js | 온톨로지 | Microsoft Graph
+
 
 ```prompt
 어떤 내용인지 아주 상세하게 설명해주세요. 가급적 서술형으로 작성해주세요. 최신 정보 검색해주세요.  마크다운으로 만들어 다운로드 받을 수 있게 해주세요. 문서가 길어져도 돼요. 도식화 필요하면 mermaid 이용해주세요
