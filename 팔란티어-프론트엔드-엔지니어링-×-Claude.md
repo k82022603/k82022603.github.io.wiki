@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-07 20:30:00
 @categories: AI, Claude
-@tags: AI, Palantir, frontend-engineering, Anthropic, claude-code, palantir-mcp, FedRAMP, ontology-mcp, claude-skills, Claude-CoWork, palantir-aip, Claude.write
+@tags: AI, Palantir, frontend-engineering, Anthropic, claude-code, palantir-mcp, FedRAMP, ontology-mcp, claude-skills, claude-coWork, palantir-aip, Claude.write
 -->
+
 
 # 팔란티어 프론트엔드 엔지니어링 × Claude
 ### 전선(戰線)에서 IDE까지 — 두 회사가 만드는 AI 개발 생태계의 해부
