@@ -304,6 +304,8 @@ Neo4j와 같은 그래프 데이터베이스는 관계를 일급 시민(first-cl
 
 Neo4j의 레이블 속성 그래프(Labeled Property Graph) 모델은 POLE 데이터 모델과 자연스럽게 매핑된다.
 
+![image_02](https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTphNmI5ZGU2Njc2OTI5YmU4OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAxNmQ0MDcwMzM2ODowMDA2NGVlZTk5MjczYzFmEAIYAQ==)
+
 ```cypher
 // Person 노드 생성
 CREATE (p:Person {
