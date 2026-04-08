@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-06 14:50:00 +0900
-@categories: AI, RAG
+@categories: AI, RAG & Knowledge Retrieval
 @tags: AI, RAG, graph-rag, Neo4j, tools-retriever, Developer, Guide, Claude.write, Gemini.write
 -->
+
 
 # Neo4j GraphRAG 개발자 가이드: ToolsRetriever를 활용한 동적 검색 시스템 구축 [#](https://claude.ai/public/artifacts/0cc8a627-dba6-4bb4-8c6c-b58384c9f87f)
 
