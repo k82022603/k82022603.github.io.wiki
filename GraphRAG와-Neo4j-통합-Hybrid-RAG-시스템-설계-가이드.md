@@ -1,9 +1,10 @@
 <!--
 @date: 2026-01-12 23:35:00 +0900
-@categories: AI, RAG
+@categories: AI, RAG & Knowledge Retrieval
 @tags: AI, RAG, graph-rag, Neo4j, microsoft-graph, hybrid-rag, Guide, Claude.write
 @mermaid: true
 -->
+
 
 # GraphRAG와 Neo4j 통합 Hybrid RAG 시스템 설계 가이드 [#](https://claude.ai/public/artifacts/061734b7-2375-4da5-abdb-a81488e87b19)
 
