@@ -205,6 +205,8 @@ graph LR
 
 ### 4.4 수사 도메인 온톨로지 예시 (OWL/Turtle 표기)
 
+![image_01](https://lens.usercontent.google.com/banana?agsi=CmdnbG9iYWw6OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAwZWI6MTowMzk3NTcyNjg5M2JlNjI5OjAwMDA1NWNmZWM3MDAyNmQ6MDAwMDAxNmQ0MDcwMzM2ODowMDA2NGVlZTgyYTI3NjZmEAIYAQ==)
+
 ```turtle
 @prefix : <http://investigation.gov.kr/ontology#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
