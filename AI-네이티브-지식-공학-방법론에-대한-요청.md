@@ -1,9 +1,8 @@
 <!--
 @date: 2026-01-13 20:00:00 +0900
-@categories: AI, RAG
+@categories: AI, RAG & Knowledge Retrieval
 @tags: AI, RAG, graph-rag, Material, Claude.write
 -->
-
 
 # AI 네이티브 지식 공학 방법론에 대한 요청 [#](https://claude.ai/public/artifacts/141cf2ab-65e8-4529-9063-6f62d28aae70)
 
