@@ -1,6 +1,6 @@
 <!--
 @date: 2026-01-22 18:30:00 +0900
-@categories: AI, RAG
+@categories: AI, RAG & Knowledge Retrieval
 @tags: AI, Material, RAG, graph-rag, MISO‐R, Claude.write
 @mermaid: true
 -->
