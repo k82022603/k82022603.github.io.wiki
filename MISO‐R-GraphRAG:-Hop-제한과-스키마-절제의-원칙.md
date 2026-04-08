@@ -1,10 +1,9 @@
 <!--
 @date: 2026-01-22 18:40:00 +0900
-@categories: AI, RAG
+@categories: AI, RAG & Knowledge Retrieval
 @tags: AI, Material, RAG, graph-rag, hop-limits, schema-abstraction, MISO‐R, Claude.write
 @mermaid: true
 -->
-
 
 # MISO-R GraphRAG: Hop 제한과 스키마 절제의 원칙 [#](https://claude.ai/public/artifacts/998ca94b-9c07-4602-a4db-3aaefa7dad8d)
 
