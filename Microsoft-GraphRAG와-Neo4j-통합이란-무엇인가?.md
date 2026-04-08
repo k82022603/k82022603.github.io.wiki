@@ -1,6 +1,6 @@
 <!--
 @date: 2026-01-13 21:00:00 +0900
-@categories: AI, RAG
+@categories: AI, RAG & Knowledge Retrieval
 @tags: AI, RAG, graph-rag, Neo4j, Guide, Claude.write
 -->
 
@@ -9,6 +9,7 @@
 
 **작성일**: 2026-01-13  
 **대상**: Graph RAG를 처음 접하는 분들
+
 
 ---
 
