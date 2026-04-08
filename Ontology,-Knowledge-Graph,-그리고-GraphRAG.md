@@ -1,7 +1,7 @@
 <!--
 @date: 2026-04-08 07:10:00
 @categories: AI, RAG & Knowledge Retrieval
-@tags: Knowledge, Ontology, knowledge-graph, GraphRAG, Taxonomy, OWL, RDFS, rdf-triple, SPARQL, RAG, Claude.write
+@tags: Knowledge, Ontology, knowledge-graph, GraphRAG, Neo4j, Taxonomy, OWL, RDFS, rdf-triple, SPARQL, RAG, Claude.write
 -->
 
 # Ontology, Knowledge Graph, 그리고 GraphRAG [#](https://claude.ai/public/artifacts/ac596dc4-7b0a-4c4a-9c5e-b4b3575ae3bc)
@@ -90,7 +90,7 @@ Taxonomy는 계층적 분류에는 뛰어나지만, 개념 간의 **수평적 �
 
 ### 3.1 Ontology의 철학적 배경
 
-Ontology라는 단어는 그리스어 "존재(ontos)"와 "학문(logos)"에서 유래한 철학 용어다. 철학에서 Ontology는 "무엇이 존재하는가"를 다루는 학문이지만, 정보과학에서는 특정 영역의 개념들과 그 관계를 **형식적이고 명시적으로 정의한 명세(formal explicit specification)**를 의미한다.
+Ontology라는 단어는 그리스어 "존재(ontos)"와 "학문(logos)"에서 유래한 철학 용어다. 철학에서 Ontology는 "무엇이 존재하는가"를 다루는 학문이지만, 정보과학에서는 특정 영역의 개념들과 그 관계를 **형식적이고 명시적으로 정의한 명세(formal explicit specification)** 를 의미한다.
 
 Tom Gruber(1993)의 정의에 따르면, 온톨로지는 "공유된 개념화에 대한 형식적이고 명시적인 명세"다. 여기서 핵심은 세 가지다.
 
@@ -230,7 +230,7 @@ Wikipedia는 Knowledge Graph를 Ontology와 동일하게 취급하지만, Heathe
 
 ### 5.1 RDF Triple의 구조
 
-Knowledge Graph와 Ontology의 기반이 되는 가장 기본적인 표현 단위는 **RDF Triple(RDF 트리플)**이다. RDF(Resource Description Framework)는 W3C가 표준화한 데이터 모델로, 모든 지식을 "주어-서술어-목적어(Subject-Predicate-Object)" 형태의 트리플로 표현한다.
+Knowledge Graph와 Ontology의 기반이 되는 가장 기본적인 표현 단위는 **RDF Triple(RDF 트리플)** 이다. RDF(Resource Description Framework)는 W3C가 표준화한 데이터 모델로, 모든 지식을 "주어-서술어-목적어(Subject-Predicate-Object)" 형태의 트리플로 표현한다.
 
 업로드된 Image 2가 RDF Triple의 구조를 명확하게 보여준다.
 
@@ -279,7 +279,7 @@ graph LR
 
 ### 5.3 SPARQL — Knowledge Graph 질의 언어
 
-RDF 기반 Knowledge Graph를 질의하기 위한 표준 언어는 **SPARQL(SPARQL Protocol and RDF Query Language)**이다. SQL이 관계형 데이터베이스를 위한 질의 언어이듯, SPARQL은 RDF 그래프를 위한 질의 언어다.
+RDF 기반 Knowledge Graph를 질의하기 위한 표준 언어는 **SPARQL(SPARQL Protocol and RDF Query Language)** 이다. SQL이 관계형 데이터베이스를 위한 질의 언어이듯, SPARQL은 RDF 그래프를 위한 질의 언어다.
 
 복잡한 쿼리 예시를 생각해보자. "유럽에서 최근 3년간 출판된, 가장 많이 인용된 상위 10개 학술지 중 Knowledge Graph를 다룬 것들은?" 이런 질의는 전통적인 키워드 검색으로는 거의 불가능하지만, 올바르게 구성된 Knowledge Graph와 SPARQL 쿼리로는 처리 가능하다. 이것이 Knowledge Graph가 검색 엔진보다 복잡한 질의 처리에서 강력한 이유다.
 
@@ -314,7 +314,7 @@ graph TD
 
 ### 7.1 RAG(Retrieval-Augmented Generation) 기초
 
-GraphRAG를 이해하기 위해 먼저 **RAG(검색 증강 생성)**를 이해해야 한다. LLM(Large Language Model)은 방대한 텍스트로 학습되어 놀라운 언어 이해 및 생성 능력을 보이지만, 두 가지 핵심 한계가 있다.
+GraphRAG를 이해하기 위해 먼저 **RAG(검색 증강 생성)** 를 이해해야 한다. LLM(Large Language Model)은 방대한 텍스트로 학습되어 놀라운 언어 이해 및 생성 능력을 보이지만, 두 가지 핵심 한계가 있다.
 
 첫째, **지식 단절(Knowledge Cutoff)**: 학습 데이터의 날짜 이후의 정보는 알지 못한다.
 
