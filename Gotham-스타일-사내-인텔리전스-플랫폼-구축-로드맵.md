@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-07 21:30:00
-@categories: TechStack, Software Architecture
+@categories: RAG & Knowledge Retrieval
 @tags: AI, palantir-gotham, incremental-ontolog, entity-resolution, text-to-cypher, graph-rag, owl-reasoner, Reasoning, neuro-symbolic-ai, Claude.write
 -->
+
 
 # Gotham 스타일 사내 인텔리전스 플랫폼 구축 로드맵 [#](https://claude.ai/public/artifacts/0f49dc80-d380-44f8-a49a-dbb0cdd4b6cc)
 ### 방법론 · 구현 절차 · 이행 전략 완전 가이드
