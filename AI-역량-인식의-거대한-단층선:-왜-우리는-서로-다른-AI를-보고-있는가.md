@@ -1,6 +1,6 @@
 <!--
 @date: 2026-04-10 20:00:00
-@categories: AI, AndrejKarpathy, Material
+@categories: AI, Material
 @tags: AI, agentic-ai, RL, reinforcement-learning, context-window, prompt-injection, OpenClaw, claude-code, Codex, ai-psychosis, vibe-coding, Claude.write
 -->
 
