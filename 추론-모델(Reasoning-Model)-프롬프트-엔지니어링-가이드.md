@@ -1,10 +1,11 @@
 <!--
 @date: 2026-04-06 20:30:00
 @categories: AI, RummiArena
-@tags: AI, system-prompt, prompt-engineering, Claude.write
+@tags: AI, system-prompt, prompt-engineering, reasoning-model, Claude.write
 -->
 
 # 추론 모델(Reasoning Model) 프롬프트 엔지니어링 가이드 [#](https://github.com/k82022603/RummiArena/blob/main/docs/02-design/21-reasoning-model-prompt-engineering.md)
+
 
 - **작성일**: 2026-04-06
 - **목적**: 추론 모델에 특화된 프롬프트 설계 원칙을 정리하고, RummiArena에서 Place Rate 5%에서 33.3%까지 끌어올린 실전 경험을 체계화
