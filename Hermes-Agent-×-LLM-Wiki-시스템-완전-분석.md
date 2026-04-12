@@ -1,3 +1,9 @@
+<!--
+@date: 2026-04-12 09:30:00
+@categories: AI, AI Agent
+@tags: AI, WIKI, hermes-agent, Honcho, Supermemory, Claude.write
+-->
+
 # Hermes Agent × LLM Wiki 시스템 완전 분석
 > **dayum_gud ([@dayum_gud]( https://www.threads.com/@dayum_gud/post/DW_Bdpxj2On)) Threads 포스팅 + 세팅 프롬프트 심층 해설**  
 > 작성 기준: 2026년 4월 12일 | 최신 정보 기반
@@ -255,12 +261,12 @@ dayum_gud의 시스템에서 모든 도구는 **명확한 역할 분리** 원칙
 ```mermaid
 quadrantChart
     title 탐색 도구 역할 매트릭스
-    x-axis 좁음 --> 넓음
-    y-axis 얕음 --> 깊음
-    quadrant-1 넓고 깊은
-    quadrant-2 좁고 깊은
-    quadrant-3 좁고 얕은
-    quadrant-4 넓고 얕은
+    x-axis "좁음 --> 넓음"
+    y-axis "얕음 --> 깊음"
+    quadrant-1 "넓고 깊은"
+    quadrant-2 "좁고 깊은"
+    quadrant-3 "좁고 얕은"
+    quadrant-4 "넓고 얕은"
     Brave Search: [0.85, 0.25]
     Perplexity: [0.35, 0.85]
     Parallel Task: [0.55, 0.70]
@@ -547,6 +553,8 @@ Supermemory는 세션 간 맥락을 연결하고, 비슷한 주제를 빠르게 
 ---
 
 ## 12. 19,664 Conclusions의 의미
+
+![image_01](https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/669665368_17921721939312030_8119806178097681427_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&ig_cache_key=Mzg3Mjg2ODc3MTA2NTQ2NjI5MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjEwNDZ4NDk2LnNkci5DMyJ9&_nc_ohc=yQtiJ4NJcSgQ7kNvwFkMlFc&_nc_oc=Ado7l-SrbgTgWbBmW8ZHlol9hlAw-ayfnylXhp9xEFbleViMdHD4YuUvSLWL2eVFrKs&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=ujpelm25UnoYFIzQ2xy0Kg&_nc_ss=7a32e&oh=00_Af3LckIWKDj0DBNbbTzT2ixGKyS9AQrTvnjvaIc9MSvW5Q&oe=69E17285)
 
 첫 번째 스크린샷은 Hermes Explorer 화면을 보여준다:
 
