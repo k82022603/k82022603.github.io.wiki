@@ -4,6 +4,7 @@
 > 출처: Claude Code 세션 스크린샷 + [@baekho.chris](https://www.threads.com/@baekho.chris/post/DW-4fxzk6R4) Threads 포스트 분석  
 > 키워드: Claude Code, Session Quality Survey, Karpathy Autoresearch, 평가모델, AI 엔지니어링, 도메인 암묵지
 
+
 ---
 
 ## 목차
@@ -81,7 +82,7 @@
 
 ### 2-2. 비활성화 방법
 
-```bash
+~~~bash
 # 설문 완전 비활성화
 export CLAUDE_CODE_DISABLE_FEEDBACK_SURVEY=1
 
@@ -90,7 +91,7 @@ export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
 
 # 설문 빈도 조절 (0~1 사이 확률, 예: 0.1이면 10% 확률)
 # settings.json에서 feedbackSurveyRate 값 설정
-```
+~~~
 
 ### 2-3. 로컬에 저장되는 트랜스크립트
 
