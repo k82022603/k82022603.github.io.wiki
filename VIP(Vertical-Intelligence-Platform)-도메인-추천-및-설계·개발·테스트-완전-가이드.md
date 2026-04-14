@@ -1,10 +1,11 @@
 <!--
 @date: 2026-04-14 20:00:00
 @categories: AI, RAG & Knowledge Retrieval
-@tags: AI, VIP, vertical-intelligence-platform, LlamaIndex, PropertyGraphIndex, Neo4j, Elasticsearch, PostgreSQL, Ontology, Claude.write
+@tags: AI, VIP, vertical-intelligence-platform, vertical-ai, LlamaIndex, PropertyGraphIndex, Neo4j, Elasticsearch, PostgreSQL, Ontology, Claude.write
 -->
 
 # VIP(Vertical Intelligence Platform) 도메인 추천 및 설계·개발·테스트 완전 가이드 [#](https://claude.ai/public/artifacts/134d5406-dd47-4aab-8dfe-1e8d1c45ea1b)
+
 
 > **스택 전제조건**: Neo4j 그래프 + Elasticsearch BM25·Vector·태그 메타데이터 + PostgreSQL 시계열/수치 + LlamaIndex PropertyGraphIndex + FoodOn 기반 온톨로지
 >
