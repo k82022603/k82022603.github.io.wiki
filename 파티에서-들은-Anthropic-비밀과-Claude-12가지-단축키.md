@@ -1,7 +1,7 @@
 <!--
 @date: 2026-04-14 21:40:00
 @categories: AI, Claude
-@tags: AI, anthropic-cookbook, claude-cookbooks, managed-agents, Claude.ai, claude-code, Claude.write
+@tags: AI, Anthropic, anthropic-cookbook, claude-cookbooks, managed-agents, Claude.ai, claude-code, Claude.write
 -->
 
 # "파티에서 들은 Anthropic 비밀"과 Claude 12가지 단축키 [#](https://claude.ai/public/artifacts/7072bf69-65fb-4342-a8d3-3da95701f6ba)
