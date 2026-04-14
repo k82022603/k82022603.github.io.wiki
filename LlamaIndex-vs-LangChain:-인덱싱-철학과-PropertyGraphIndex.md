@@ -1,8 +1,9 @@
 <!--
-@date: 2026-04-14 22:00:00
+@date: 2026-04-13 22:00:00
 @categories: AI, RAG & Knowledge Retrieval
 @tags: AI, LlamaIndex, LangChain, PropertyGraphIndex, KnowledgeGraphIndex, Neo4j, Claude.write
 -->
+
 
 # LlamaIndex vs LangChain: 인덱싱 철학과 PropertyGraphIndex [#](https://claude.ai/public/artifacts/199666e0-9336-4a0a-a36d-97998a58aafa)
 
