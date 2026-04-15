@@ -337,20 +337,28 @@ C4Context
     Rel(hermes, brave, "수집 지시")
     Rel(hermes, parallel, "수집 지시")
     Rel(hermes, vault, "지식 컴파일")
-    Rel(hermes, honcho, "대화 분석,학습")
-    Rel(honcho, hermes, "맥락 주입")
-    BiRel(hermes, supermemory, "빠른 저장,리콜<br/>/맥락 주입")
+    Rel(hermes, honcho, "대화 분석/학습")
+    Rel(hermes, supermemory, "빠른 저장/리콜")
     Rel(vault, hermes, "맥락 주입")
-    Rel(hermes, user, "개인화된 응답<br/>(Pulse 큐레이션)")
+    Rel(honcho, hermes, "")
+    Rel(supermemory, hermes, "")
+    Rel(hermes, user, "개인화된 응답\n(Pulse 큐레이션)")
 
     UpdateRelStyle(hermes, comet, $textColor="darkgray", $lineColor="darkgray", $offsetY="100", $offsetX="20")
     UpdateRelStyle(hermes, brave, $textColor="darkgray", $lineColor="darkgray", $offsetY="100", $offsetX="120")
     UpdateRelStyle(hermes, parallel, $textColor="darkgray", $lineColor="darkgray", $offsetY="200", $offsetX="0")
 
-    UpdateRelStyle(hermes, user, $textColor="darkblue", $lineColor="darkblue", $offsetY="-90", $offsetX="0")
 
+    UpdateRelStyle(vault, hermes, $textColor="red", $lineColor="red", $offsetY="-90", $offsetX="-200")
+    UpdateRelStyle(honcho, hermes, $textColor="red", $lineColor="red", $offsetY="0", $offsetX="0")
+    UpdateRelStyle(supermemory, hermes, $textColor="red", $lineColor="red", $offsetY="0", $offsetX="0")
 
-    UpdateRelStyle(hermes, honcho, $textColor="red", $lineColor="red", $offsetY="200", $offsetX="200")
+    UpdateRelStyle(hermes, supermemory, $textColor="navy", $lineColor="navy", $offsetY="200", $offsetX="100")
+    UpdateRelStyle(hermes, vault, $textColor="navy", $lineColor="navy", $offsetY="90", $offsetX="130")
+    UpdateRelStyle(hermes, honcho, $textColor="navy", $lineColor="navy", $offsetY="140", $offsetX="140")
+
+    UpdateRelStyle(user, comet, $textColor="red", $lineColor="red", $offsetY="0", $offsetX="20")
+
 
 ```
 
