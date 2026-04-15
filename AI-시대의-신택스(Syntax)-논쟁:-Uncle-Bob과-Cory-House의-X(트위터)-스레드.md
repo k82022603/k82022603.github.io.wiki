@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-11 21:00:00
-@categories: AI, Vibe Coding
+@categories: AI, Material
 @tags: AI, Uncle-Bob-Martin, syntax-liberation, end-of-machine-language, developer-identity, junior-developer-crisis, technical-debt, extended-cognition, Claude.write
 -->
+
 
 # AI 시대의 신택스(Syntax) 논쟁: Uncle Bob과 Cory House의 X(트위터) 스레드 [#](https://claude.ai/public/artifacts/81650924-f28f-4d2e-baa0-7740c65fcd94)
 
