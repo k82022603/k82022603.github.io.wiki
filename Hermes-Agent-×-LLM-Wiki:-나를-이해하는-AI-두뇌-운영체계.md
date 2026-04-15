@@ -1,3 +1,9 @@
+<!--
+@date: 2026-04-14 22:10:00
+@categories: AI, AI Agent
+@tags: AI, hermes-agent, Skills, WIKI, Honcho, Supermemory, brave-search, Parallel, comet-cdp, Perplexity, Claude.write
+-->
+
 # Hermes Agent × LLM Wiki: 나를 이해하는 AI 두뇌 운영체계 [#](https://claude.ai/public/artifacts/4506f250-b30c-4d43-9ed5-ccd32da8f528)
 
 > **작성일**: 2025년 4월 15일  
@@ -5,6 +11,9 @@
 > **핵심 주제**: Hermes Agent를 중심으로 한 자기 학습형 개인 AI 지식 운영체계
 
 ---
+## 관련문서
+
+[**Hermes Agent × LLM Wiki 시스템 완전 분석**](https://k82022603.github.io/posts/hermes-agent-llm-wiki-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%99%84%EC%A0%84-%EB%B6%84%EC%84%9D/)
 
 ## 목차
 
@@ -305,31 +314,44 @@ C4Context
 
     Person(user, "사용자", "웹 브라우징, SNS, AI 도구 사용")
     
-    System_Boundary(collection, "수집 레이어 (Collection)") {
-        System(comet, "Comet CDP", "로그인 브라우저")
-        System(brave, "Brave Search", "웹 탐색")
-        System(parallel, "Parallel", "구조화 조사")
+    System_Boundary(hermes_system, "Hermes 개인 AI 운영체계") {
+        System(hermes, "Hermes Agent", "중앙 오케스트레이터<br/>(Nous Research 오픈소스)")
+        System(cron, "Cron Scheduler", "매시간 자동 실행<br/>(20:00~08:00)")
+
+        System_Boundary(collection, "수집 레이어") {
+            System(comet, "Comet CDP", "로그인 브라우저<br/>AI 스레드 캡처")
+            System(brave, "Brave Search", "웹 탐색")
+            System(parallel, "Parallel", "구조화 조사")
+        }
+        
+        System_Boundary(memory, "메모리 레이어") {
+            System(vault, "Obsidian Vault", "영구 지식 저장소<br/>(LLM Wiki)")
+            System(honcho, "Honcho", "사용자 이해 모델<br/>(dialectic reasoning)")
+            System(supermemory, "Supermemory", "고속 시맨틱 리콜")
+        }
     }
-
-    System_Boundary(memory, "메모리 레이어 (Memory)") {
-        System(vault, "Obsidian Vault", "LLM Wiki 저장소")
-        System(honcho, "Honcho", "사용자 이해 모델")
-        System(supermemory, "Supermemory", "시맨틱 리콜")
-    }
-
-    System(hermes, "Hermes Agent", "중앙 오케스트레이터")
-    System(cron, "Cron Scheduler", "매시간 자동 실행")
-
-    Rel(user, comet, "데이터 발생")
-    Rel(cron, hermes, "시간당 트리거")
+    
+    Rel(user, comet, "AI 스레드, SNS, 브라우징")
+    Rel(cron, hermes, "1시간마다 트리거")
     Rel(hermes, comet, "수집 지시")
+    Rel(hermes, brave, "수집 지시")
+    Rel(hermes, parallel, "수집 지시")
     Rel(hermes, vault, "지식 컴파일")
-    Rel(hermes, honcho, "분석 및 학습")
-    Rel(hermes, supermemory, "저장/리콜")
-    Rel(hermes, user, "개인화 응답")
+    Rel(hermes, honcho, "대화 분석,학습")
+    Rel(honcho, hermes, "맥락 주입")
+    BiRel(hermes, supermemory, "빠른 저장,리콜<br/>/맥락 주입")
+    Rel(vault, hermes, "맥락 주입")
+    Rel(hermes, user, "개인화된 응답<br/>(Pulse 큐레이션)")
 
-    UpdateBoundaryStyle(collection, #FFF3E0, #E65100)
-    UpdateBoundaryStyle(memory, #E8F5E9, #2E7D32)
+    UpdateRelStyle(hermes, comet, $textColor="darkgray", $lineColor="darkgray", $offsetY="100", $offsetX="20")
+    UpdateRelStyle(hermes, brave, $textColor="darkgray", $lineColor="darkgray", $offsetY="100", $offsetX="120")
+    UpdateRelStyle(hermes, parallel, $textColor="darkgray", $lineColor="darkgray", $offsetY="200", $offsetX="0")
+
+    UpdateRelStyle(hermes, user, $textColor="darkblue", $lineColor="darkblue", $offsetY="-90", $offsetX="0")
+
+
+    UpdateRelStyle(hermes, honcho, $textColor="red", $lineColor="red", $offsetY="200", $offsetX="200")
+
 ```
 
 ---
