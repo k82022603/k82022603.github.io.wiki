@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-15 20:00:00
 @categories: AI, Material
-@tags: AI, ai-first, vibe-coding, chess-course-story, ai-performance, Claude.write
+@tags: AI, AI-First, vibe-coding, chess-course-story, ai-performance, Claude.write
 -->
+
 
 # Duolingo CEO가 AI 시대 직원들에게 말하는 것 — Luis von Ahn 인터뷰 심층 분석 [#](https://claude.ai/public/artifacts/cfa68002-dce3-4977-bf9a-c3e1f0efdd9a)
 
