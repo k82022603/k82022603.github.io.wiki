@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-12 10:10:00
 @categories: AI, AI Agent
-@tags: AI, agentic-engineering, claude-code-cli, claude-code, WIKI, Autoresearch, evaluation-model, ChatGPT, memory-architecture, harness-engineering, tacit-knowledge, claude-code-source-leak, Claude.write
+@tags: AI, agentic-engineering, claude-code-cli, claude-code, llm-wiki, Autoresearch, evaluation-model, ChatGPT, memory-architecture, harness-engineering, tacit-knowledge, claude-code-source-leak, Claude.write
 -->
+
 
 # AI 엔지니어링 패러다임 전환 [#](https://claude.ai/public/artifacts/d2f038b1-283e-4c36-8acc-0d66e075ebb1)
 
