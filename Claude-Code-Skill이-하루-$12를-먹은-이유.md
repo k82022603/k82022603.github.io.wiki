@@ -1,6 +1,12 @@
+<!--
+@date: 2026-04-16 20:10:00
+@categories: AI, Agent Skills
+@tags: AI, claude-skills, claude-code, token-leak, CLAUDE.md, extended-thinking, Anthropic, prompt-caching, Claude.write
+-->
+
 # 💸 Claude Code Skill이 하루 $12를 먹은 이유 [#](https://claude.ai/public/artifacts/c67efbe2-8c32-47bd-a294-b7cf848055a3)
 
-> **원문 출처**: Threads @onmoim.connect (2026년 4월)  
+> **원문 출처**: Threads [@onmoim.connect](https://www.threads.com/@onmoim.connect/post/DXJ0LJ5E86Z) (2026년 4월)  
 > **핵심 주제**: Claude Code 커스텀 스킬의 컨텍스트 누수 문제 및 비용 최적화  
 > **연관 최신 자료**: Anthropic 공식 비용 가이드, Build to Launch 토큰 최적화 가이드 (2026년 4월 14일)
 
