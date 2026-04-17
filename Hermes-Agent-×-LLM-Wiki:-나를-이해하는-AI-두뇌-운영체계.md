@@ -1,13 +1,14 @@
 <!--
 @date: 2026-04-14 22:10:00
-@categories: AI, AI Agent
-@tags: AI, hermes-agent, Skills, WIKI, Honcho, Supermemory, brave-search, Parallel, comet-cdp, Perplexity, Claude.write
+@categories: AI, Harness
+@tags: AI, hermes-agent, Skills, llm-wiki, Honcho, Supermemory, brave-search, Parallel, comet-cdp, Perplexity, Claude.write
 -->
 
 # Hermes Agent × LLM Wiki: 나를 이해하는 AI 두뇌 운영체계 [#](https://claude.ai/public/artifacts/4506f250-b30c-4d43-9ed5-ccd32da8f528)
 > **작성일**: 2025년 4월 15일  
 > **출처**: Threads [@dayum_gud](https://www.threads.com/@dayum_gud/post/DW_Bdpxj2On) 포스팅 + 최신 공식 문서 기반  
 > **핵심 주제**: Hermes Agent를 중심으로 한 자기 학습형 개인 AI 지식 운영체계
+
 
 ---
 ## 관련문서
