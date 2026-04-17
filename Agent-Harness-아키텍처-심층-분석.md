@@ -1,10 +1,8 @@
 <!--
 @date: 2026-04-10 22:30:00
-@categories: AI, AI Agent
+@categories: AI, Harness
 @tags: AI, agent-harness, Harness, LangChain, claude-agent-sdk, Anthropic, OpenAI, CrewAI, LangGraph, Manus, Scaffolding, orchestration-loop, tool-integration, context-management, Model, MCP, Claude.write
 -->
-
-
 
 # Agent Harness 아키텍처 심층 분석 [#](https://claude.ai/public/artifacts/67000126-e007-422a-b22f-5ad9425e8b84)
 > **"모델이 제품이 아니다. 모델을 둘러싼 인프라가 제품이다."**  
