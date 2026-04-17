@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-12 09:30:00
-@categories: AI, AI Agent
-@tags: AI, WIKI, hermes-agent, Honcho, Supermemory, Claude.write
+@categories: AI, Harness
+@tags: AI, llm-wiki, hermes-agent, Honcho, Supermemory, Claude.write
 -->
+
 
 # Hermes Agent × LLM Wiki 시스템 완전 분석
 > **dayum_gud ([@dayum_gud]( https://www.threads.com/@dayum_gud/post/DW_Bdpxj2On)) Threads 포스팅 + 세팅 프롬프트 심층 해설**  
