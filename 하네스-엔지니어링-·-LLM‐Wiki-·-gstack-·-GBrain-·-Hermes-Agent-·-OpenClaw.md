@@ -1,7 +1,7 @@
 <!--
 @date: 2026-04-16 07:20:00
 @categories: AI, Harness 
-@tags: AI, harness-engineering, Claude.write
+@tags: AI, harness-engineering, llm-wiki, gstack, GBrain, hermes-agent, OpenClaw, Claude.write
 -->
 
 # 하네스 엔지니어링 · LLM-Wiki · gstack · GBrain · Hermes Agent · OpenClaw [#](https://claude.ai/public/artifacts/f69e0950-02f2-4eca-859d-37d895d45927)
