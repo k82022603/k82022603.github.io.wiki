@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-07 04:20:00
-@categories: AI, Model
+@categories: AI, Harness
 @tags: AI, Harness, Model, Codex, claude-code, multi-agent, Claude.write
 -->
+
 
 # AI 하네스(Harness) vs. 모델(Model): 모두가 놓치고 있는 진짜 AI 경쟁의 본질 [#](https://claude.ai/public/artifacts/236024a3-4450-4a10-8189-65ebd92aa824)
 
