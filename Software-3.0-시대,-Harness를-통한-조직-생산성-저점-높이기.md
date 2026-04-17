@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-28 13:00:00
-@categories: AI, Material
+@categories: AI, Harness
 @tags: AI, Toss, Harness, llm-literacy,  context-engineering, claude-code, Marketplace, intelligent-governance, data-flywheel, platform-engineering, Claude.write
 -->
+
 
 # Software 3.0 시대, Harness를 통한 조직 생산성 저점 높이기 [#](https://claude.ai/public/artifacts/7d91e912-1ec5-4187-80e9-1d743a827cfd)
 ### 토스 테크 아티클 심층 분석 | 김용성 (토스페이먼츠 Node.js Developer)
