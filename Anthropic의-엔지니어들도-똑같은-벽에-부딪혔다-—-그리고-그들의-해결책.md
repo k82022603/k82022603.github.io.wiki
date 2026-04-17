@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-14 13:00:00
-@categories: AI, Claude
+@categories: AI, Harness
 @tags: AI,  Anthropic, claude-code,  Harness, harness-engineering, Claude.write
 -->
+
 
 # Anthropic의 엔지니어들도 똑같은 벽에 부딪혔다 — 그리고 그들의 해결책 [#](https://claude.ai/public/artifacts/1b056ab8-cbee-4f1f-bee6-a5c0c021bbf2)
 
