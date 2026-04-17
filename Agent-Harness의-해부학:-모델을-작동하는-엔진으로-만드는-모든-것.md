@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-11 19:30:00
-@categories: AI, AI Agent
+@categories: AI, Harness
 @tags: AI, ai-agent, harness-engineering, Bash, context-rot, Claude.write
 -->
+
 
 # Agent Harness의 해부학: 모델을 작동하는 엔진으로 만드는 모든 것 [#](https://claude.ai/public/artifacts/4f148411-facd-4cc2-82ac-c07c4b641d79)
 
