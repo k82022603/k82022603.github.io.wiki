@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-17 20:20:00
 @categories: AI, Model 
-@tags: AI Alibaba, Qwen, MoE, thinking-preservation, thinking-mode, non-Thinking-mode, native-multimodal-embedding-model, agentic-coding, MCP, claude-code, OpenClaw, qwen-code, qwen-agent, Claude.write
+@tags: AI, Alibaba, Qwen, MoE, thinking-preservation, thinking-mode, non-Thinking-mode, native-multimodal-embedding-model, agentic-coding, MCP, claude-code, OpenClaw, qwen-code, qwen-agent, Claude.write
 -->
+
 
 # Qwen3.6-35B-A3B 상세 분석 보고서 [#](https://claude.ai/public/artifacts/997dde3a-9f56-4242-8c8e-3a6d0b0d1c7d)
 > **알리바바 Qwen 팀의 차세대 오픈소스 에이전트 코딩 모델 완전 해설**
