@@ -4,7 +4,7 @@
 @tags: AI, Opus-4.7, Claude.write
 -->
 
-# Opus 4.7 적응형 — 첫 글
+# Opus 4.7 적응형 — 첫 글 [#](https://claude.ai/public/artifacts/2413fb2e-bf8f-4d2f-bec4-a530e6eefcdb)
 
 > 이 시리즈는 Claude Opus 4.7을 실제 서비스에 얹으면서 마주치는 문제들을 중심으로 정리한다. 첫 글은 릴리즈 요약과 마이그레이션 함정이다.
 
