@@ -7,7 +7,6 @@
 # Claude Design 완전 분석 — 디자인 패러다임의 전환점 [#](https://claude.ai/public/artifacts/3310263c-fa3b-423d-9348-f7f99ec59831)
 
 > **출처 기반 분석** | Anthropic 공식 발표 (2026-04-17) + 다수 미디어 취재 종합  
-> **작성일**: 2026-04-17  
 > **분류**: Anthropic Labs / Research Preview / X [阿绎 AYi](https://x.com/ayi_ainotes/status/2045176951292219770)
 
 ---
@@ -497,4 +496,3 @@ Claude Design은 여러 의미에서 주목할 만한 출시다.
 
 ---
 
-*작성일: 2026-04-17*
