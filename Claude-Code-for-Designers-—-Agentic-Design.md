@@ -1,3 +1,9 @@
+<!--
+@date: 2026-04-18 22:00:00
+@categories: AI, Claude Code   
+@tags: AI, agentic-design, design-system, CLAUDE.md, hub-and-spoke, DMBA, claude-skills, ai-native-design, vibe-coding, DECISIONS.md, Automations, Claude.write
+-->
+
 # Claude Code for Designers — Agentic Design
 
 > **원본 영상**: [Claude Code for Designers (Full Course on Agentic Design)](https://www.youtube.com/watch?v=NlVxAy05KNA)  
@@ -31,7 +37,7 @@
 
 ### 1.1 강사 소개와 강의의 목적
 
-이 강의는 Alan Fidan이 제작했다. 그는 **DMBA(디자이너를 위한 비즈니스 스쿨)**를 운영하며 지금까지 1만 명 이상의 졸업생을 배출했다. 원래 IDEO 출신의 비즈니스 디자이너로 엔지니어링 배경은 전혀 없지만, 지난 1년간 수백 시간을 Agentic AI 툴과 함께 보내며 회사 내부 제품과 자동화 시스템을 12개 이상 직접 구축했다.
+이 강의는 Alan Fidan이 제작했다. 그는 **DMBA(디자이너를 위한 비즈니스 스쿨)** 를 운영하며 지금까지 1만 명 이상의 졸업생을 배출했다. 원래 IDEO 출신의 비즈니스 디자이너로 엔지니어링 배경은 전혀 없지만, 지난 1년간 수백 시간을 Agentic AI 툴과 함께 보내며 회사 내부 제품과 자동화 시스템을 12개 이상 직접 구축했다.
 
 강의의 핵심 메시지는 단 하나다. **"디자이너는 이제 실행자(Executor)에서 조율자(Orchestrator)로 진화해야 한다."** 이 과정에서 Claude Code가 핵심 도구가 된다.
 
@@ -587,7 +593,7 @@ Anthropic이 만든 표준 프로토콜. 에이전트와 외부 도구 사이의
 
 #### CLI (Command Line Interface)
 
-최근 떠오르는 방식. 화면을 캡처하는 대신 **접근성 트리(Accessibility Tree)**를 읽어 페이지를 이해한다.
+최근 떠오르는 방식. 화면을 캡처하는 대신 **접근성 트리(Accessibility Tree)** 를 읽어 페이지를 이해한다.
 
 - **장점**: 훨씬 빠르고 토큰 효율적
 - **단점**: 지원하는 도구가 아직 적음
