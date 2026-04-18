@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-18 10:30:00
-@categories: AI, Material
+@categories: AI, Codex
 @tags: AI, ai-agent, Codex, Claude.write
 -->
+
 
 # "Something Big Is Happening"을 읽고 느낀 것 [#](https://claude.ai/public/artifacts/15984061-4d71-40d0-893f-05a20d7cea74)
 
