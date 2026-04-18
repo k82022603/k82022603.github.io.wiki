@@ -1,12 +1,13 @@
 <!--
 @date: 2026-03-23 20:10:00
 @categories: AI, Material
-@tags: AI, ai-influencer, ElevenLabs, HeyGen, Runway, canva-ai, ai-slop, Claude.write
+@tags: AI, ai-influencer, ElevenLabs, HeyGen, Runway, Canva, ai-slop, Claude.write
 -->
 
 # AI 인플루언서가 트로피를 받는 시대: 크리에이터 경제의 대전환 [#](https://claude.ai/public/artifacts/75a1d23e-e26e-46e3-9e76-bae15bfd3f42)
 
 > *"실존하지 않는 존재가 팔로워를 모으고, 브랜드 광고를 받고, 이제 트로피까지 받는다."*
+
 
 ---
 
