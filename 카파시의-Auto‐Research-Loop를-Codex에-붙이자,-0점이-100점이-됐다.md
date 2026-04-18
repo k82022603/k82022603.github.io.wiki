@@ -1,8 +1,10 @@
 <!--
 @date: 2026-03-28 08:00:00
-@categories: AI, AI Agent
+@categories: AI, Codex
 @tags: AI, AndrejKarpathy, Autoresearch, agentic-engineering, Codex, agent-skills, claude-code, Claude.write
 -->
+
+
 
 # 카파시의 Auto-Research Loop를 Codex에 붙이자, 0점이 100점이 됐다 [#](https://claude.ai/public/artifacts/6e5caa2c-8e4f-47d1-a2d5-70b727e251e9)
 
