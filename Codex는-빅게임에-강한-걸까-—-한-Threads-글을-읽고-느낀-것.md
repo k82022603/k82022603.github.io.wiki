@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-18 10:10:00
-@categories: AI, Material
+@categories: AI, Codex
 @tags: AI, ai-agent, Codex, Claude.write
 -->
+
 
 # Codex는 빅게임에 강한 걸까 — 한 Threads 글을 읽고 느낀 것 [#](https://claude.ai/public/artifacts/eccbe57c-b82d-43f4-b8e6-eff41933ff0c)
 
