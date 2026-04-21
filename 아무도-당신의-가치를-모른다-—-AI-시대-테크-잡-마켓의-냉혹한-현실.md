@@ -6,7 +6,7 @@
 
 
 # 아무도 당신의 가치를 모른다 — AI 시대 테크 잡 마켓의 냉혹한 현실 [#](https://claude.ai/public/artifacts/eac339fd-30a3-455e-8afb-5bd8e7b68292)
-### Nate B Jones, "Nobody Knows What You're Worth Anymore" 영상 심층 분석
+### Nate B Jones, ["Nobody Knows What You're Worth Anymore"](https://www.youtube.com/watch?v=-dJ9WrTG6zQ) 영상 심층 분석
 > **출처:** YouTube — AI News & Strategy Daily / Nate B Jones (2026년 4월 20일, 시애틀)
 > **작성일:** 2026-04-21
 
