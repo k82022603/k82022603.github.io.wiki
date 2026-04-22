@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-21 20:00:00
 @categories: TechStack, Architecture   
-@tags: WSL, WSL2, Windows, multiple-wsl-installations, Claude.write
+@tags: WSL2, Windows, multiple-wsl-installations, Claude.write
 -->
+
 
 # WSL2 다중 Linux 인스턴스 구성 완전 가이드 [#](https://claude.ai/public/artifacts/84d9bde7-b029-4105-80de-e455f314e7e2)
 
