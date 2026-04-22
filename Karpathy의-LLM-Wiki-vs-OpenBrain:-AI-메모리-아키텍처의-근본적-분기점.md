@@ -5,6 +5,7 @@
 -->
 
 
+
 # Karpathy의 LLM Wiki vs OpenBrain: AI 메모리 아키텍처의 근본적 분기점 [#](https://claude.ai/public/artifacts/0e70501b-95b2-4a5f-ba54-c5f6d4398300)
 
 > **출처**: "I Tested Both Ways to Give AI a Brain. Only One Wins."  
