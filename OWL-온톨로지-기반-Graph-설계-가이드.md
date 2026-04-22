@@ -1,3 +1,9 @@
+<!--
+@date: 2026-04-22 21:30:00
+@categories: AI, RAG & Knowledge Retrieval  
+@tags: AI, owl-ontology, graph-design, Neo4j, hybrid-rag, Cypher, Reasoning, owl-reasoner, CLAUDE.md, Guide, Claude.write
+-->
+
 # OWL 온톨로지 기반 Graph 설계 가이드 [#](https://github.com/k82022603/hybrid-rag-knowledge-ops/blob/main/knowledge_service/docs/02_design/21_owl_ontology_graph_design_guide.md)
 
 > Hybrid RAG Knowledge Platform의 Knowledge Graph를 **OWL 2 온톨로지**로 형식화하고, 이를 **Neo4j Property Graph**에 매핑하는 표준 가이드입니다.
