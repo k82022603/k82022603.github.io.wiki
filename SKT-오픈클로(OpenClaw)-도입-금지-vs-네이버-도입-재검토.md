@@ -1,11 +1,12 @@
 <!--
-@date: 2026-04-22 21:10:00
+@date: 2026-04-23 21:10:00
 @categories: AI, Material  
 @tags: AI, OpenClaw, Claude.write
 -->
 
 # SKT 오픈클로(OpenClaw) 도입 금지 vs 네이버 도입 재검토 [#](https://claude.ai/public/artifacts/6e6eefcb-2230-448d-9ead-6a14336fa0b0)
 ## — 보안 트라우마와 기술 생존 전략의 갈림길에서 —
+
 
 > 출처: 딜사이트(2026.04.22) | 작성일: 2026-04-23  
 > 원문: https://dealsite.co.kr/articles/160094
