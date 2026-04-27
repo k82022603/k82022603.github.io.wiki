@@ -1,13 +1,15 @@
 <!--
 @date: 2026-03-09 22:00:00
 @categories: AI, AI Agent
-@tags: AI, Material, ai-agent, super-agency, over-privilege, Ephemeral, dynamic-access, agentic-reasoning, human-in-the-loop, PoLP, zero-trust, Claude.write
+@tags: AI, Material, ai-agent, Superagency, over-privilege, Ephemeral, dynamic-access, agentic-reasoning, human-in-the-loop, PoLP, zero-trust, Claude.write
 -->
+
 
 # 더 스마트한 시스템을 위한 AI 에이전트의 4가지 행동 원칙 [#](https://claude.ai/public/artifacts/ba890c67-5e88-4f8b-a1bf-d432c040c182)
 
 > IBM Technology | Grant Miller | 2026년 3월 8일  
 > 원본 영상: [4 Ways AI Agents Should Behave for Smarter Systems](https://www.youtube.com/watch?v=i36R5orEXYQ)
+
 
 ---
 
