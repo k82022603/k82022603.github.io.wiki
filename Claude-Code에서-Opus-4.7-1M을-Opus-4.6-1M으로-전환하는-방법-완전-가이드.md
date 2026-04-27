@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-23 20:00:00
 @categories: AI, Claude Code
-@tags: AI, Opus-4.7, Opus-4.6, claude-code, model-configuration, Guide, Claude.write
+@tags: AI, Opus-4.7, Opus-4.6, claude-code, model-configuration, claude-code-quality-regression, Guide, Claude.write
 -->
+
 
 # Claude Code에서 Opus 4.7 1M을 Opus 4.6 1M으로 전환하는 방법 완전 가이드 [#](https://claude.ai/public/artifacts/cab317ff-9f53-4bdd-89b6-228ac8a21f2e)
 
