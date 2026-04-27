@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-24 21:00:00
 @categories: AI, Claude Code  
-@tags: AI, claude-code, Effort, Opus-4.7, adaptive-thinking, prompt-engineering, Claude.write
+@tags: AI, claude-code, reasoning-effort, Opus-4.7, adaptive-thinking, prompt-engineering, Claude.write
 -->
+
 
 
 # Claude Code Effort 파라미터 완전 가이드 [#](https://claude.ai/public/artifacts/1085f032-e31d-4cc5-be32-e55746fe8a7f)
