@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-21 19:00:00
 @categories: AI, RummiArena   
-@tags: AI, Anthropic, Opus-4.7, accountability-report, Claude.write
+@tags: AI, Anthropic, Opus-4.7, accountability-report, claude-code-quality-regression, Claude.write
 -->
+
 
 # Claude Code 책임 보고서 분석 및 평가 [#](https://claude.ai/public/artifacts/05545cdc-ebf0-478e-8ffc-b967b31df7c5)
 > **분석 대상**: [Accountability Report — Claude Code Session Failures (2026-04-21)](https://github.com/k82022603/RummiArena/blob/main/ACCOUNTABILITY_REPORT_2026-04-21.md)
