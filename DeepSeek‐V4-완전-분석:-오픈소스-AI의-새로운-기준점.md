@@ -10,6 +10,7 @@
 > **주요 출처:** MIT Technology Review, Atlas Cloud 블로그, AI넷, DeepSeek 공식 기술 리포트  
 > **모델 출시일:** 2026년 4월 24일
 
+
 ---
 
 ## 목차
@@ -131,7 +132,7 @@ DeepSeek-V4는 이 문제를 **DSA(DeepSeek Sparse Attention)** 로 해결했다
 
 이 수치가 의미하는 바는 명확하다. **100만 토큰을 처리하는 데 V4-Pro는 이전 V3.2 대비 연산은 73%, 메모리는 90%를 절감한다.** V4-Flash는 그보다 더 극적으로, 연산 90%, 메모리 93%를 절감한다.
 
-![image_03](https://static.atlascloud.ai/uploads/6acb66d9_a47a_4278_b676_e1a9f30e5584_23aa7ac3c8.png)
+![image_03](https://static.atlascloud.ai/uploads/6acb66d9_a47a_4278_b676_e1a9f30e5584_23aa7ac3c8.png){: width="700"}
 
 실제 그래프(이미지 3 참조)를 보면, 시퀀스 길이가 늘어날수록 V3.2(회색 점선)의 연산량과 KV 캐시는 가파르게 상승하는 반면, V4-Pro(파란 실선)와 V4-Flash(연파란 실선)는 훨씬 완만한 증가 곡선을 보인다. 특히 100만 토큰(1,024K) 지점에서 세 모델 간의 격차는 압도적이다.
 
@@ -210,9 +211,9 @@ DeepSeek가 공개한 벤치마크 결과는 V4-Pro의 위치를 매우 구체�
 
 ### 벤치마크 결과 해석
 
-![image_01](https://static.atlascloud.ai/uploads/1280_X1280_72228b8519.PNG)
+![image_01](https://static.atlascloud.ai/uploads/1280_X1280_72228b8519.PNG){: width="700"}
 
-![image_02](https://static.atlascloud.ai/uploads/1280_X1280_1_2a5b77b395.PNG)
+![image_02](https://static.atlascloud.ai/uploads/1280_X1280_1_2a5b77b395.PNG){: width="700"}
 
 이미지 1의 막대 그래프와 이미지 2의 상세 표를 종합하면 몇 가지 중요한 패턴이 드러난다.
 
