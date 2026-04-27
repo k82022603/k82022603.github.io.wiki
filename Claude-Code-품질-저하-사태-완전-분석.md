@@ -1,7 +1,7 @@
 <!--
 @date: 2026-04-23 07:00:00
 @categories: AI, Claude Code
-@tags: AI, claude-code-quality-regression, extended-thinking, Claude.write
+@tags: AI, claude-code-quality-regression, extended-thinking, Opus-4.7, Claude.write
 -->
 
 # Claude Code 품질 저하 사태 완전 분석 [#](https://claude.ai/public/artifacts/29ff496d-8f40-47c6-8080-4064c52900be)
@@ -11,6 +11,7 @@
 > **원본 이슈:** [GitHub anthropics/claude-code #42796](https://github.com/anthropics/claude-code/issues/42796)  
 > **제보자:** Stella Laurenzo (AMD AI 시니어 디렉터, MLIR/IREE 엔지니어)  
 > **데이터 규모:** 6,852개 세션 파일 / 17,871개 thinking block / 234,760개 tool call
+
 
 ---
 
