@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-19 22:00:00
 @categories: AI, Claude   
-@tags: AI, Anthropic, Opus-4.7, MRCR, multi-round-context-recall, claude-code, Claude.ai, Claude.write
+@tags: AI, Anthropic, Opus-4.7, MRCR, multi-round-context-recall, claude-code, Claude.ai, claude-code-quality-regression, Claude.write
 -->
+
 
 
 # Claude Opus 4.7 퇴보 논란 종합 분석 [#](https://claude.ai/public/artifacts/9a2007c5-2a01-43f0-9aaa-a1c367c80c0f)
