@@ -1,9 +1,8 @@
 <!--
 @date: 2026-04-24 21:30:00
-@categories: AI, Claude Code  
-@tags: AI, claude-design, Opus-4.7, huashu-design, open-codesign, awesome-claude-design, Claude.write
+@categories: AI, Claude Design  
+@tags: AI, claude-design, Opus-4.7, open-source, Claude.write
 -->
-
 
 # Claude Design와 72시간의 오픈소스 반란: AI 도구 생태계의 새로운 패턴 [#](https://claude.ai/public/artifacts/7fcd5eeb-9ecd-4bd8-b871-de204e91135d)
 
