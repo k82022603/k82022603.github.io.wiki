@@ -1,9 +1,8 @@
 <!--
 @date: 2026-04-19 21:10:00
-@categories: AI, Claude   
+@categories: AI, Claude Design   
 @tags: AI, claude-code, claude-design, design-system, Guide, Claude.write
 -->
-
 
 # Claude Design 사용자 가이드 [#](https://claude.ai/public/artifacts/2eedb624-fda0-45db-b1e9-f61273e6673e)
 > **출처**: Anthropic 공식 지원 문서 기반 | **버전**: Research Preview (2026년 4월)  
