@@ -4,14 +4,11 @@
 @tags: AI, RummiArena, claude-design, Claude.write
 -->
 
-
 # RummiArena — 게임보드 상단 빈 공간 활용 검토 [#](https://claude.ai/design/p/019dd2b6-aba0-7a23-a96b-92f101c312fa?file=docs%2Fwireframe-after-a.svg&via=share)
 
 >- **From.** Design / Product
 >- **To.** Claude Code (개발 담당)
 >- **상태.** 기획 검토 — 구현 우선순위 협의 필요
-
-
 
 ---
 
