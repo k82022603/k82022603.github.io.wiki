@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-23 07:00:00
 @categories: AI, Claude Code
-@tags: AI, claude-code-quality-regression, extended-thinking, Opus-4.7, Claude.write
+@tags: AI, RummiArena, claude-code-quality-regression, extended-thinking, Opus-4.7, Claude.write
 -->
+
 
 # Claude Code 품질 저하 사태 완전 분석 [#](https://claude.ai/public/artifacts/29ff496d-8f40-47c6-8080-4064c52900be)
 ## — Extended Thinking 삭감이 복잡한 엔지니어링 워크플로우를 무너뜨린 방식 —
