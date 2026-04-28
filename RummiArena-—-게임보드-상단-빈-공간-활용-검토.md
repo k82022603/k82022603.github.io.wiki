@@ -1,6 +1,6 @@
 <!--
 @date: 2026-04-28 01:30:00
-@categories: AI, Claude
+@categories: AI, Claude Design
 @tags: AI, RummiArena, claude-design, Claude.write
 -->
 
