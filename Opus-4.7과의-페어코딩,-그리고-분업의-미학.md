@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-29 07:30:00
 @categories: AI, RummiArena  
-@tags: AI, pair-programming, Sonnet, Opus-4.7, Claude.write
+@tags: AI, RummiArena, pair-programming, Sonnet, Opus-4.7, Claude.write
 -->
+
 
 # Opus 4.7과의 페어코딩, 그리고 분업의 미학 [#](https://github.com/k82022603/RummiArena/blob/main/docs/02-design/65-opus-pair-coding-2026-04-28.md)
 
