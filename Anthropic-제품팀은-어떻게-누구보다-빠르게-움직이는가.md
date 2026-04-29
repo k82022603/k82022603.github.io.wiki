@@ -4,6 +4,7 @@
 @tags: AI, Anthropic, CatWu, claude-code, Cowork, ai-PM, just-do-things, claude-mythos, claude-code-source-leak, OpenClaw, product-taste, AGI-pill, ai-fomo, Claude.write
 -->
 
+
 # Anthropic 제품팀은 어떻게 누구보다 빠르게 움직이는가 [#](https://claude.ai/public/artifacts/f85acb14-5372-4eed-8087-7f316671ef75)
 ## Cat Wu × Lenny's Podcast 완전 분석
 ### Claude Code Head of Product Cat Wu 인터뷰 전문 해설
@@ -591,7 +592,7 @@ AI가 지루하고 반복적인 일을 가져가면, 인간은 자신이 진정�
 
 > *"95% 작동하는 자동화는 자동화가 아니다."*
 
-많은 사람들이 자동화를 90~95%까지 만들고 포기한다. 하지만 나머지 5~10%가 없으면 자동화의 가치가 없다. 마지막 5%가 더 오래 걸리는 것은 사실이지만, 그 시간을 투자해야 진정한 자동화를 얻는다.
+많은 사람들이 자동화를 90 ~ 95%까지 만들고 포기한다. 하지만 나머지 5 ~ 10%가 없으면 자동화의 가치가 없다. 마지막 5%가 더 오래 걸리는 것은 사실이지만, 그 시간을 투자해야 진정한 자동화를 얻는다.
 
 Cat 자신도 이 함정에 빠졌다고 고백한다. Gmail에서 스팸성 이메일을 "spammy" 폴더로 분류하는 자동화를 만들었는데, 95%는 훌륭하지만 가끔 중요한 이메일을 놓친다. 그녀는 이 인터뷰를 통해 그것을 100%로 만들겠다는 동기를 얻었다.
 
