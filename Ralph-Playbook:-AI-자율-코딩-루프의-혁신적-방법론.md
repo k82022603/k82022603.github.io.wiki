@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-18 09:00:00 +0900
-@categories: AI, Claude Code
-@tags: AI,  claude-code, ralph-playbook, software-engineering, Claude.write
+@categories: AI, AI Agent
+@tags: AI, Ralph, ralph-playbook, software-engineering, Claude.write
 -->
+
 
 # Ralph Playbook: AI 자율 코딩 루프의 혁신적 방법론 [#](https://claude.ai/public/artifacts/5946b270-0bb5-4a20-ab21-bca8b1e56050)
 
