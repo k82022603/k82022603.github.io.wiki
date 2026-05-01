@@ -1,3 +1,9 @@
+<!--
+@date: 2026-05-01 19:00:00
+@categories: AI, AI Agent	
+@tags: AI, agent-os, knowledge-worker, tool-convergence, compounding-structure, executive-office, Claude.write
+-->
+
 # 나만의 에이전트 운영체제(AgentOS) 구축 방법
 > **출처:** [AI Daily Brief — "How To Build a Personal Agentic Operating System"](https://www.youtube.com/watch?v=ntvkDnk_5jA)  
 > **발표자:** Nufar Gaspar (EnterpriseClaw)  
@@ -329,7 +335,7 @@ Nufar Gaspar는 AgentOS의 첫 번째 에이전트로 **수석 보좌관 에이�
 
 ## 4. 복리 효과 — 에이전트가 쌓일수록 빨라진다
 
-AgentOS의 가장 강력한 특성은 **복리 효과(Compounding Returns)**입니다.
+AgentOS의 가장 강력한 특성은 **복리 효과(Compounding Returns)** 입니다.
 
 ```mermaid
 graph LR
@@ -354,11 +360,13 @@ graph LR
 
 ## 5. Nufar의 실제 에이전트 시스템 — 임원 사무실
 
+![image_01](https://raw.githubusercontent.com/k82022603/k82022603.github.io/refs/heads/main/assets/img/Executive%20Office.png)
+
 Nufar는 자신의 실제 시스템을 **"임원 사무실(Executive Office)"** 비유로 공유합니다:
 
 ```mermaid
 graph TB
-    subgraph 자동화 ["⏰ 자동화 (Automations)"]
+    subgraph A["⏰ 자동화 (Automations)"]
         MB[Morning Brief]
         ES[Evening Summary]
         WP[Weekly Planning]
@@ -366,14 +374,14 @@ graph TB
         SC[Social Content]
     end
 
-    subgraph 전문 에이전트 ["🏢 전문 에이전트들"]
+    subgraph B["🏢 전문 에이전트들"]
         CS["콘텐츠 스튜디오\n(Cursor)"]
         CO["Clawie 사무실\n수석 보좌관\n(OpenClaw)"]
         TB["기술 빌더\n(Claude Code)"]
         PU["플랫폼 & UI 빌더\n(Lovable)"]
     end
 
-    subgraph 공유 상태 ["🗄️ 공유 상태 (Supabase)"]
+    subgraph C["🗄️ 공유 상태 (Supabase)"]
         T[tasks]
         L[log]
         M[milestones]
@@ -381,9 +389,9 @@ graph TB
         P[posts]
     end
 
-    자동화 --> 전문 에이전트
-    전문 에이전트 --> 공유 상태
-    공유 상태 --> 전문 에이전트
+    A --> B
+    B --> C
+    C --> B
 ```
 
 - **중앙 허브**: 수석 보좌관 Clawie가 전문 에이전트들의 활동을 파악하는 공유 허브
