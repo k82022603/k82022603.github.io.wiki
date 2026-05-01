@@ -1,8 +1,9 @@
 <!--
-@date: 2026-05-02 08:00:00
+@date: 2026-05-02 07:00:00
 @categories: AI, Model	
 @tags: AI, Opus-4.7, GPT-5.5, Gemini-3.1-Pro, Claude.write
 -->
+
 
 # LLM 3대장 근황과 프롬프트 엔지니어링의 패러다임 전환 [#](https://claude.ai/public/artifacts/8945560b-edc1-4a8e-8a4e-967c3f156799)
 ## Claude Opus 4.7 / GPT-5.5 / Gemini 3.1 Pro — [2026년 4~5월 현장 분석](#2026년-45월-현장-분석) 
