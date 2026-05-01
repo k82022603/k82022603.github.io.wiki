@@ -1,4 +1,10 @@
-# 에이전트 하네스(Agent Harness)의 공통 아키텍처
+<!--
+@date: 2026-05-01 13:00:00
+@categories: AI, Harness	
+@tags: AI, agent-harness, Harness, Framework, Architecture, Claude.write
+-->
+
+# 에이전트 하네스(Agent Harness)의 공통 아키텍처 [#](https://claude.ai/public/artifacts/caeb8b9a-d71b-4edb-bf3d-d626868d3bcd)
 
 > **원본 영상:** [The Common Architecture Behind Every Agent Harness](https://www.youtube.com/watch?v=nWzXyjXCoCE)  
 > **채널:** Prompt Engineering  
