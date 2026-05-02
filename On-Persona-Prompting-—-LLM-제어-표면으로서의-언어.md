@@ -1,4 +1,8 @@
-
+<!--
+@date: 2026-05-02 08:00:00
+@categories: AI, Material	
+@tags: AI, persona-prompt, Prompt, Claude.write
+-->
 
 # On Persona Prompting — LLM 제어 표면으로서의 언어 [#](https://claude.ai/public/artifacts/cbdf28e8-ede7-481a-99f8-ce9e7a3d531d)
 ### stunspot (Sam Walker) 저 · Medium · 2026년 3월 13일
