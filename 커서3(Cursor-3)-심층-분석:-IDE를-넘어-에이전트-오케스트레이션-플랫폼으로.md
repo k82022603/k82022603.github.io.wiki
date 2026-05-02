@@ -1,7 +1,7 @@
 <!--
 @date: 2026-04-05 21:00:00
 @categories: AI, AI Agent
-@tags: AI, Cursor, ai-coding-platforms, agents-window, seamless-handoff, design-mode, multi-repo, cursor-marketplace, Composer, Claude.write
+@tags: AI, Cursor, cursor-3, ai-coding-platforms, agents-window, seamless-handoff, design-mode, multi-repo, cursor-marketplace, Composer, Claude.write
 -->
 
 # 커서3(Cursor 3) 심층 분석: IDE를 넘어 에이전트 오케스트레이션 플랫폼으로 [#](https://claude.ai/public/artifacts/d289fb78-f8f6-4d6c-af6c-ec7e7d66a36a)
@@ -9,6 +9,7 @@
 > **출처**: 더에이아이 (2026.04.03) | 김동원 기자  
 > **원문**: https://www.newstheai.com/news/articleView.html?idxno=20491  
 > **작성일**: 2026년 4월 5일
+
 
 ---
 
