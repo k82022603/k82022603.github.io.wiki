@@ -1,11 +1,12 @@
 <!--
 @date: 2026-04-25 10:00:00
 @categories: AI, Model  
-@tags: AI, GPT-5, Claude.write
+@tags: AI, GPT-5.5, Claude.write
 -->
 
 # GPT-5.5 완전 분석: 기술 기업에서 플랫폼 기업으로의 전환점 [#](https://claude.ai/public/artifacts/3918127b-773c-4aab-8dee-22845497c95b)
 > 2026년 4월 23일 발표 | 코드명 "Spud" | OpenAI 사상 최초의 완전 재훈련 기반 모델
+
 
 ---
 
