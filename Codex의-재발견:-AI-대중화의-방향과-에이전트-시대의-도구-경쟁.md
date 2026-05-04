@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-24 20:00:00
 @categories: AI, Codex  
-@tags: AI, Codex, claude-code, claude-code-cli, Skills, GPT-5, multi-model-orchestration, Claude.write
+@tags: AI, Codex, claude-code, claude-code-cli, Skills, GPT-5.5, multi-model-orchestration, Claude.write
 -->
+
 
 
 # Codex의 재발견: AI 대중화의 방향과 에이전트 시대의 도구 경쟁 [#](https://claude.ai/public/artifacts/cdd65279-5a84-4408-ac97-103c997781a3)
