@@ -4,6 +4,7 @@
 @tags: AI, ai-system-architecture, multi-agent-orchestration, hub-and-spoke, LangChain, LangGraph, LangSmith, deep-agents, Claude.write
 -->
 
+
 # LangGraph/LangChain 기반 Hub and Spoke 아키텍처 정의서 [#](https://claude.ai/public/artifacts/37380b32-f35b-4931-b0ff-3bbafafc413e)
 
 >- **버전:** v2.0 (2026년 5월 기준 — 최신 Changelog 완전 반영)
@@ -555,9 +556,9 @@ flowchart TD
 
     Supervisor["🎯 Supervisor\n태스크 분석 + 라우팅 결정"]
 
-    Supervisor --> Safety{{"iteration_count\n≥ max_iterations?"}}
+    Supervisor --> Safety{"iteration_count\n≥ max_iterations?"}
     Safety -->|"YES"| END1(["END\n(안전 상한선 초과)"])
-    Safety -->|"NO"| Router{{"route_to_agent()\n조건부 엣지"}}
+    Safety -->|"NO"| Router{"route_to_agent()\n조건부 엣지"}
 
     Router -->|"FINISH"| END2(["END\n(정상 완료)"])
     Router -->|"research_agent"| R["🔍 Research Agent\n(동기)"]
