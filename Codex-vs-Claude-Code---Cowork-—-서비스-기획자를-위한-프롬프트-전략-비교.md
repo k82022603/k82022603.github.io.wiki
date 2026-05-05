@@ -7,6 +7,7 @@
 # Codex vs Claude Code / Cowork — 서비스 기획자를 위한 프롬프트 전략 비교 [#](https://claude.ai/public/artifacts/bfb5a325-365f-47d6-a649-3db28a364e8b)
 > AI를 쓸수록 왜 기획 품질은 그대로인가, 그리고 어떻게 바꿀 것인가
 
+
 ## 관련문서
 
 [**AI를 잘 쓰는 기획자는 왜 질문부터 다를까?**](https://k82022603.github.io/posts/ai%EB%A5%BC-%EC%9E%98-%EC%93%B0%EB%8A%94-%EA%B8%B0%ED%9A%8D%EC%9E%90%EB%8A%94-%EC%99%9C-%EC%A7%88%EB%AC%B8%EB%B6%80%ED%84%B0-%EB%8B%A4%EB%A5%BC%EA%B9%8C/)
