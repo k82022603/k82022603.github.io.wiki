@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-17 14:00:00 +0900
-@categories: AI, AI Agent
+@categories: AI, Cursor
 @tags: AI, Cursor, multi-agent, ai-agent, Claude.write
 -->
+
 
 # Cursor 멀티 에이전트 시스템: AI 개발 패러다임의 전환점 [#](https://claude.ai/public/artifacts/fd1b401b-0017-4b2d-9b1c-1d1baaecee9f)
 
