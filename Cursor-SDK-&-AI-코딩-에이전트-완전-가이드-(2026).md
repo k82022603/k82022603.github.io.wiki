@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-02 19:00:00
-@categories: AI, AI Agent	
+@categories: AI, Cursor
 @tags: AI, Cursor, cursor-sdk, cursor-3, ai-coding-platforms, Composer, Claude.write
 -->
+
 
 # Cursor SDK & AI 코딩 에이전트 완전 가이드 (2026) [#](https://claude.ai/public/artifacts/c3d1011d-d99a-4453-992d-e28dd405a472)
 
