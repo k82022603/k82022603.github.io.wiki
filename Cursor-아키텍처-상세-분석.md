@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-31 22:40:00 +0900
-@categories: AI, Agentic AI & Agentic Coding (20260131)
+@categories: AI, Cursor
 @tags: AI, Cursor, vibe-coding, ai-coding-platforms, Claude.write
 -->
+
 
 # Cursor 아키텍처 상세 분석 [#](https://claude.ai/public/artifacts/f7dc7808-e4f4-4e4a-9f2a-0e37b8a5c0b4)
 ## AI-First IDE의 기술적 구조와 혁신 (2026년)
