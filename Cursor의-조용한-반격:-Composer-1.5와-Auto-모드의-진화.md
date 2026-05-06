@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-07 22:10:00
-@categories: AI, AI Agent
+@categories: AI, Cursor
 @tags: AI,  Cursor, ai-coding-platforms, Composer, Claude.write
 -->
+
 
 # Cursor의 조용한 반격: Composer 1.5와 Auto 모드의 진화 [#](https://claude.ai/public/artifacts/cbe99517-df88-49af-a477-36b50d881d4d)
 
