@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-07 07:00:00
-@categories: AI, Material
+@categories: AI, Platform & Framework
 @tags: AI, Checkpoints, Claude.write
 -->
+
 
 
 # AI가 코드 짜는 시대, 버전 관리도 바뀐다 [#](https://claude.ai/public/artifacts/281c8f0f-249e-4ae4-8f02-240d9b3558e7)
