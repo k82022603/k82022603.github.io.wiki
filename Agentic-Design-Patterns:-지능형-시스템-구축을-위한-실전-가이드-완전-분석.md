@@ -5,6 +5,7 @@
 -->
 
 
+
 # Agentic Design Patterns: 지능형 시스템 구축을 위한 실전 가이드 완전 분석 [#](https://claude.ai/public/artifacts/b98ba032-aa0a-4166-a0d2-a5ee1ed856cb)
 
 >- **원서**: [*Agentic Design Patterns: A Hands-On Guide to Building Intelligent Systems*](https://drive.google.com/file/d/1Gpt-p1-CS1H-BMQ_LqO3xgxWMB-hmfd4/view?usp=sharing)
@@ -148,7 +149,7 @@ flowchart TD
 flowchart LR
     Task["작업 요청"] --> Generator["생성 에이전트\n초안 작성"]
     Generator --> |"초안"| Critic["비평 에이전트\n품질 평가"]
-    Critic --> |"피드백"| Check{{"목표 달성?"}}
+    Critic --> |"피드백"| Check{"목표 달성?"}
     Check --> |"미달"| Generator
     Check --> |"충족"| Output["최종 출력"]
     style Check fill:#fff3cd
