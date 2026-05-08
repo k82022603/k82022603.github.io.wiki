@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-02 07:30:00
-@categories: AI, Material
-@tags: AI, ai-agent, ai-transformation, ai-ready-data, agent-washing, Claude.write
+@categories: AI, AX (AI Transformation)
+@tags: AI, AX, ai-agent, ai-transformation, ai-ready-data, agent-washing, Claude.write
 -->
+
 
 
 # 단순 자동화는 매몰 비용일 뿐: AI 에이전트가 '일하는 방식'을 통째로 바꿔야 하는 이유 [#](https://claude.ai/public/artifacts/36fe439b-2485-47e0-b834-9c7a43e81234)
