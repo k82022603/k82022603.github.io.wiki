@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-07 20:40:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, AX, ai-transformation, MVP, minimum-viable-product, Productify, Hackathon, llm-wiki, Claude.write
 -->
+
 
 # 강남언니가 전사 AI를 확산시킨 방식 [#](https://claude.ai/public/artifacts/107ba069-41b1-4bdc-943e-bb803b9cafe4)
 ### 힐링페이퍼 김윤혁 — 하조은 유튜브 인터뷰 심층 분석
