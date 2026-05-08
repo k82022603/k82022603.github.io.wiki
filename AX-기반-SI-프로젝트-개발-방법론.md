@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-07 18:30:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, AX, software-methodology, ai-augmented-methodology, working-clean-code, Agile, Scrum, Extreme-Programming, XP, TDD, SDD, spec-driven-development, tidy-first, augmented-coding, Uncle-Bob-Martin, agentic-discipline, software-design, KentBeck, tidy-first, RummiArena, hybrid-rag, vibe-coding, agent-teams, ai-quality-control, quality-gate, DevSecOps, CLAUDE.md, claude-code, PLAN.md, MCP, Claude.write
 -->
+
 
 # AX 기반 SI 프로젝트 개발 방법론
 
