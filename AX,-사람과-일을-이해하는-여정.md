@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-04 11:30:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, AX, Claude.write
 -->
+
 
 # AX, 사람과 일을 이해하는 여정 [#](https://claude.ai/public/artifacts/6d86b873-7c64-4248-a281-6134ee7fb431)
 
