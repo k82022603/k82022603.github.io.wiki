@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-10 22:10:00
-@categories: AI, Material
-@tags: AI, ax-team, ai-transformation, projection-problem, PM, product-manager, Claude.write
+@categories: AI, AX (AI Transformation)
+@tags: AI, AX, ax-team, ai-transformation, projection-problem, PM, product-manager, Claude.write
 -->
+
 
 
 # AX팀을 만드는 순간 실패한다 — 조직 전환의 제1원칙은 도구가 아니라 사람이다 [#](https://claude.ai/public/artifacts/506c1873-604d-49d4-bd77-7f1ae746ac0f)
