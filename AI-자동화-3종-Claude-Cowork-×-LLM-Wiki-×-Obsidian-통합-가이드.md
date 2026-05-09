@@ -4,6 +4,7 @@
 @tags: AI, llm-wiki, Obsidian, Cowork, claude-cowork, Claude.write
 -->
 
+
 # AI 자동화 3종 Claude Cowork × LLM Wiki × Obsidian 통합 가이드 [#](https://claude.ai/public/artifacts/f5349825-9866-48d0-a3b3-f5024aca2696)
 ## 매일 아침 스스로 작동하는 AI 업무 시스템 만들기
 
@@ -439,3 +440,4 @@ Brian's Brain Trinity의 Obsidian 마스터 시리즈는 **왜 마크다운 기�
 - PlayMCP 홈페이지: PlayMCP 검색 후 카카오 로그인
 - Claude Desktop 다운로드: https://claude.com/download
 - 소에노 영상 플러그인 파일: https://drive.google.com/file/d/1XlUkAOOC8jptFPhaEPKKAtV0IFEWMBp7/view
+- [AI 자동화 3종 Claude Cowork × LLM Wiki × Obsidian 통합 가이드.pptx](https://docs.google.com/presentation/d/1ZxNTjHzvXPYijQBn90aVDp6gKWJS5dLH/edit?usp=drive_link&ouid=109074496488614296405&rtpof=true&sd=true) 
