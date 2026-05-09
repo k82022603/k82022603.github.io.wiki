@@ -1,7 +1,7 @@
 <!--
 @date: 2026-04-16 07:20:00
 @categories: AI, Harness 
-@tags: AI, harness-engineering, llm-wiki, gstack, GBrain, hermes-agent, OpenClaw, Claude.write
+@tags: AI, harness-engineering, llm-wiki, GStack, GBrain, hermes-agent, OpenClaw, Claude.write
 -->
 
 
@@ -10,6 +10,7 @@
 
 > 2026년 4월 | 박승순 (@park__seungsoon) Threads 포스트 기반  
 > 최신 정보 보강 및 분석 정리
+
 
 ---
 
