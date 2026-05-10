@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-19 21:00:00
 @categories: AI, Claude Design   
-@tags: AI, claude-code, claude-design, design-system, Guide, Claude.write
+@tags: AI, claude-code, claude-design, design-system, Figma, Guide, Claude.write
 -->
+
 
 # 🎨 Claude Design 완전 가이드 [#](https://claude.ai/public/artifacts/897abadb-e442-4380-bdb3-50070391cb84)
 > **출시일**: 2026년 4월 17일 | **모델**: Claude Opus 4.7 | **상태**: Research Preview  
