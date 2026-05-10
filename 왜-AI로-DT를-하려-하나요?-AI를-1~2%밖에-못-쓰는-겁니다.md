@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-10 23:40:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, SaaSPocalypse, AX, skeuomorphic-approach, art-of-delegation, ai-native, Claude.write
 -->
+
 
 # "왜 AI로 DT를 하려 하나요? AI를 1~2%밖에 못 쓰는 겁니다"
 ### 조용민 언바운드랩스 대표 × 티타임즈 홍재의 기자 | 2026년 5월 10일
