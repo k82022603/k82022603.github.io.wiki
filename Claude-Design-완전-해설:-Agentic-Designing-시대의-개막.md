@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-19 08:00:00
 @categories: AI, Claude Design   
-@tags: AI, claude-code, claude-design, design-system, Claude.write
+@tags: AI, claude-code, claude-design, design-system, Figma, Canva, Claude.write
 -->
+
 
 
 # Claude Design 완전 해설: Agentic Designing 시대의 개막 [#](https://claude.ai/public/artifacts/745f2d64-c100-40c1-a432-097f1bcafef0)
