@@ -1,7 +1,7 @@
 <!--
 @date: 2026-05-11 07:10:00
 @categories: AI, Vibe Coding
-@tags: AI, Claude.write
+@tags: AI, Designer, Claude.write
 -->
 
 # boocap과 바이브 코딩 — 코드를 모르는 디자이너가 AI와 함께 웹 앱을 만든 이야기 [#](https://claude.ai/public/artifacts/6069b8b7-9b68-438a-8d3e-1b8f47748feb)
