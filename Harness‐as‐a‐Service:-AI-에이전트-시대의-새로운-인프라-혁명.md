@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-02 17:30:00
 @categories: AI, Harness	
-@tags: AI, Harness, harness-as-a-service, cursor-sdk, Codex, codex-harness-engineering, Claude.write
+@tags: AI, Harness, harness-as-a-service, cursor-sdk, Codex, harness-engineering, Claude.write
 -->
+
 
 # Harness-as-a-Service: AI 에이전트 시대의 새로운 인프라 혁명 [#](https://claude.ai/public/artifacts/569a92ac-a921-49a0-a830-f46465a9d11d)
 
