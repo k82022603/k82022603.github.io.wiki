@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-27 20:30:00
 @categories: AI, Material 
-@tags: AI, j-curve, ai-adoption-rate, labor-shortage, reskilling-upskilling, transition-paradox, Hallucination, Sycophancy, multimodal-ai, Claude.write
+@tags: AI, j-curve, ai-adoption, labor-shortage, reskilling-upskilling, transition-paradox, Hallucination, Sycophancy, multimodal-ai, Claude.write
 -->
+
 
 # J커브 시험대 오른 AI — 대전환의 위험과 기회 [#](https://claude.ai/public/artifacts/ccbd6808-3044-420b-8e9d-803b91886bd5)
 ## 카이스트 이원재 교수 강연 상세 분석
