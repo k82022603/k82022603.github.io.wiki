@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-02 20:30:00
 @categories: AI, Harness	
-@tags: AI, Harness, agentic-harness-engineering, AHE, NexAU, agent-debugger, evolve-agent, terminal-bench, Claude.write
+@tags: AI, Harness, harness-engineering, AHE, NexAU, agent-debugger, evolve-agent, terminal-bench, Claude.write
 -->
+
 
 # Agentic Harness Engineering(AHE): 관측 가능성 기반 코딩 에이전트 하네스의 자동 진화 프레임워크 [#](https://claude.ai/public/artifacts/e76dd1be-4e82-4f91-b96d-a7f0770b062c)
 
