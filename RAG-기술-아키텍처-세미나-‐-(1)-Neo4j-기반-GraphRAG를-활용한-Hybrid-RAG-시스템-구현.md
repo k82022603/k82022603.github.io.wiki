@@ -4,7 +4,7 @@
 @tags: AI, GraphRAG, hybrid-rag, Neo4j, Ontology, Claude.write
 -->
 
-# RAG 기술 아키텍처 세미나 - (1) Neo4j 기반 GraphRAG를 활용한 Hybrid RAG 시스템 구현
+# RAG 기술 아키텍처 세미나 - (1) Neo4j 기반 GraphRAG를 활용한 Hybrid RAG 시스템 구현 [#](https://claude.ai/public/artifacts/4add8f25-440d-4b67-9446-63e48d4b9cba)
 ## BM25 / Vector Search와 Ontology 기반 지식 모델링의 결합
 
 > **아키텍처팀 기술 세미나**  
