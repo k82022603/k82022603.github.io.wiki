@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-02 20:40:00
 @categories: AI, Harness	
-@tags: AI, Harness, agentic-harness-engineering, AHE, meta-harness, Claude.write
+@tags: AI, Harness, harness-engineering, AHE, meta-harness, Claude.write
 -->
+
 
 # AHE와 다른 하네스 엔지니어링 접근법의 비교 [#](https://claude.ai/public/artifacts/fc1f6fed-91c0-448b-92b0-b1f5ea59d5a1)
 
