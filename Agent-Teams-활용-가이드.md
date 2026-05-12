@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-24 08:00:00
 @categories: AI, HRKP (Hybrid RAG Knowledge Platform)
-@tags: AI, claude-code, agent-teams, claude-teams, Claude.write
+@tags: AI, claude-code, agent-teams, claude-teams, hybrid-rag-knowledge-ops, Claude.write
 -->
+
 
 # Agent Teams 활용 가이드 [#](https://github.com/k82022603/hybrid-rag-knowledge-ops/blob/main/docs/12_Agent_Teams_%ED%99%9C%EC%9A%A9_%EA%B0%80%EC%9D%B4%EB%93%9C.md)
 
