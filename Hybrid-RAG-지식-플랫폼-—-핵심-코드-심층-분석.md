@@ -4,8 +4,9 @@
 @tags: AI, GraphRAG, Neo4j, Cypher, hybrid-search, hybrid-rag, hybrid-rag-knowledge-ops, Claude.write
 -->
 
+
 # Hybrid RAG 지식 플랫폼 — 핵심 코드 심층 분석 [#](https://claude.ai/public/artifacts/87472395-fecd-4825-9c16-371014dc0514)
-## 10개 모듈로 이해하는 VIP 에이전트 아키텍처
+## 9개 모듈로 이해하는 VIP 에이전트 아키텍처
 
 > 작성일: 2026-05-12  
 > 대상: 시스템 구조와 동작 방식을 깊이 이해하고 싶은 분들  
@@ -21,7 +22,7 @@
 
 ## 목차
 
-1. [전체 그림 — 10개 모듈은 어떻게 연결되는가](#1-전체-그림--10개-모듈은-어떻게-연결되는가)
+1. [전체 그림 — 9개 모듈은 어떻게 연결되는가](#1-전체-그림--9개-모듈은-어떻게-연결되는가)
 2. [state.py — 시스템 전체를 관통하는 데이터 계약서](#2-statepy--시스템-전체를-관통하는-데이터-계약서)
 3. [vip_agent.py — VIP 3단계 에이전트의 심장](#3-vip_agentpy--vip-3단계-에이전트의-심장)
 4. [rag_workflow.py — 실제 서비스를 담당하는 RAG 워크플로우](#4-rag_workflowpy--실제-서비스를-담당하는-rag-워크플로우)
@@ -36,9 +37,9 @@
 
 ---
 
-## 1. 전체 그림 — 10개 모듈은 어떻게 연결되는가
+## 1. 전체 그림 — 9개 모듈은 어떻게 연결되는가
 
-이 10개의 파이썬 모듈은 단독으로 존재하는 것이 아니라, 하나의 엔터프라이즈 Hybrid RAG 지식 플랫폼을 구성하는 유기적인 부품들입니다. 사용자가 질문을 던지는 순간부터 답변이 돌아오기까지, 이 모듈들이 서로 협력하며 동작합니다.
+이 9개의 파이썬 모듈은 단독으로 존재하는 것이 아니라, 하나의 엔터프라이즈 Hybrid RAG 지식 플랫폼을 구성하는 유기적인 부품들입니다. 사용자가 질문을 던지는 순간부터 답변이 돌아오기까지, 이 모듈들이 서로 협력하며 동작합니다.
 
 전체 시스템은 크게 두 가지 처리 경로를 가집니다. 하나는 문서 처리 경로(수집한 문서를 지식 구조로 변환하는 배치 작업)이고, 다른 하나는 질의 처리 경로(사용자 질문에 답하는 실시간 작업)입니다.
 
@@ -162,10 +163,10 @@ VIP는 Value-Intelligent-Planning의 약자로, 이 시스템이 설계한 3단�
 stateDiagram-v2
     [*] --> extract_entities: 시작
 
-    extract_entities --> gleaning: gleaning_count < max_gleanings\n& document_text 있음
+    extract_entities --> gleaning: gleaning_count < max_gleanings <br\> & document_text 있음
     extract_entities --> hybrid_search: 조건 미충족
 
-    gleaning --> gleaning: 새 엔터티 발견 &\n아직 max_gleanings 미만
+    gleaning --> gleaning: 새 엔터티 발견 & <br\> 아직 max_gleanings 미만
     gleaning --> hybrid_search: 수확 체감 or\nmax_gleanings 도달
 
     hybrid_search --> rrf_fusion: 항상
@@ -795,7 +796,7 @@ sequenceDiagram
 
 ### 12.3 핵심 설계 결정 요약
 
-이 10개 모듈에서 일관되게 나타나는 설계 원칙들이 있습니다.
+이 9개 모듈에서 일관되게 나타나는 설계 원칙들이 있습니다.
 
 **단일 책임 원칙**: 각 모듈이 명확한 하나의 책임을 갖습니다. 검색 로직은 `search.py`에, 임베딩은 `embedding.py`에, 추론은 `bge_reranker.py`에만 있습니다.
 
@@ -1274,7 +1275,7 @@ WITH e, collect(rel.name)[0..3] AS top_related
 
 ## 별첨 C — 코드 품질 리뷰: 잘 만들었는가?
 
-> 업로드된 10개 모듈을 직접 분석한 결과를 솔직하게 정리합니다. 칭찬도 있고 지적도 있습니다.
+> 업로드된 9개 모듈을 직접 분석한 결과를 솔직하게 정리합니다. 칭찬도 있고 지적도 있습니다.
 
 ### 총평 — 한 줄로 먼저
 
