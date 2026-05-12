@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-11 21:40:00
 @categories: AI, RAG & Knowledge Retrieval
-@tags: AI, GraphRAG, knowledge-graph, hybrid-search, RRF, adaptive-gleaning, knowledge-based-GraphRAG, RAGAS, DeepSeek, LangGraph, Neo4j, Ontology, Claude.write
+@tags: AI, GraphRAG, knowledge-graph, hybrid-search, RRF, adaptive-gleaning, knowledge-based-GraphRAG, RAGAS, DeepSeek, LangGraph, Neo4j, Ontology, hybrid-rag-knowledge-ops, Claude.write
 -->
+
 
 # RAG 기술 아키텍처 세미나 - (5) 엔터프라이즈 Hybrid RAG 지식 플랫폼 구축 전략 [#](https://claude.ai/public/artifacts/f395d095-a830-4a50-8523-809945efacfc)
 ## 4-Way Hybrid Search × Knowledge Graph × Triple-Store 아키텍처
