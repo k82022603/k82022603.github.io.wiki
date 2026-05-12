@@ -8,7 +8,7 @@
 # Hybrid RAG 지식 플랫폼 — 핵심 코드 심층 분석 [#](https://claude.ai/public/artifacts/87472395-fecd-4825-9c16-371014dc0514)
 ## 9개 모듈로 이해하는 VIP 에이전트 아키텍처
 
-> 작성일: 2026-05-12  
+> 작성일: 2026-05-11  
 > 대상: 시스템 구조와 동작 방식을 깊이 이해하고 싶은 분들  
 > 분석 대상: state.py / vip_agent.py / rag_workflow.py / retriever.py / rrf_fusion.py / entity_extraction.py / embedding.py / bge_reranker.py / search.py
 
@@ -1440,5 +1440,5 @@ flowchart LR
 
 ---
 
-*작성일: 2026-05-12*  
+*작성일: 2026-05-11*  
 *아키텍처팀*
