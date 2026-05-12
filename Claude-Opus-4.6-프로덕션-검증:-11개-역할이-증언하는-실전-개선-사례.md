@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-09 20:00:00
 @categories: AI, HRKP (Hybrid RAG Knowledge Platform)
-@tags: AI, Material, claude-code, Opus-4.6, claude-agent, Claude.write
+@tags: AI, Material, claude-code, Opus-4.6, claude-agent, hybrid-rag-knowledge-ops, Claude.write
 -->
+
 
 # Claude Opus 4.6 프로덕션 검증: 11개 역할이 증언하는 실전 개선 사례 [#](https://claude.ai/public/artifacts/2f062070-cfb2-40c7-b5d3-780727b18162)
 ## 관련문서
