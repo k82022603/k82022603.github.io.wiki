@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-09 08:00:00
 @categories: AI, HRKP (Hybrid RAG Knowledge Platform)
-@tags: AI, Material, claude-code, Opus-4.6, agent-teams, Claude.write
+@tags: AI, Material, claude-code, Opus-4.6, agent-teams, hybrid-rag-knowledge-ops, Claude.write
 -->
+
 
 # AI 에이전트 팀과 하이브리드 RAG: 지식 작업의 새로운 지평 [#](https://claude.ai/public/artifacts/243d8fc5-75cb-454c-b485-0cff0279f3e6)
 ## 관련문서
