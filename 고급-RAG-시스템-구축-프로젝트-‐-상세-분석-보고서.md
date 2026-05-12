@@ -1,8 +1,10 @@
 <!--
 @date: 2026-02-17 08:00:00
 @categories: AI, HRKP (Hybrid RAG Knowledge Platform)
-@tags: AI, RAG, graph-rag, hybrid-rag, microsoft-graph, claude-code, agent-teams, agentic-engineers, Claude.write
+@tags: AI, RAG, graph-rag, hybrid-rag, claude-code, agent-teams, agentic-engineers, hybrid-rag-knowledge-ops, Claude.write
 -->
+
+
 
 # 고급 RAG 시스템 구축 프로젝트 - 상세 분석 보고서 [#](https://claude.ai/public/artifacts/c435a988-94b7-45a4-a94d-826b85a8e3f0)
 ## 관련 프로젝트
