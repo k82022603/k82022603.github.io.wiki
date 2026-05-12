@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-28 22:00:00 +0900
 @categories: AI, HRKP (Hybrid RAG Knowledge Platform)
-@tags: AI, Material, Claude, claude-code, agentic-coding, vibe-coding, SDLC, claude-agent, orchestration-agents, Claude.write
+@tags: AI, Material, Claude, claude-code, agentic-coding, vibe-coding, SDLC, claude-agent, orchestration-agents, hybrid-rag-knowledge-ops, Claude.write
 -->
+
 
 # AI가 시스템을 '설계'하기 시작했다: 전체 SDLC를 수행하는 멀티 에이전트 팀 [#](https://claude.ai/public/artifacts/cc19520b-9227-4693-b164-355eb0ead21e)
 
