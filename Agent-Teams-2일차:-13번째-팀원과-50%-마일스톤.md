@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-09 21:00:00
 @categories: AI, HRKP (Hybrid RAG Knowledge Platform)
-@tags: AI, Material, claude-code, Opus-4.6, agent-teams, Claude.write
+@tags: AI, Material, claude-code, Opus-4.6, agent-teams, hybrid-rag-knowledge-ops, Claude.write
 -->
+
 
 # Agent Teams 2일차: 13번째 팀원과 50% 마일스톤 [#](https://claude.ai/public/artifacts/f9363cf1-ca40-4df3-8139-e295bb0e8a34)
 ## 관련문서
