@@ -736,6 +736,8 @@ src/
 
 ### 7.3 그래프 시각화 컴포넌트
 
+{% raw %}
+
 ```tsx
 // components/graph/GraphCanvas.tsx
 'use client';
@@ -883,6 +885,8 @@ export function GraphCanvas({ data, onNodeClick, onEdgeClick, highlightPaths }: 
     );
 }
 ```
+{% endraw %}
+
 
 ---
 
