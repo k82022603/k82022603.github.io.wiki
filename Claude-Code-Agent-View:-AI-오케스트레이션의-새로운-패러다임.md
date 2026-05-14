@@ -1,3 +1,9 @@
+<!--
+@date: 2026-05-13 21:20:00
+@categories: AI, Claude Code
+@tags: AI, agent-view, claude-agent, supervisor-process, Worktrees, Claude.write
+-->
+
 # Claude Code Agent View: AI 오케스트레이션의 새로운 패러다임 [#](https://claude.ai/public/artifacts/5777761f-7f42-4a28-89e2-7e303a0ba0bd)
 
 > **출처**: Anthropic 공식 블로그 및 Claude Code 공식 문서  
