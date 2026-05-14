@@ -8,6 +8,12 @@
 
 ---
 
+## 관련글 
+
+[**LLM-Wiki에 대해서 제 관점을 말씀드릴게요**](https://www.facebook.com/share/p/18ZMB4WYEG/)
+
+---
+
 ## 목차
 
 1. [사건의 발단: 17백만 뷰를 기록한 GitHub Gist](#1-사건의-발단)
