@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-11 19:00:00
 @categories: AI, Harness
-@tags: AI, Harness, harness-engineering, Anthropic, claude-code, claude-code-source-leak, KAIROS, Capybara, anti-distillation, context-engineering, verification-loops, state-management, tool-orchestration, human-in-the-loop-controls, lifecycle-management, Claude.write
+@tags: AI, Harness, harness-engineering, Anthropic, claude-code, claude-code-source-leak, KAIROS, Capybara, anti-distillation, context-engineering, verification-loops, state-management, tool-orchestration, human-in-the-loop, lifecycle-management, Claude.write
 -->
+
 
 
 # AI 에이전트의 숨겨진 엔진 — '하네스(Harness)'란 무엇인가 [#](https://claude.ai/public/artifacts/f5dabffd-b26e-4f60-97aa-80cf2740e32e)
