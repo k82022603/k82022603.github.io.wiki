@@ -4,6 +4,7 @@
 @tags: AI, GraphRAG, hybrid-rag, Neo4j, Ontology, Claude.write
 -->
 
+
 # RAG 기술 아키텍처 세미나 - (1) Neo4j 기반 GraphRAG를 활용한 Hybrid RAG 시스템 구현 [#](https://claude.ai/public/artifacts/4add8f25-440d-4b67-9446-63e48d4b9cba)
 ## BM25 / Vector Search와 Ontology 기반 지식 모델링의 결합
 
@@ -182,13 +183,20 @@ GraphRAG의 핵심 가치는 세 가지입니다.
 
 **설명 가능한 응답**: LLM이 응답을 생성할 때, 어떤 관계를 통해 해당 결론에 도달했는지를 명시적으로 포함할 수 있습니다.
 
-### 4.4 GraphRAG의 종류 — Knowledge-based vs Index-based
+### 4.4 Knowledge-based GraphRAG의 두 가지 하위 접근
 
-GraphRAG에는 크게 두 가지 계열이 있습니다.
+① 스키마-프리(Schema-free) Knowledge-based
+  - Microsoft GraphRAG가 대표 사례
+  - 사전 정의된 온톨로지 없이, LLM이 자유롭게 엔터티와 관계를 추출
+  - Leiden 알고리즘으로 커뮤니티 탐지 후 커뮤니티 요약 생성
+  - 전역 질의(global query)에 강점
 
-**Knowledge-based GraphRAG**는 문서에서 세밀한 지식그래프를 추출하는 방식입니다. 엔터티 인식과 관계 추출을 통해 도메인 특화된 정보를 표현합니다. 정밀도가 높지만, 도메인 온톨로지를 사전에 설계해야 하고 그래프 구축 비용이 큽니다.
+② 온톨로지-기반(Ontology-driven) Knowledge-based  ← 본 세미나의 방식
+  - 사전 설계된 도메인 온톨로지(스키마)로 추출 범위와 관계 유형을 제한
+  - 일관성과 정밀도가 높음
+  - 도메인 특화 탐색에 강점
 
-**Index-based GraphRAG**는 Microsoft의 원래 GraphRAG 방식으로, 문서들 사이의 유사성과 공통 주제를 기반으로 커뮤니티(Community)를 구성하고, 커뮤니티 요약을 인덱스로 활용합니다. 도메인 온톨로지 없이도 적용할 수 있지만, 세밀한 관계 표현에는 한계가 있습니다.
+> **Index-based GraphRAG**(관련글 [Knowledge-based GraphRAG vs. Index-based GraphRAG](https://k82022603.github.io/posts/knowledge-based-graphrag-vs.-index-based-graphrag/))는 별개의 패러다임으로, 원문 청크를 그대로 보존하고 그래프는 검색 안내 역할만 수행합니다. (대표 사례: RAPTOR, HippoRAG)
 
 본 세미나에서 다루는 Neo4j 기반 구현은 **Knowledge-based GraphRAG** 계열로, 도메인 온톨로지를 기반으로 엔터티와 관계를 명시적으로 설계하고 구축하는 방식입니다.
 
@@ -684,8 +692,7 @@ Neo4j 기반 GraphRAG를 기존 BM25 / Vector 검색 시스템에 추가함으�
 
 ### 9.3 응답의 설명력과 신뢰성 강화
 
-LLM이 "관련 문서에 따르면"이 아니라, "A 시스템은 B 라이브러리를 사용하고, 해당 버전은 C 취약점의 영향을 받으므로"처럼 **관계 기반 근거**를 명시하며 응답할 수 있습니다. 이는 환각(Hallucination)을 줄이고 응답의 신뢰도를 높입니다. 2025년 연구에 따르면, 그래프 기반 RAG는 단순 RAG 대비 환각률을 90%까지 줄인 사례도 보고된 바 있습니다.
-
+LLM이 "관련 문서에 따르면"이 아니라, "A 시스템은 B 라이브러리를 사용하고, 해당 버전은 C 취약점의 영향을 받으므로"처럼 **관계 기반 근거**를 명시하며 응답할 수 있습니다. 이는 환각(Hallucination)을 줄이고 응답의 신뢰도를 높입니다. Microsoft Research(2024)에 따르면 "전역 질의 포괄성 72~83% 향상"이 있습니다.
 ### 9.4 아키텍처팀 업무 특화 지원
 
 아키텍처팀의 주요 업무인 시스템 영향도 분석, 의존성 파악, 변경 관리, 보안 취약점 대응은 모두 관계 기반 질의의 성격을 가집니다. GraphRAG는 이러한 업무에서 특히 큰 효과를 발휘합니다.
