@@ -6,7 +6,7 @@
 
 # ParseRAG: Claude 에이전트 SDK + 이중 메모리 시스템을 활용한 차세대 Agentic RAG [#](https://claude.ai/public/artifacts/80413b51-b402-4611-acde-27b2c2b3e4fc)
 
-> **출처:** "RAG is Dead. Again. (Claude Agent SDK + Memory)" — Prompt Engineering (YouTube, 2026년 5월 14일)  
+> **출처:** ["RAG is Dead. Again. (Claude Agent SDK + Memory)"](https://www.youtube.com/watch?v=2VL3WtNMm90) — Prompt Engineering (YouTube, 2026년 5월 14일)  
 > **GitHub:** https://github.com/PromtEngineer/ParseRAG  
 > **핵심 기술:** LiteParse · Milvus · Claude Agent SDK · FastAPI
 
