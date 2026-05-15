@@ -386,7 +386,7 @@ flowchart LR
     subgraph Index_based["Index-based GraphRAG"]
         direction TB
         IQ[사용자 질의]
-        IQ --> IG[그래프 탐색\n(인덱스로 활용)]
+        IQ --> IG["그래프 탐색\n(인덱스로 활용)"]
         IG --> IC["원문 텍스트 청크\n(원문 그대로 보존)"]
         IC --> ILLM[LLM]
         ILLM --> IA[답변 생성]
@@ -395,7 +395,7 @@ flowchart LR
     subgraph Knowledge_based["Knowledge-based GraphRAG"]
         direction TB
         KQ[사용자 질의]
-        KQ --> KG[그래프 탐색\n(지식 담체로 활용)]
+        KQ --> KG["그래프 탐색\n(지식 담체로 활용)"]
         KG --> KC["커뮤니티 요약 / 서브그래프\n(원문이 아닌 그래프 파생 콘텐츠)"]
         KC --> KLLM[LLM]
         KLLM --> KA[답변 생성]
