@@ -1,7 +1,7 @@
 <!--
 @date: 2026-05-11 21:20:00
 @categories: AI, RAG & Knowledge Retrieval
-@tags: AI, GraphRAG, knowledge-based-GraphRAG, Microsoft-GraphRAG, LightRAG, KAG, Neo4j, Ontology, Cypher, Claude.write
+@tags: AI, GraphRAG, knowledge-based-GraphRAG, Microsoft-GraphRAG, LightRAG, KAG, Neo4j, Ontology, Cypher, LazyGraphRAG, Claude.write
 -->
 
 # RAG 기술 아키텍처 세미나 - (3) Knowledge-based GraphRAG 심화 이해
@@ -103,25 +103,25 @@ flowchart TB
 ```mermaid
 flowchart TB
     subgraph 전처리["1단계: 문서 전처리"]
-        A[원본 문서 수집] --> B[청크 분할\n(문단, 고정 크기 등)]
-        B --> C[청크별 메타데이터 부여\n(출처, 날짜, 위치 등)]
+        A[원본 문서 수집] --> B["청크 분할 (문단, 고정 크기 등)"]
+        B --> C["청크별 메타데이터 부여 (출처, 날짜, 위치 등)"]
     end
 
     subgraph 추출["2단계: 엔터티·관계 추출 (LLM)"]
-        C --> D["엔터티 추출\n이름·유형·서술 포함\n예: Log4j (Library)\n'Apache 재단의 Java 로깅 라이브러리'"]
-        C --> E["관계 추출\n(주어, 관계유형, 목적어)\n예: Log4j -[HAS_VERSION]-> v2.14.1"]
-        C --> F["속성 추출\n엔터티의 핵심 사실·클레임\n예: 'CVE-2021-44228에 취약'"]
+        C --> D["엔터티 추출\n이름·유형·서술 포함\n예: Log4j (Library)"]
+        C --> E["관계 추출\n(주어, 관계유형, 목적어)\n예: Log4j -HAS_VERSION-> v2.14.1"]
+        C --> F["속성 추출\n엔터티의 핵심 사실·클레임"]
     end
 
     subgraph 구축["3단계: 그래프 구축"]
-        D & E & F --> G[엔터티 해소\n동일 개체 통합\n'log4j' = 'Apache Log4j' = 'log4j-core'?]
-        G --> H[지식 그래프 적재\nNeo4j / 파일 기반 등]
+        D & E & F --> G["엔터티 해소\n동일 개체 통합"]
+        G --> H[지식 그래프 적재]
     end
 
-    subgraph 보강["4단계: 그래프 보강 (구현체별 상이)"]
-        H --> I1["커뮤니티 탐지\n(MS GraphRAG 방식)\nLeiden 알고리즘 → 커뮤니티 요약"]
-        H --> I2["벡터 임베딩 생성\n엔터티·관계·청크 임베딩\n벡터 인덱스 적재"]
-        H --> I3["온톨로지 정합성 검증\n(온톨로지 기반 방식)\n스키마 위반 탐지"]
+    subgraph 보강["4단계: 그래프 보강"]
+        H --> I1["커뮤니티 탐지\n(Leiden 알고리즘)"]
+        H --> I2["벡터 임베딩 생성\n벡터 인덱스 적재"]
+        H --> I3["온톨로지 정합성 검증"]
     end
 ```
 
@@ -182,8 +182,8 @@ flowchart LR
     end
 
     subgraph Phase2["② 그래프 구축 및 정제"]
-        B --> C[동일 엔터티 통합\n(엔터티 해소)]
-        C --> D[복수 청크에서 추출된\n동일 관계 병합 및 설명 통합]
+        B --> C["동일 엔터티 통합 (엔터티 해소)"]
+        C --> D["복수 청크에서 추출된\n동일 관계 병합 및 설명 통합"]
     end
 
     subgraph Phase3["③ 커뮤니티 탐지 (Leiden 알고리즘)"]
@@ -193,7 +193,7 @@ flowchart LR
     end
 
     subgraph Phase4["④ 커뮤니티 리포트 생성 (LLM)"]
-        E --> H1["리프 요약\n(Bottom-up)"]
+        E --> H1["리프 요약 (Bottom-up)"]
         F --> H2["중간 요약"]
         G --> H3["루트 요약"]
         H1 --> H2 --> H3
@@ -201,7 +201,7 @@ flowchart LR
 
     subgraph Phase5["⑤ 임베딩 생성"]
         H1 & H2 & H3 --> I[커뮤니티 리포트 임베딩]
-        B --> J[엔터티·관계 임베딩]
+        B --> J["엔터티·관계 임베딩"]
         A --> K[원문 청크 임베딩]
     end
 ```
