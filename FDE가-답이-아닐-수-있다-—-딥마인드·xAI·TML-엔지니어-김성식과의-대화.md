@@ -9,6 +9,10 @@
 > **원문 출처**: [브런치 — 클래미, 2026년 5월 12일](https://brunch.co.kr/@hiclemi/173)  
 > **참고 인터뷰**: [비즈까페 — 딥마인드·xAI·TML 엔지니어 김성식님과 대화](https://bzcf.io/dibmaindeu-xai-tml-ennijieo-gimseongsignimgwa-daehwa/)
 
+## 관련글
+
+[**FDE(Forward Deployed Engineer): 실리콘밸리가 찾는 새로운 엔지니어의 탄생**](https://k82022603.github.io/posts/fde(forward-deployed-engineer)-%EC%8B%A4%EB%A6%AC%EC%BD%98%EB%B0%B8%EB%A6%AC%EA%B0%80-%EC%B0%BE%EB%8A%94-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EC%9D%98-%ED%83%84%EC%83%9D/)
+
 ---
 
 ## 들어가며 — 이 글이 탄생한 맥락
