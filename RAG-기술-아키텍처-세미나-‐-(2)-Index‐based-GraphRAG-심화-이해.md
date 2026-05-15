@@ -4,6 +4,7 @@
 @tags: AI, index-based-GraphRAG, RAPTOR, HippoRAG, HippoRAG2, KET-RAG, Claude.write
 -->
 
+
 # RAG 기술 아키텍처 세미나 - (2) Index-based GraphRAG 심화 이해 [#](https://claude.ai/public/artifacts/a01134db-8917-4157-be1d-6f9e8ec4cc3d)
 ## 원문 청크를 보존하면서 그래프 구조로 검색을 안내하는 접근법
 
@@ -344,24 +345,24 @@ HippoRAG2 벤치마크에서는 기존 임베딩 검색 대비 연관 질의응�
 ```mermaid
 flowchart LR
     subgraph 단계1["① 핵심 청크 선별"]
-        A[전체 청크 집합] --> B[KNN 그래프 구성\n청크 간 유사도 계산]
-        B --> C[PageRank로\n구조적 중요도 계산]
-        C --> D[핵심 청크 선별\n상위 중요도 청크만]
+        A[전체 청크 집합] --> B["KNN 그래프 구성\n청크 간 유사도 계산"]
+        B --> C["PageRank로\n구조적 중요도 계산"]
+        C --> D["핵심 청크 선별\n상위 중요도 청크만"]
     end
 
     subgraph 스켈레톤["② KG 스켈레톤 (핵심 청크에만 LLM 적용)"]
-        D --> E[LLM으로 엔터티·관계 추출\n핵심 청크에만 적용]
-        E --> F[지식 그래프 스켈레톤\n엔터티 노드 + 관계 엣지]
+        D --> E["LLM으로 엔터티·관계 추출\n핵심 청크에만 적용"]
+        E --> F["지식 그래프 스켈레톤\n엔터티 노드 + 관계 엣지"]
     end
 
     subgraph 이분["③ 텍스트-키워드 이분 그래프 (전체 청크, LLM 불필요)"]
-        A --> G[키워드 추출\n(NLP 기반, LLM 불필요)]
-        G --> H[텍스트-키워드\n이분 그래프\n청크 노드 ↔ 키워드 노드]
+        A --> G["키워드 추출\n(NLP 기반, LLM 불필요)"]
+        G --> H["텍스트-키워드\n이분 그래프\n청크 노드 ↔ 키워드 노드"]
     end
 
     subgraph 검색["④ 검색 단계"]
-        F --> I[KG 스켈레톤 탐색\n고품질 관계 추적]
-        H --> J[키워드 그래프 탐색\n넓은 커버리지]
+        F --> I["KG 스켈레톤 탐색\n고품질 관계 추적"]
+        H --> J["키워드 그래프 탐색\n넓은 커버리지"]
         I & J --> K[결과 통합 및 원문 청크 반환]
     end
 ```
