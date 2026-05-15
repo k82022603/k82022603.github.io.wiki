@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-12 23:45:00 +0900
 @categories: AI, RAG & Knowledge Retrieval
-@tags: AI, RAG, graph-rag, Neo4j, microsoft-graph, hybrid-rag, PostgreSQL, Elasticsearch, BGE-M3, DeepSeek, Guide, Claude.write
+@tags: AI, RAG, graph-rag, Neo4j, Microsoft-GraphRAG, hybrid-rag, PostgreSQL, Elasticsearch, BGE-M3, DeepSeek, Guide, Claude.write
 -->
+
 
 
 # Microsoft GraphRAG와 Neo4j 통합 설계 가이드 [#](https://claude.ai/public/artifacts/0b1f598d-963b-4a45-913a-8754963f66ce)
