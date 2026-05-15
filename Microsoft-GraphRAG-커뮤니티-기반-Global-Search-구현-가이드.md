@@ -1,7 +1,7 @@
 <!--
 @date: 2026-01-13 20:30:00 +0900
 @categories: AI, RAG & Knowledge Retrieval
-@tags: AI, RAG, graph-rag, Neo4j, microsoft-graph, community-based-global-search, Material, Medium, Claude.write
+@tags: AI, RAG, Microsoft-GraphRAG, Neo4j, microsoft-graph, community-based-global-search, Material, Medium, Claude.write
 -->
 
 
