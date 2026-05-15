@@ -1,7 +1,7 @@
 <!--
 @date: 2026-03-07 22:30:00
 @categories: TechStack, Backend Architecture
-@tags: BM25, PostgreSQL, Elasticsearch, MongoDB, pgvector, pg_search, Pinecone, Claude.write
+@tags: BM25, PostgreSQL, Elasticsearch, MongoDB, PGVector, pg_search, Pinecone, Claude.write
 -->
 
 # PostgreSQL 하나로 다 되는가 — pgvector + pg_search(BM25) 단일 스토리지 전략의 현실 [#](https://claude.ai/public/artifacts/34c2703c-e537-41fc-9ff4-165965eee342)
