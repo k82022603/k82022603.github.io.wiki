@@ -4,7 +4,7 @@
 @tags: AI, index-based-GraphRAG, RAPTOR, HippoRAG, HippoRAG2, KET-RAG, Claude.write
 -->
 
-# RAG 기술 아키텍처 세미나 - (2) Index-based GraphRAG 심화 이해
+# RAG 기술 아키텍처 세미나 - (2) Index-based GraphRAG 심화 이해 [#](https://claude.ai/public/artifacts/a01134db-8917-4157-be1d-6f9e8ec4cc3d)
 ## 원문 청크를 보존하면서 그래프 구조로 검색을 안내하는 접근법
 
 > **아키텍처팀 기술 세미나 — 보조 자료**  
