@@ -4,7 +4,7 @@
 @tags: AI, Claude, Prompt, Claude.write
 -->
 
-# 「Claude로 개인 브랜드를 설계하는 법」
+# 「Claude로 개인 브랜드를 설계하는 법」[#](https://claude.ai/public/artifacts/383b7002-52a7-4491-9ad4-546f4c1b8806)
 > **원문**: David Han, 브런치(Brunch), 2026년 5월 7일 발행  
 > **시리즈**: *Claude, 나는 이렇게 쓴다* 【실행 편 17편】 — PART 4: 개인 브랜딩과 성장 · 두 번째 편  
 > **URL**: https://brunch.co.kr/@a2424c82fc944a6/185
