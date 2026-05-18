@@ -4,6 +4,7 @@
 @tags: AI, RAG, Microsoft-GraphRAG, Neo4j, Claude.write
 -->
 
+
 # Microsoft GraphRAG vs. Neo4j GraphRAG [#](https://claude.ai/public/artifacts/93c419ec-ff57-4022-8ec1-be22e4e2fd3c)
 ## 같은 이름, 완전히 다른 접근법
 
@@ -44,11 +45,11 @@ Neo4j GraphRAG는 주로 두 번째 의미입니다. 즉, Neo4j를 그래프 저
 
 ```mermaid
 flowchart TB
-    subgraph MS["Microsoft GraphRAG\n(Knowledge-based — 커뮤니티 방식)"]
+    subgraph MS["Microsoft GraphRAG (Knowledge-based — 커뮤니티 방식)"]
         MS_KEY["핵심: 커뮤니티 계층 구조\n\n문서 → LLM 전체 처리\n→ Leiden 커뮤니티 탐지\n→ 계층적 요약 생성\n→ 파일(Parquet) 저장\n→ Local/Global 질의"]
     end
 
-    subgraph NEO["Neo4j GraphRAG\n(Knowledge-based)"]
+    subgraph NEO["Neo4j GraphRAG (Knowledge-based)"]
         NEO_KEY["핵심: 관계 기반 탐색\n\n문서 → 엔터티/관계 추출\n→ Neo4j 그래프 DB 저장\n→ Cypher + 벡터 검색\n→ 직접 관계 탐색 가능"]
     end
 
@@ -87,7 +88,7 @@ Neo4j GraphRAG는 Neo4j가 직접 제공하는 1st-party 라이브러리로서, 
 
 ```mermaid
 flowchart LR
-    subgraph MS_PHIL["Microsoft GraphRAG 철학\n'문서 전체를 요약해 두자'"]
+    subgraph MS_PHIL["Microsoft GraphRAG 철학 '문서 전체를 요약해 두자'"]
         direction TB
         MP1["LLM이 모든 청크를 읽고\n엔터티·관계를 자유롭게 추출"]
         MP2["Leiden 알고리즘으로\n자동 커뮤니티 구성"]
@@ -97,7 +98,7 @@ flowchart LR
         MS_NOTE["→ 온톨로지/스키마 불필요\n→ 자동화 높음\n→ 전체 조망에 강함"]
     end
 
-    subgraph NEO_PHIL["Neo4j GraphRAG 철학\n'구조화된 관계를 저장하자'"]
+    subgraph NEO_PHIL["Neo4j GraphRAG 철학 '구조화된 관계를 저장하자'"]
         direction TB
         NP1["스키마(온톨로지) 사전 정의\nPerson, Technology, Topic 등"]
         NP2["LLM이 스키마에 따라\n엔터티·관계를 구조화 추출"]
@@ -120,7 +121,7 @@ Microsoft의 시스템은 전체 코퍼스에 대해 LLM을 실행하여 엔터�
 flowchart TB
     DOC["원본 문서"]
 
-    subgraph MS_PIPE["Microsoft GraphRAG 인덱싱\n(graphrag index)"]
+    subgraph MS_PIPE["Microsoft GraphRAG 인덱싱 (graphrag index)"]
         direction TB
         MS1["① 텍스트 청크 분할\n(기본 1,200 토큰)"]
         MS2["② LLM 자유 엔터티/관계 추출\n(스키마 없음, 모든 청크 처리)"]
@@ -132,7 +133,7 @@ flowchart TB
         MS5 --> MS_OUT
     end
 
-    subgraph NEO_PIPE["Neo4j GraphRAG 인덱싱\n(SimpleKGPipeline)"]
+    subgraph NEO_PIPE["Neo4j GraphRAG 인덱싱 (SimpleKGPipeline)"]
         direction TB
         NE1["① 스키마 정의\n(Person, Technology, USES 등)"]
         NE2["② 텍스트 청크 분할\n(chunk_size 설정)"]
