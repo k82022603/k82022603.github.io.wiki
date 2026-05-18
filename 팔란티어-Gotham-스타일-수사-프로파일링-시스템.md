@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-06 07:30:00
 @categories: AI, RAG & Knowledge Retrieval
-@tags: AI, owl-ontology, palantir-ontology, palantir-gotham, Neo4j, FastAPI, Next.js, microsoft-graph, Microsoft-GraphRAG, POLE, Cypher, GDS, CRIS, criminal-intelligence-system, microsoft-office, Claude.write
+@tags: AI, owl-ontology, palantir-ontology, palantir-gotham, Neo4j, FastAPI, Next.js, Microsoft-GraphRAG, POLE, Cypher, GDS, CRIS, criminal-intelligence-system, microsoft-office, Claude.write
 -->
+
 
 
 
