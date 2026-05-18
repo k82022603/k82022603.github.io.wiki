@@ -4,11 +4,12 @@
 @tags: AI, RAG, Microsoft-GraphRAG, Neo4j, Claude.write
 -->
 
-# Microsoft GraphRAG vs. Neo4j GraphRAG [#](https://claude.ai/public/artifacts/924d10f5-1177-4b15-94b6-01748b76ee9b)
+# Microsoft GraphRAG vs. Neo4j GraphRAG [#](https://claude.ai/public/artifacts/93c419ec-ff57-4022-8ec1-be22e4e2fd3c)
 ## 같은 이름, 완전히 다른 접근법
 
 > **아키텍처팀 기술 세미나 — 별첨 자료**  
 > 상위 문서: [Microsoft GraphRAG — 지식 그래프 기반 차세대 RAG 시스템](https://k82022603.github.io/posts/microsoft-graphrag-%EC%A7%80%EC%8B%9D-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B8%B0%EB%B0%98-%EC%B0%A8%EC%84%B8%EB%8C%80-rag-%EC%8B%9C%EC%8A%A4%ED%85%9C/)
+
 
 
 ---
@@ -527,3 +528,4 @@ flowchart LR
 *작성일: 2026-05-18*  
 *아키텍처팀*  
 *상위 문서: Microsoft GraphRAG — 지식 그래프 기반 차세대 RAG 시스템*
+
