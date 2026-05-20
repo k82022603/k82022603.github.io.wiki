@@ -1,4 +1,8 @@
-
+<!--
+@date: 2026-05-19 19:50:00
+@categories: AI, Codex
+@tags: AI, GPT-5.5, prompt-engineering, Claude.write
+-->
 
 # GPT-5.5 프롬프팅 패러다임의 전환과 AI 도구 생태계 심층 분석 [#](https://claude.ai/public/artifacts/4ffcf839-e050-48d5-8f41-dc7baf734ab8)
 
@@ -238,14 +242,14 @@ Claude Opus 4.7의 강점은 사용자 편의성과 문서 품질에 있다. 비
 **단점:** 한다고 한 작업을 완수하지 않는 경우가 간헐적으로 발생한다. 사용량 정책이 매우 타이트하여, Pro 구독만으로는 활용 가능한 양이 제한적이며 Max 5x 이상의 구독에서 진정한 활용이 가능하다.
 
 ```mermaid
-radar
-    title GPT 5.5 vs Claude Opus 4.7 비교
-    options
-        max: 10
-    axis 코딩_능력, 사무_문서, 시각화, 에이전트_자동화, 사용_편의성, 생태계_성숙도
-    GPT 5.5 : 9.5, 7.5, 7.5, 9.0, 7.0, 7.5
-    Claude Opus 4.7 : 8.5, 9.5, 9.0, 8.0, 8.5, 9.0
+xychart-beta
+    title "GPT 5.5 vs Claude Opus 4.7 비교"
+    x-axis ["코딩", "사무문서", "시각화", "에이전트", "편의성", "생태계"]
+    y-axis "점수" 0 --> 10
+    bar [9.5, 7.5, 7.5, 9.0, 7.0, 7.5]
+    bar [8.5, 9.5, 9.0, 8.0, 8.5, 9.0]
 ```
+
 
 **요약:** 개발자나 기술 친화적 사용자라면 Codex, 비개발자 또는 문서·보고서 중심의 사무 환경이라면 Claude가 더 적합하다.
 
