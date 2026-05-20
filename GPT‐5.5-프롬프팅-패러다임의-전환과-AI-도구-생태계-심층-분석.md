@@ -4,6 +4,7 @@
 @tags: AI, GPT-5.5, prompt-engineering, Claude.write
 -->
 
+
 # GPT-5.5 프롬프팅 패러다임의 전환과 AI 도구 생태계 심층 분석 [#](https://claude.ai/public/artifacts/4ffcf839-e050-48d5-8f41-dc7baf734ab8)
 
 > 출처: OpenAI 공식 프롬프팅 가이드, Anthropic 공식 문서, HBR/Microsoft 연구, [@hochul_shin__](https://www.threads.com/@hochul_shin__/post/DYZbnrZkR-D) Threads 시리즈
@@ -154,15 +155,15 @@ Gemini는 유료 전환 시 가장 아쉽다. GPT의 Thinking 모드나 Claude�
 ```mermaid
 quadrantChart
     title AI 모델 가성비 포지션 (2026년 5월 기준)
-    x-axis 무료 성능 낮음 --> 무료 성능 높음
-    y-axis 유료 가치 낮음 --> 유료 가치 높음
-    quadrant-1 유료 때 빛나는 모델
-    quadrant-2 전 구간 강자
-    quadrant-3 진입 장벽형
-    quadrant-4 무료 특화형
-    GPT-5.5: [0.25, 0.92]
-    Claude Opus 4.7: [0.55, 0.88]
-    Gemini: [0.82, 0.38]
+    x-axis "무료 성능 낮음 --> 무료 성능 높음"
+    y-axis "유료 가치 낮음 --> 유료 가치 높음"
+    quadrant-1 "유료 때 빛나는 모델"
+    quadrant-2 "전 구간 강자"
+    quadrant-3 "진입 장벽형"
+    quadrant-4 "무료 특화형"
+    "GPT-5.5": [0.25, 0.92]
+    "Claude Opus 4.7": [0.55, 0.88]
+    "Gemini": [0.82, 0.38]
 ```
 
 요약하면, **무료 구간: Gemini > Claude >> GPT**, **유료 구간: GPT ≥ Claude >>>> Gemini**다.
