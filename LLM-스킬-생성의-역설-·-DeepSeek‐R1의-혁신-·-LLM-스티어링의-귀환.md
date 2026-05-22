@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-19 21:30:00
-@categories: AI, Agent Skills
-@tags: AI, Skills, Codex, DeepSeek-R1, DeepSeek-V4-Flash, anthropic-SAE-steering, reinforcement-learning, Claude.write
+@categories: AI, Model
+@tags: AI, Skills, Codex, DeepSeek-R1, DeepSeek-V4-Flash, Anthropic, SAE-steering, reinforcement-learning, Claude.write
 -->
+
 
 
 # LLM 스킬 생성의 역설 · DeepSeek-R1의 혁신 · LLM 스티어링의 귀환 [#](https://claude.ai/public/artifacts/ab1bd5d3-fdb7-4a74-b6b3-3055564e33c5)
