@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-23 08:00:00
 @categories: AI, Model  
-@tags: AI, Alibaba, Qwen3.7-Max, ZhenwuM890, PanjiuAL128, Tencent, Hunyuan, WeChat, #중국AI미래지도, Claude.write
+@tags: AI, Alibaba, Qwen3.7-Max, ZhenwuM890, PanjiuAL128, Tencent, Hunyuan, WeChat, 중국AI미래지도, Claude.write
 -->
+
 
 # 중국 AI 미래지도: 추격의 끝, 경쟁의 시작 [#](https://claude.ai/public/artifacts/8a86172c-cdb2-4c41-a498-34d68f574d75)
 
