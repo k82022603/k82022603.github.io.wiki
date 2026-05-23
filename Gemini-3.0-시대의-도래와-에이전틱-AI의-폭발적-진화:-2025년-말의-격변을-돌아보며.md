@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-10 12:00:00 +0900
-@categories: AI, Material
+@categories: AI, AI Frontier
 @tags: AI, Gemini,  Antigravity, OpenAI, Anthropic, Opus, DeepSeek, Qwen, BFactory, Claude.write, Gemini.write
 -->
+
 
 # Gemini 3.0 시대의 도래와 에이전틱 AI의 폭발적 진화: 2025년 말의 격변을 돌아보며
 
