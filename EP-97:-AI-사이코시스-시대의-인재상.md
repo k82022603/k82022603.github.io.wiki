@@ -1,7 +1,7 @@
 <!--
 @date: 2026-05-22 21:00:00
 @categories: AI, AI Frontier
-@tags: AI, ai-psychosis, ai-native, ai-assisted, slow-ai, ai-surface, Claude.write
+@tags: AI, ai-psychosis, ai-native, ai-assisted, slow-ai, ai-surface, BFactory, Claude.write
 -->
 
 
