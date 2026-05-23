@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-22 14:00:00
-@categories: AI, Material
+@categories: AI, AI Frontier
 @tags: AI, OpenClaw, Moltbook, Opus-4.6, Codex, vibe-coding, tacit-knowledge, BFactory, Claude.write
 -->
+
 
 # AI Frontier EP.85: 2026년 2월, 쏟아지기 시작한 변화들 [#](https://claude.ai/public/artifacts/7bfe9e99-33c9-4afc-83ab-5957d95cbf1e)
 
