@@ -4,6 +4,7 @@
 @tags: AI, RLVR, last-mile, tacit-knowledge, Entrepreneur, BFactory, Claude.write
 -->
 
+
 # AI 시대의 창업론 — 노정석 비팩토리 대표 인터뷰 분석 [#](https://claude.ai/public/artifacts/16f6db23-62cc-484a-900d-cbe658dcf193)
 
 > **출처:** [“B2B SaaS는 없어진다. 유일한 사업기회는?” (노정석 비팩토리 대표)](https://www.youtube.com/watch?v=BP65IKzU8jU)  
