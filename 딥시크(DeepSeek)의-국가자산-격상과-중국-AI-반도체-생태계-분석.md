@@ -1,7 +1,7 @@
 <!--
 @date: 2026-05-10 19:00:00
 @categories: AI, Model
-@tags: AI, DeepSeek, open-source-model, China-ai-chip, Cambricon, #중국AI미래지도, Claude.write
+@tags: AI, DeepSeek, open-source-model, China-ai-chip, Cambricon, 중국AI미래지도, Claude.write
 -->
 
 
