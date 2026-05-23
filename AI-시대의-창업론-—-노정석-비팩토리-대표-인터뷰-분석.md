@@ -1,6 +1,6 @@
 <!--
 @date: 2026-02-23 00:20:00
-@categories: AI, Material
+@categories: AI, AI Frontier
 @tags: AI, RLVR, last-mile, tacit-knowledge, Entrepreneur, BFactory, Claude.write
 -->
 
