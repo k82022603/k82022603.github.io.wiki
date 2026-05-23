@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-06 07:10:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, BFactory, ai-business, ai-agent, explorer-agent, vibe-coding, tacit-knowledge, Claude.write
 -->
+
 
 # 🦾 AI 네이티브 기업에서 실제로 벌어지고 있는 일 [#](https://claude.ai/public/artifacts/121078bf-a034-4b70-9daf-5b02b86f054b)
 ## 노정석 비팩토리 대표 — 손에 잡히는 경제 팟캐스트 (2026.04.02)
