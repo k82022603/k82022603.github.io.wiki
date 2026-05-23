@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-23 00:20:00
-@categories: AI, AI Frontier
+@categories: AI, AX (AI Transformation)
 @tags: AI, RLVR, last-mile, tacit-knowledge, Entrepreneur, BFactory, Claude.write
 -->
+
 
 
 # AI 시대의 창업론 — 노정석 비팩토리 대표 인터뷰 분석 [#](https://claude.ai/public/artifacts/16f6db23-62cc-484a-900d-cbe658dcf193)
