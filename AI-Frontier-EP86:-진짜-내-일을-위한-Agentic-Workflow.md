@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-23 19:30:00
-@categories: AI, Material
+@categories: AI, AI Frontier
 @tags: AI, claude-code, Codex, agentic-workflow, Harness, bio-token, CLAUDE.md, BFactory, Claude.write
 -->
+
 
 # AI Frontier EP86: 진짜 내 일을 위한 Agentic Workflow [#](https://claude.ai/public/artifacts/022cdde9-d83a-42e7-87e5-6492a39099b2)
 ## Lablup 신정규 대표 × 노정석 × 최승준
