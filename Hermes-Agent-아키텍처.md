@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-24 20:00:00
-@categories: AI, AI Agent 
-@tags: AI, hermes-agent, ai-agent-architecture, Claude.write
+@categories: AI, Hermes Agent 
+@tags: AI, ai-agent, hermes-agent, ai-agent-architecture, Claude.write
 -->
+
 
 # Hermes Agent 아키텍처 [#](https://claude.ai/public/artifacts/fea62f5a-1688-4795-b246-84389ec3aa76)
 
