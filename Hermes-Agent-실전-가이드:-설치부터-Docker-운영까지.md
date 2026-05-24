@@ -1034,3 +1034,8 @@ docker stats hermes                    # 리소스 사용량
 
 *작성일: 2026년 5월 24일*  
 *참고: Nous Research 공식 Hermes Agent 문서 (hermes-agent.nousresearch.com) — Quickstart, Installation, CLI Interface, Docker*
+
+- [Quickstart](https://hermes-agent.nousresearch.com/docs/getting-started/quickstart)
+- [Installation](https://hermes-agent.nousresearch.com/docs/getting-started/installation)
+- [CLI Interface](https://hermes-agent.nousresearch.com/docs/user-guide/cli)
+- [Hermes Agent — Docker](https://hermes-agent.nousresearch.com/docs/user-guide/docker)
