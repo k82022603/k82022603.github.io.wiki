@@ -1,3 +1,9 @@
+<!--
+@date: 2026-05-23 18:00:00
+@categories: AI, Harness  
+@tags: AI, MoAI-ADK, claude-code, GEARS, SDD, spec-driven-development, agentic-coding, Claude.write
+-->
+
 # MoAI-ADK v3.0 & GEARS: AI 코딩 시대의 명세 중심 개발
 
 > 이 문서는 [Goos Kim](https://goos.kim/ko)이 공개한 MoAI-ADK v3.0 예고 내용, GEARS 명세 문법, 그리고 교보문고 컴퓨터/IT 분야 일간 베스트셀러 1위를 기록한 ["클로드 코드로 시작하는 실전 에이전틱 코딩"](https://aladin.kr/p/rSLvw) 책을 중심으로 현재 에이전틱 코딩(Agentic Coding) 생태계의 흐름을 상세히 풀어낸 해설입니다.
@@ -292,6 +298,8 @@ flowchart LR
 
 ## 7. 터미널 화면 분석
 
+![image_01](https://github.com/k82022603/k82022603.github.io/blob/main/assets/img/MoAI-ADK-01.webp?raw=true)
+
 공유된 터미널 화면에서는 실제로 MoAI-ADK와 Claude Code가 함께 동작하는 모습을 확인할 수 있다.
 
 ### 상단 헤더 정보
@@ -344,6 +352,8 @@ moai-adk-go | modu-ai/moai-adk | feat/SPEC-V3R6-SEQ-THINKING-RETIRE-001 +48 | +0
 
 ## 8. 핸드오프 프롬프트: 세션 연속성 관리
 
+![image_02](https://github.com/k82022603/k82022603.github.io/blob/main/assets/img/MoAI-ADK-02.webp?raw=true)
+
 두 번째 화면은 **핸드오프 프롬프트**의 실제 내용을 보여준다. 이것이 v3.0에서 자동 생성될 핵심 기능의 실제 예시다.
 
 ### 핸드오프 프롬프트의 구조
@@ -389,6 +399,8 @@ applied lessons:
 ---
 
 ## 9. 5가지 작업 옵션 카드
+
+![image_03](https://github.com/k82022603/k82022603.github.io/blob/main/assets/img/MoAI-ADK-03.webp?raw=true)
 
 세 번째 화면은 에이전트가 사용자에게 다음 행동 선택지를 제시하는 **5가지 옵션 상세 카드**를 보여준다. 각 카드는 Trigger(발동 조건), Tier(우선순위), 예상 시간, Dependencies(선행 조건), 추천 우선순위 등을 체계적으로 정리한다.
 
@@ -479,6 +491,8 @@ GEARS를 이용한 SDD 워크플로에서는 사람이 직접 모든 명세를 �
 ---
 
 ## 11. 교보문고 베스트셀러 1위
+
+![image_04](https://github.com/k82022603/k82022603.github.io/blob/main/assets/img/MoAI-ADK-04.webp?raw=true)
 
 네 번째 화면에서는 교보문고 온라인 일간 베스트셀러 화면을 볼 수 있다. 날짜는 **2026년 5월 22일**이며, 국내 도서 > 컴퓨터/IT 카테고리에서 **1위**를 달성한 책은 다음과 같다.
 
