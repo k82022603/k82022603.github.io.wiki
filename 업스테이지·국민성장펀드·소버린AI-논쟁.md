@@ -14,9 +14,8 @@
 ## 관련글
 
 - 원글 : [**스타트업 인큐베이션이나 초기 투자는 미국도(특히 국방부) 직간접적인 지원을 많이 합니다.**](https://www.instagram.com/p/DYqq1Caxwun/)
-
 - 원글 관련 기사 : [**국민성장펀드, 투심위 반대에도 업스테이지 투자 강행**](https://www.sisajournal.com/news/articleView.html?idxno=373814)
-
+- 원글 관련 기사 : [**하정우 업스테이지 주식 논란에…VC업계 "스타트업에선 흔한 사례"**](https://news.einfomax.co.kr/news/articleView.html?idxno=4416070)
 - 반론글 : [**이런 글이 보이는데 한마디 안 할 수가 없네요. 참고로 저는 업스테이지와 COI가 없습니다. 그냥 응원하는 국민 한 사람일 뿐.**](https://www.facebook.com/share/p/1EYy5NF68h/)
 
 
