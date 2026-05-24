@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-05 16:00:00
 @categories: AI, Vibe Coding
-@tags: AI, agentic-coding, SDD, spec-driven-development, paradox-of-supervision, agentic-coding-trap, claude-code-quality-regression, cognitive-debt, Claude.write
+@tags: AI, agentic-coding, SDD, spec-driven-development, paradox-of-supervision, claude-code-quality-regression, cognitive-debt, Claude.write
 -->
+
 
 # Agentic Coding is a Trap [#](https://claude.ai/public/artifacts/2832481c-970a-4eeb-8b95-2d56a66ac63c)
 
