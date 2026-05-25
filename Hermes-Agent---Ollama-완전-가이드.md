@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-29 08:00:00
-@categories: AI, AI Agent
-@tags: AI, Ollama, hermes-agent, Claude.write
+@categories: AI, Hermes Agent
+@tags: AI, ai-agent, Ollama, hermes-agent, Claude.write
 -->
+
 
 # Hermes Agent + Ollama 완전 가이드 [#](https://claude.ai/public/artifacts/65a687a0-bce5-4b7d-b386-1f3a10f23bc7)
 ## API 키 없이 로컬에서 자기개선형 AI 에이전트 구동하기
