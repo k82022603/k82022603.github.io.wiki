@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-13 22:30:00
-@categories: AI, Harness
-@tags: AI, hermes-agent, harness-engineering, memory-architecture, Skills, agent-skills, MCP, Toolset, sub-agents, OpenClaw, claude-code, Claude.write
+@categories: AI, Hermes Agent
+@tags: AI, ai-agent, hermes-agent, harness-engineering, memory-architecture, Skills, agent-skills, MCP, Toolset, sub-agents, OpenClaw, claude-code, Claude.write
 -->
+
 
 
 # ☤ Hermes Agent 완전정복 가이드 [#](https://claude.ai/public/artifacts/bb842b24-09e0-4560-afc0-07323b88717c)
