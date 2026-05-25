@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-15 21:00:00
-@categories: AI, Material
+@categories: AI, Uncle Bob Martin
 @tags: AI, Uncle-Bob-Martin, semantic-expression-ladder, syntax-liberation, Gherkin, BDD, behavior-driven-development, GWT, distance-between-AIs, semantic-distance, Overfitting, vibe-coding, SOLID, clean-code, Claude.write
 -->
+
 
 # Uncle Bob Martin의 AI 시대 소프트웨어 설계 철학 [#](https://claude.ai/public/artifacts/805a6e15-3e24-4ae9-92a8-e74fbf4c68ee)
 ## "시맨틱 표현 사다리와 형식주의의 불변 원칙"
