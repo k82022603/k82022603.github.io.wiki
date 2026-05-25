@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-23 18:40:00
-@categories: AI, Material
+@categories: AI, Uncle Bob Martin
 @tags: AI, Uncle-Bob-Martin, cognitive-dissonance,  Claude.write
 -->
+
 
 # 장인의 고백 — 엉클 밥은 왜 AI 코딩을 "헤로인"에 비유했는가 [#](https://claude.ai/public/artifacts/c1879e86-f392-4492-b0ca-68d19d0dad99)
 
