@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-07 23:00:00
-@categories: AI, Material
+@categories: AI, Uncle Bob Martin
 @tags: AI, Uncle-Bob-Martin, claude-code, Codex, YAGNI, Claude.write
 -->
+
 
 
 # Claude가 Uncle Bob의 손목을 찰싹 때린 날 [#](https://claude.ai/public/artifacts/cda57501-d846-46a4-a8e5-7e20fe46a18e)
