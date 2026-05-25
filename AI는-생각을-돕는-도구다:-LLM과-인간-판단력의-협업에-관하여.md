@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-16 18:50:00
-@categories: AI, Material
+@categories: AI, Uncle Bob Martin
 @tags: AI, Uncle-Bob-Martin, rubber-duck-debugging, intelligence-gathering, Claude.write
 -->
+
 
 # AI는 생각을 돕는 도구다: LLM과 인간 판단력의 협업에 관하여 [#](https://claude.ai/public/artifacts/604aa675-9c17-4634-b049-e9298652f5a7)
 
