@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-13 20:10:00
-@categories: AI, AI Agent
-@tags: AI, GEPA, hermes-agent, Skills, MEMORY.md, periodic-nudge, hermes-agent-self-evolution, Claude.write
+@categories: AI, Hermes Agent
+@tags: AI, ai-agent, GEPA, hermes-agent, Skills, MEMORY.md, periodic-nudge, hermes-agent-self-evolution, Claude.write
 -->
+
 
 # Hermes Agent + GEPA: 스스로 진화하는 AI 에이전트의 구조적 해부 [#](https://claude.ai/public/artifacts/9ccfd559-4514-4d83-9a91-a7f87823844a)
 
