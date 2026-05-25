@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-22 22:00:00 +0900
-@categories: AI, Material
+@categories: AI, Uncle Bob Martin
 @tags: AI, Material, software-engineering, clean-code, Refactoring, Uncle-Bob-Martin, claude-code, Claude.write
 -->
+
 
 # AI 시대, 클린 코드의 재발견: Uncle Bob과 Claude의 대화가 주는 시사점 [#](https://claude.ai/public/artifacts/14f5873d-d229-45de-9f7a-33cf608b3a63)
 
