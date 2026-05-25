@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-11 19:00:00
-@categories: AI, Material
+@categories: AI, Uncle Bob Martin
 @tags: AI, Material, ai-agent, Uncle-Bob-Martin, Claude.write
 -->
+
 
 # AI 에이전트가 뒤집은 Build vs Buy의 공식 [#](https://claude.ai/public/artifacts/5f982488-dbc6-4d1e-9496-cd690a283990)
 ### Uncle Bob Martin의 통찰 심층 분석
