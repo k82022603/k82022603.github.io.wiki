@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-12 09:30:00
-@categories: AI, Harness
-@tags: AI, llm-wiki, hermes-agent, Honcho, Supermemory, Claude.write
+@categories: AI, Hermes Agent
+@tags: AI, ai-agent, llm-wiki, hermes-agent, Honcho, Supermemory, Claude.write
 -->
+
 
 
 # Hermes Agent × LLM Wiki 시스템 완전 분석
