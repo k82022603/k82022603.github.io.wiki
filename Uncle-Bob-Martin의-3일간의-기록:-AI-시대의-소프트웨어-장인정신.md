@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-15 10:00:00
-@categories: AI, Vibe Coding
-@tags: AI, Uncle-Bob-Martin, TDD, ATDD, Codex, software-craftsmanship, Claude.write
+@categories: AI, Uncle Bob Martin
+@tags: AI, Uncle-Bob-Martin, vibe-coding, TDD, ATDD, Codex, software-craftsmanship, Claude.write
 -->
+
 
 # Uncle Bob Martin의 "3일간의 기록": AI 시대의 소프트웨어 장인정신 [#](https://claude.ai/public/artifacts/186e04c4-bc59-4039-a912-96159ab91ffe)
 
