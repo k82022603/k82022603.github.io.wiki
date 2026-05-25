@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-28 01:00:00
-@categories: AI, Harness
-@tags: AI, hermes-agent, hermes-agent-self-evolution, Notion, personal-life-os-agent, Claude.write
+@categories: AI, Hermes Agent
+@tags: AI, ai-agent, hermes-agent, hermes-agent-self-evolution, Notion, personal-life-os-agent, Claude.write
 -->
+
 
 
 # 헤르메스(Hermes Agent) + 노션으로의 전환: AI 개인 OS 플랫폼 실험 보고서 [#](https://claude.ai/public/artifacts/cb7667c3-f95d-4c94-9230-1d768db3b6b0)
