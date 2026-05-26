@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-22 13:00:00
 @categories: AI, Material
-@tags: AI, vibe-coding, non-deterministic-engine, mechanistic-interpretability, enterprise-ai, enterprise-data-stream, Claude.write
+@tags: AI, vibe-coding, non-deterministic, mechanistic-interpretability, enterprise-ai, enterprise-data-stream, Claude.write
 -->
+
 
 # Mike Krieger (Anthropic CPO, Instagram 공동창업자) 인터뷰 심층 분석 [#](https://claude.ai/public/artifacts/ea79e941-dcaa-40a5-af0d-d74d3c9813a4)
 
