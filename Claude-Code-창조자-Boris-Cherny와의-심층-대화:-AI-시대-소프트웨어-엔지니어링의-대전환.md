@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-07 05:00:00
 @categories: AI, Claude Code
-@tags: AI, BorisCherny, claude-code, software-engineering, Anthropic, CLAUDE.md, non-deterministic-engine, RAG, agentic-search, CLI, Bash, permission-prompts, Claude.write
+@tags: AI, BorisCherny, claude-code, software-engineering, Anthropic, CLAUDE.md, non-deterministic, RAG, agentic-search, CLI, Bash, permission-prompts, Claude.write
 -->
+
 
 # Claude Code 창조자 Boris Cherny와의 심층 대화: AI 시대 소프트웨어 엔지니어링의 대전환 [#](https://claude.ai/public/artifacts/cd700586-26c7-489c-9a65-6ab44b951a65)
 
