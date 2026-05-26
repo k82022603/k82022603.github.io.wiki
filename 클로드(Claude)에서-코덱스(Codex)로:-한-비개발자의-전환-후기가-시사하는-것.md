@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-15 07:30:00
-@categories: AI, Claude Code
+@categories: AI, Codex vs Claude Code
 @tags: AI, Claude, claude-code, Codex, claude-code-cli, codex-app, Claude.write
 -->
+
 
 # 클로드(Claude)에서 코덱스(Codex)로: 한 비개발자의 전환 후기가 시사하는 것 [#](https://claude.ai/public/artifacts/14197fc6-60c1-4bd7-b472-f82803e497bc)
 
