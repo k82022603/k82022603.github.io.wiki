@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-25 14:00:00
-@categories: AI, Model 
+@categories: AI, Codex vs Claude Code
 @tags: AI, GPT-5.5, reasoning-effort, ChatGPT-Pro, Codex, claude-code, Sonnet, Claude.write
 -->
+
 
 
 # GPT-5.5 추론 수준 활용 전략과 Codex vs Claude Code 실무 비교 [#](https://claude.ai/public/artifacts/c3c1c89a-1daa-47f4-8342-dc9b627e5769)
