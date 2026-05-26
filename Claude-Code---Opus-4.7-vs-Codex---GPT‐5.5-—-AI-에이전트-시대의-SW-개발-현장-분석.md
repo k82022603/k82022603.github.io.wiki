@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-14 07:00:00
-@categories: AI, AI Agent
+@categories: AI, Codex vs Claude Code
 @tags: AI, claude-code, Opus-4.7, Codex, GPT-5.5, harness-engineering, managed-agents, hybrid-multi-agent, Claude.write
 -->
+
 
 # Claude Code + Opus 4.7 vs Codex + GPT-5.5 — AI 에이전트 시대의 SW 개발 현장 분석 [#](https://claude.ai/public/artifacts/40686a54-1b80-45d3-8183-deb25d0a6d91)
 
