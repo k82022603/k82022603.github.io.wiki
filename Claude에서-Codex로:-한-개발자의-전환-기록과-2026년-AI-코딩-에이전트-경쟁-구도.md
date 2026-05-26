@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-19 21:00:00
-@categories: AI, AI Agent
+@categories: AI, Codex vs Claude Code
 @tags: AI, Claude,claude-code-quality-regression, Opus-4.6, Opus-4.7, GPT-5.5, CLAUDE.md, AGENTS.md, Codex, vibe-coding, agentic-coding, vibe-coder, ADD, agentic-driven-development, Claude.write
 -->
+
 
 
 
