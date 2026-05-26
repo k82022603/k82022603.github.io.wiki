@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-05 20:30:00
-@categories: AI, Vibe Coding
+@categories: AI, Codex vs Claude Code
 @tags: AI, claude-code, claude-code-quality-regression, codex-plugin-cc, Codex, adversarial-review, vibe-coding, Claude.write
 -->
+
 
 # 클로드 코드 단독 시대의 종말 — Claude Code × Codex 완전 가이드 [#](https://claude.ai/public/artifacts/fde3a465-9602-4bb4-93cc-6f779fe98c70)
 
