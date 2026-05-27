@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-27 20:20:00
 @categories: AI, Vibe Coding
-@tags: AI, ai-native, SDLC, MCP, spec-driven-code, config-compliance, infra-lifecycle, Confluence, OpenShift, ai-agent, Claude.write
+@tags: AI, ai-native, SDLC, MCP, spec-driven-code, config-compliance, infra-lifecycle, Confluence, OpenShift, ai-agent, Medium, Claude.write
 -->
+
 
 
 # AI-Native SDLC: AI가 주도하는 소프트웨어 개발 생명주기의 새로운 패러다임 [#](https://claude.ai/public/artifacts/11a55676-6293-4d3f-b9f6-97806606eacd)
