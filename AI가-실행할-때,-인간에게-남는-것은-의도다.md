@@ -1,3 +1,9 @@
+<!--
+@date: 2026-05-28 20:50:00
+@categories: AI, AI Frontier
+@tags: AI, BFactory, Claude.write
+-->
+
 # AI가 실행할 때, 인간에게 남는 것은 '의도'다 [#](https://claude.ai/public/artifacts/6963c475-4f4f-4a1c-a7e4-94ff853f5e8f)
 ## AI 프론티어 EP.98 — 해시드 김서준 대표 심층 분석
 
