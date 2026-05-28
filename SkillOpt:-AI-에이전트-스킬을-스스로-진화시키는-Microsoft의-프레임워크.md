@@ -1,7 +1,7 @@
 <!--
 @date: 2026-05-28 21:00:00
 @categories: AI, Agent Skills
-@tags: AI, SkillOpt, Microsoft, Claude.write
+@tags: AI, SkillOpt, Microsoft, text-space-optimizer, Claude.write
 -->
 
 
