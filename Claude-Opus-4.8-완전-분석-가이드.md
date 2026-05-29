@@ -1,7 +1,13 @@
+<!--
+@date: 2026-05-29 20:10:00
+@categories: AI, Claude
+@tags: AI, Opus-4.8, effort-control, dynamic-workflows, claude-code, claude-mythos, Honesty, Alignment, messages-api, Claude.write
+-->
+
 # Claude Opus 4.8 완전 분석 가이드 [#](https://claude.ai/public/artifacts/d6a16e34-da97-4f35-8144-97dfdbf7ff1f)
 
 > **작성일**: 2026년 5월 29일  
-> **출처**: Anthropic 공식 발표, 커뮤니티 반응, 외부 벤치마크 분석  
+> **출처**: [Anthropic 공식 발표]( https://www.anthropic.com/news/claude-opus-4-8), [커뮤니티 반응](https://news.hada.io/topic?id=29960), 외부 벤치마크 분석  
 > **버전**: Claude Opus 4.8 (모델 ID: `claude-opus-4-8`)
 
 ---
