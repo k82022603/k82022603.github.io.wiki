@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-29 22:00:00
 @categories: AI, Vibe Coding
-@tags: AI, CodeGraph, Ontology, Knowledge-graph, Claude.write
+@tags: AI, CodeGraph, Ontology, knowledge-graph, Claude.write
 -->
+
 
 # CodeGraph와 온톨로지 기반 바이브코딩 [#](https://claude.ai/public/artifacts/5233a9c7-2295-422d-b04e-43ab174cf5ed)
 ## AI 코딩 에이전트를 위한 코드 지식 그래프 — 완전 해설
