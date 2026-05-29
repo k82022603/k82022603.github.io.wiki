@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-29 19:00:00
 @categories: AI, Hermes Agent
-@tags: AI, closed-learning-loop, Memory, Skills, Honcho, self-Improvement, user-profile, hermes-desktop, SubAgent, Gateway, Claude.write
+@tags: AI, closed-learning-loop, Memory, Skills, Honcho, self-Improvement, user-profile, hermes-desktop, Subagent, Gateway, Claude.write
 -->
+
 
 # Hermes Agent Desktop — 자기학습형 AI 에이전트와 가상 오피스의 시대 [#](https://claude.ai/public/artifacts/7ef7775e-e42b-4e81-8be8-66f710f61edc)
 
