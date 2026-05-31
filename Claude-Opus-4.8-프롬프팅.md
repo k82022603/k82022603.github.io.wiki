@@ -11,6 +11,11 @@
 > **출처:** [Anthropic 공식 프롬프팅 베스트 프랙티스 문서](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) (2026년 5월 30일 기준 최신)  
 > **대상 독자:** Claude API를 활용하는 개발자, 프롬프트 엔지니어, AI 제품 기획자
 
+## 관련글
+
+[**Claude Opus 4.8 이 오늘 새로 발표되면서, 4.8에 최적화된 프롬프팅 베스트 프랙티스 가이드라인 문서가 업데이트되었습니다.**](https://www.facebook.com/share/18uPBWJKfP)
+
+
 ---
 
 ## 개요
