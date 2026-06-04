@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-01 19:00:00
 @categories: AI, Material	
-@tags: AI, Microsoft, Copilot, hidden-tax, Claude, ChatGPT, Gemini, ai-native-company, Tool, Claude.write
+@tags: AI, Microsoft, Copilot, hidden-tax, Claude, ChatGPT, Gemini, ai-native-company, Tools, Claude.write
 -->
+
 
 # 잘못 선택된 AI 기본 도구의 덫: 조직에서 더 나은 AI를 쟁취하는 전략적 접근법 [#](https://claude.ai/public/artifacts/fb0127fc-46a1-4eed-9982-d3f818068dcd)
 
