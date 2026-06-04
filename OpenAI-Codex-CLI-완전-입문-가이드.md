@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-09 13:00:00
 @categories: AI, Codex
-@tags: AI, codex-cli, sandbox-policy, approval-policy, codex-yolo, git-checkpoint, Prompt, Memory, Claude.write
+@tags: AI, codex-cli, Sandbox, approval-policy, codex-yolo, git-checkpoint, Prompt, Memory, Claude.write
 -->
+
 
 # OpenAI Codex CLI 완전 입문 가이드 [#](https://claude.ai/public/artifacts/be0a94c0-9833-4ea4-9bc2-324b30f263c8)
 ## 설치부터 핵심 개념까지 — Prompting, Memories, Sandboxing, Models
