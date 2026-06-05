@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-24 07:30:00
 @categories: AI, Material
-@tags: AI, JensenHuang, Groq, disaggregated-inference, NVIDIA, physical-ai, OpenClaw, Anthropic, OpenAI, Autoresearch, Claude.write
+@tags: AI, JensenHuang, Groq, Inference, NVIDIA, physical-ai, OpenClaw, Anthropic, OpenAI, Autoresearch, Claude.write
 -->
+
 
 # Jensen Huang: Nvidia의 미래, 물리적 AI, 에이전트의 부상, 추론 폭발, AI PR 위기 [#](https://claude.ai/public/artifacts/2abad5c1-c55b-43c6-bd10-5185d5a45a2d)
 
