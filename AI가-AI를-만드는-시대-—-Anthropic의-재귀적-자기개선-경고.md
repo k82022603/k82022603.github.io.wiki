@@ -10,7 +10,9 @@
 > Anthropic Institute 보고서 "When AI builds itself" (2026년 6월 4일 발표)  
 > 작성 기준일: 2026-06-06
 
-![image_01](https://raw.githubusercontent.com/k82022603/k82022603.github.io/1e8754335ac49006163b36768455b07dac0e90b2/assets/img/recursive-self-improvement.png)
+## 관련영상
+
+[**Anthropic Just Warned Everyone About Claude (It’s Evolving)**](https://www.youtube.com/watch?v=JlwwyNtHsCI)
 
 ---
 
@@ -34,6 +36,9 @@
 16. [종합 결론 — 인류는 어디에 서 있는가](#16-종합-결론--인류는-어디에-서-있는가)
 
 ---
+
+![image_01](https://raw.githubusercontent.com/k82022603/k82022603.github.io/1e8754335ac49006163b36768455b07dac0e90b2/assets/img/recursive-self-improvement.png)
+
 
 ## 1. 서론: 사상 최초의 자기고백
 
