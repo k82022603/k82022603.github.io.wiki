@@ -1,8 +1,9 @@
 <!--
 @date: 2025-12-18 14:00:00 +0900
-@categories: AI, Platform & Framework
-@tags: AI, engineering-platform,  development-framework, coding-agents, claude-code-agent, deep-agents, claude-code, LangChain, LangGraph, LangSmith, agent-builder, Claude.write
+@categories: AI, Harness
+@tags: AI, engineering-platform,  development-framework, coding-agents, claude-code-agent, deep-agents, agent-harness, claude-code, LangChain, LangGraph, LangSmith, agent-builder, Harness, harness-engineering, Claude.write
 -->
+
 
 # Claude Code Agent vs DeepAgent 완전 비교 (2025년 최신판) [#](https://claude.ai/public/artifacts/17741a08-68d5-431d-a1d1-9852ed931608)
 
