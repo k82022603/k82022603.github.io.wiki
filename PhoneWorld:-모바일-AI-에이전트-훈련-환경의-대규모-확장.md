@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-06 01:00:00
-@categories: AI, AI Agent
-@tags: AI, PhoneWorld, Tencent, mobile-agents, human-in-the-loop, Claude.write
+@categories: AI, 중국 AI 미래지도
+@tags: AI, 중국AI미래지도, PhoneWorld, Tencent, mobile-agents, human-in-the-loop, Claude.write
 -->
+
 
 
 # PhoneWorld: 모바일 AI 에이전트 훈련 환경의 대규모 확장 [#](https://claude.ai/public/artifacts/b210bc03-8677-47ce-9d07-a1e36af87ec3)
