@@ -1,8 +1,9 @@
 <!--
 @date: 2025-12-18 09:00:00 +0900
-@categories: AI, Model
+@categories: AI, 중국 AI 미래지도
 @tags: AI, Model, LLM, open-source-model, MiMo, Xiaomi, 뤄푸리, LuoFuli, 罗福莉, 중국AI미래지도, Claude.write
 -->
+
 
 
 
