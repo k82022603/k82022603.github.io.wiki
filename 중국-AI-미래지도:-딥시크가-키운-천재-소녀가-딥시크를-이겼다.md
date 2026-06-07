@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-29 07:40:00
-@categories: AI, Model  
+@categories: AI, 중국 AI 미래지도  
 @tags: AI, MiMo, DeepSeek, 뤄푸리, LuoFuli, 罗福莉, MoE, Xiaomi, Tencent, ByteDance, mixed-attention, MTP, multi-token-prediction, 중국AI미래지도, Claude.write
 -->
+
 
 
 # 중국 AI 미래지도: 딥시크가 키운 천재 소녀가 딥시크를 이겼다 [#](https://claude.ai/public/artifacts/59e10bef-6552-4228-9ba4-79d6cb1463d6)
