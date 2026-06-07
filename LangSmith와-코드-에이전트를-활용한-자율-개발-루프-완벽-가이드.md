@@ -1,8 +1,9 @@
 <!--
 @date: 2025-12-18 13:00:00 +0900
-@categories: AI, Platform & Framework
-@tags: AI, engineering-platform,  development-framework, coding-agents, deep-agents, claude-code, agentic-development-loop, Developer, LangChain, LangGraph, LangSmith, Claude.write
+@categories: AI, Harness
+@tags: AI, engineering-platform,  development-framework, coding-agents, deep-agents, agent-harness, claude-code, agentic-development-loop, Developer, LangChain, LangGraph, LangSmith, Harness, harness-engineering, Claude.write
 -->
+
 
 # LangSmith와 코드 에이전트를 활용한 자율 개발 루프 완벽 가이드 [#](https://claude.ai/public/artifacts/d9fce4ab-f80e-41f9-a3ec-7ada1523be3f)
 
