@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-07 10:00:00
-@categories: AI, Material
-@tags: AI, Codex, PowerShell, Cowork, Hermes, Perplexity, Comet, multi-agent, Claude.write
+@categories: AI, Hermes Agent
+@tags: AI, Codex, PowerShell, Cowork, Hermes, hermes-agent, Perplexity, Comet, multi-agent, Claude.write
 -->
+
 
 
 
