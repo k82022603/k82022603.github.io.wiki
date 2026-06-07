@@ -7,6 +7,7 @@
 
 
 
+
 # AI 멀티 에이전트 협업 워크스테이션 [#](https://claude.ai/public/artifacts/1c11b023-c4bc-46fd-ab2b-996d630d176e)
 
 > **#AI_114 No.56 _260606** — 멀티 모니터 효과와 AI 상시 협력 분업체계에 관한 심층 분석  
