@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-14 22:10:00
 @categories: AI, Hermes Agent
-@tags: AI, ai-agent, hermes-agent, Skills, llm-wiki, Honcho, Supermemory, brave-search, Parallel, comet-cdp, Perplexity, Claude.write
+@tags: AI, ai-agent, hermes-agent, Skills, llm-wiki, Honcho, Supermemory, brave-search, Parallel, Comet, Perplexity, Claude.write
 -->
+
 
 
 # Hermes Agent × LLM Wiki: 나를 이해하는 AI 두뇌 운영체계 [#](https://claude.ai/public/artifacts/4506f250-b30c-4d43-9ed5-ccd32da8f528)
