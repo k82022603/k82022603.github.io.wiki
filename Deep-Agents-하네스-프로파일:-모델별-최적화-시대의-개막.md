@@ -1,7 +1,7 @@
 <!--
 @date: 2026-04-30 20:20:00
-@categories: AI, Platform & Framework	
-@tags: AI, deep-agents, harness-profiles, agent-harness, LangChain, tau2-bench, harness-engineering, terminal-bench, Claude.write
+@categories: AI, Harness	
+@tags: AI, deep-agents, harness-profiles, agent-harness, LangChain, tau2-bench, harness-engineering, terminal-bench, Harness, harness-engineering, Claude.write
 -->
 
 
