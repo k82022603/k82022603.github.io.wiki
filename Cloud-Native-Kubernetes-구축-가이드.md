@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-26 19:00:00
 @categories: TechStack, Architecture
-@tags: Kubernetes, Ingress, istio-service-mesh, RummiArena, Claude.write
+@tags: Kubernetes, kubernetes-ingress, istio-service-mesh, RummiArena, Claude.write
 -->
+
 
 # Cloud Native Kubernetes 구축 가이드 [#](https://github.com/k82022603/RummiArena/blob/main/docs/05-deployment/13-cloud-native-k8s-guide.md)
 
