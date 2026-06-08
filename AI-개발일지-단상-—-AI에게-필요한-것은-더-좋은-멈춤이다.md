@@ -1,6 +1,6 @@
 <!--
 @date: 2026-06-08 20:00:00
-@categories: AI, AI 개발일지 단상
+@categories: AI, Material
 @tags: AI, agentic-worker, observation-first, ai-sycophancy, Claude.write
 -->
 
