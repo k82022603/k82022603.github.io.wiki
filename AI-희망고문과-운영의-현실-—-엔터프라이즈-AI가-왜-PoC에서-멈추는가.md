@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-26 21:00:00
-@categories: AI, Material
-@tags: AI, AIOps, Claude.write
+@categories: AI, AIOps
+@tags: AI, AIOps, 단상, Claude.write
 -->
+
 
 # AI 희망고문과 운영의 현실 — 엔터프라이즈 AI가 왜 PoC에서 멈추는가 [#](https://claude.ai/public/artifacts/14366412-2ca2-4bff-a848-37f5625eda67)
 
