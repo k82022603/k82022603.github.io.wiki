@@ -1,7 +1,7 @@
 <!--
 @date: 2026-06-08 12:00:00
 @categories: AI, AIOps
-@tags: AI, Azure, AKS, Kubernetes, Deployment, Namespace, Pod, Claude.write
+@tags: AI, AIOps, Azure, AKS, Kubernetes, Deployment, Namespace, Pod, Claude.write
 -->
 
 
