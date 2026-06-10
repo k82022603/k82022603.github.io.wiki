@@ -1,7 +1,7 @@
 <!--
 @date: 2026-03-30 22:00:00
-@categories: AI, MLOps
-@tags: AI, AgentOps, agent-operations, ai-agent, Claude.write
+@categories: AI, AIOps
+@tags: AI, AIOps, AgentOps, agent-operations, ai-agent, Claude.write
 -->
 
 # AgentOps 완전 가이드: AI 에이전트를 프로덕션에서 신뢰할 수 있게 운영하는 법 [#](https://claude.ai/public/artifacts/58c23e30-fa2b-40e8-932f-e8e535a2c7bc)
