@@ -12,6 +12,8 @@
 
 ## 관련 문서
 
+[**Lab 1 - 클러스터 배포**](https://psedu.gitbook.io/k8s-aiops-aks)
+
 [**Lab 2 - 워크로드 배포**](https://psedu.gitbook.io/k8s-aiops-aks/lab-2-pod-part-1)
 
 [**Kubernetes AIOps 실전.pdf**](https://drive.google.com/file/d/1aA2YTol6pRqIkpTyQs0GtZghoVqr7P0E/view?usp=sharing)
