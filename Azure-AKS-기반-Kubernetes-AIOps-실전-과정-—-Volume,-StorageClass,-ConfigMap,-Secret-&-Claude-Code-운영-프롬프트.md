@@ -1,7 +1,7 @@
 <!--
 @date: 2026-06-10 20:00:00
 @categories: AI, AIOps
-@tags: AI, Azure, AKS, Kubernetes, Claude.write
+@tags: AI, AIOps, Azure, AKS, Kubernetes, Claude.write
 -->
 
 # Azure AKS 기반 Kubernetes AIOps 실전 과정 — Volume, StorageClass, ConfigMap, Secret & Claude Code 운영 프롬프트 [#](https://claude.ai/public/artifacts/058bacd3-bf58-477a-8405-39ac98c1a55f)
