@@ -4,7 +4,8 @@
 @tags: AI, Azure, AKS, Kubernetes, Deployment, Namespace, Pod, Claude.write
 -->
 
-# Azure AKS 기반 AIOps 실습 완전 가이드 [#](https://claude.ai/public/artifacts/44ae20af-1465-47c2-9e70-4b7898734a42)
+
+# Azure AKS 기반 AIOps 실습 완전 가이드 [#](https://claude.ai/public/artifacts/8a23fe68-64c3-4efc-b041-ecbb611f7339)
 
 > **작성 기준**: Azure Kubernetes Service(AKS) 1.34.7, koreacentral 리전, 2026년 6월 기준  
 > **실습 환경**: user13-aks 클러스터, Standard_D2s_v3 노드 2개, Ubuntu 22.04.5 LTS
@@ -16,6 +17,7 @@
 [**Kubernetes AIOps 실전.pdf**](https://drive.google.com/file/d/1aA2YTol6pRqIkpTyQs0GtZghoVqr7P0E/view?usp=sharing)
 
 ---
+
 
 ## 목차
 
@@ -43,7 +45,7 @@
 
 Azure Kubernetes Service(AKS)는 Microsoft Azure가 제공하는 완전 관리형 Kubernetes 서비스입니다. Kubernetes의 핵심인 컨트롤 플레인(Control Plane) — API 서버, etcd, 스케줄러, 컨트롤러 매니저 — 을 Microsoft가 직접 관리하며, 사용자는 실제 애플리케이션이 실행되는 워커 노드(Worker Node, 데이터 플레인)만 관리합니다. 이 구조 덕분에 Kubernetes 클러스터 운영의 복잡성을 대폭 낮추면서도 완전한 Kubernetes API 호환성을 유지할 수 있습니다.
 
-2026년 현재 AKS는 Kubernetes 1.34를 정식(GA) 지원하며, 이 버전에서는 58가지 업스트림 개선사항이 포함되었습니다. 실습 환경에서 확인된 실제 버전은 **1.34.7**이며, 노드 운영체제는 **Ubuntu 22.04.5 LTS**, 컨테이너 런타임은 **containerd 1.7.31**입니다.
+2026년 현재 AKS는 Kubernetes 1.34를 정식(GA) 지원합니다. 실습 환경에서 확인된 실제 버전은 **1.34.7**이며, 노드 운영체제는 **Ubuntu 22.04.5 LTS**, 컨테이너 런타임은 **containerd 1.7.31-1**입니다.
 
 ### 1.2 실습 클러스터 구성
 
@@ -75,12 +77,14 @@ graph TD
 | Kubernetes 버전 | 1.34.7 |
 | 노드 VM 크기 | Standard_D2s_v3 (2 vCPU, 8GB RAM) |
 | 노드 운영체제 | Ubuntu 22.04.5 LTS |
-| 컨테이너 런타임 | containerd 1.7.31 |
+| 컨테이너 런타임 | containerd 1.7.31-1 |
 | 네트워크 플러그인 | Azure CNI |
 | 네트워크 정책 | Azure Network Policy |
 | ID 방식 | Managed Identity |
 | Cluster Autoscaler | min 2 / max 4 |
 | 모니터링 | Container Insights (ama-logs 3.3.0) |
+
+> **실제 클러스터 네트워크 참고**: 실습 클러스터의 실제 노드 IP는 `10.224.0.x` 대역이며, 서비스 CIDR은 `10.0.0.0/16`, DNS Service IP는 `10.0.0.10`으로 확인되었습니다. 이는 아래 1.3절의 명령어에서 지정한 사용자 정의 VNet(Subnet `10.240.0.0/16`, 서비스 CIDR `172.20.0.0/16`)과 다릅니다. 실습 환경에서는 커스텀 VNet이 적용되지 않고 AKS가 내부적으로 기본 네트워크(`10.224.0.0/12`)를 자동 생성한 것으로 보입니다. 1.3절의 명령어는 프로덕션에 가까운 **권장 구성**을 기준으로 작성된 것입니다.
 
 ### 1.3 클러스터 배포 명령어
 
@@ -747,7 +751,7 @@ kubectl describe deployment <deploy-name> -n <namespace>
 
 ### 10.2 AI Workflow의 등장
 
-AIOps(Artificial Intelligence for IT Operations)는 AI가 운영 데이터를 분석하여 장애 원인을 자동으로 탐지하고 해결책을 제안하는 방식입니다. Microsoft는 Azure Monitor에 AIOps 기능을 내장하여 용량 예측, 자동 스케일링, 이상 탐지 등을 지원하며, 2026년 현재 Azure Copilot을 통해 AKS 클러스터 모니터링 설정을 자연어로 구성할 수 있는 기능도 제공하고 있습니다.
+AIOps(Artificial Intelligence for IT Operations)는 AI가 운영 데이터를 분석하여 장애 원인을 자동으로 탐지하고 해결책을 제안하는 방식입니다. Microsoft는 Azure Monitor에 이상 탐지, 용량 예측, 자동 알림 등의 AIOps 기능을 내장하고 있으며, Microsoft Copilot for Azure를 통해 클러스터 상태 조회나 모니터링 관련 작업을 자연어로 보조하는 기능을 제공하고 있습니다.
 
 ```mermaid
 graph TD
@@ -1341,3 +1345,4 @@ az group delete --name user13-rg --yes --no-wait
 | selector ≠ template.labels | 배포 즉시 에러 | 두 값 반드시 동일하게 설정 |
 | nodepool 이름에 하이픈(-) 사용 | 클러스터 생성 실패 | 소문자+숫자만, 최대 12자 |
 | Service CIDR이 VNet과 중복 | 네트워크 충돌 | VNet 범위와 겹치지 않는 CIDR 사용 |
+
