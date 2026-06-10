@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-08 20:00:00
 @categories: AI, Material
-@tags: AI, agentic-worker, observation-first, ai-sycophancy, Claude.write
+@tags: AI, agentic-worker, observation-first, ai-sycophancy, 단상, Claude.write
 -->
+
 
 # AI 개발일지 단상 — "AI에게 필요한 것은 더 좋은 멈춤이다" [#](https://claude.ai/public/artifacts/65a4515c-73ed-4579-ae12-b30e4ac87195)
 
