@@ -1,11 +1,11 @@
 <!--
-@date: 2026-06-08 12:00:00
+@date: 2026-06-10 19:50:00
 @categories: AI, AIOps
 @tags: AI, AIOps, Azure, AKS, Kubernetes, Deployment, Namespace, Pod, Claude.write
 -->
 
 
-# Azure AKS 기반 AIOps 실습 완전 가이드 [#](https://claude.ai/public/artifacts/8a23fe68-64c3-4efc-b041-ecbb611f7339)
+# Azure AKS 기반 Kubernetes AIOps 실전 과정 — Cluster, Namespace, Pod, Deployment —  [#](https://claude.ai/public/artifacts/8a23fe68-64c3-4efc-b041-ecbb611f7339)
 
 > **작성 기준**: Azure Kubernetes Service(AKS) 1.34.7, koreacentral 리전, 2026년 6월 기준  
 > **실습 환경**: user13-aks 클러스터, Standard_D2s_v3 노드 2개, Ubuntu 22.04.5 LTS
