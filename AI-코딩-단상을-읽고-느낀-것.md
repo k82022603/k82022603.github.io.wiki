@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-18 10:00:00
 @categories: AI, Material
-@tags: AI, ai-agent, Codex, Claude.write
+@tags: AI, ai-agent, Codex, 단상, Claude.write
 -->
+
 
 # AI 코딩 단상을 읽고 느낀 것 [#](https://claude.ai/public/artifacts/ae220881-f516-494b-acb0-fa030c1a4272)
 
