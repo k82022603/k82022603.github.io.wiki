@@ -1,7 +1,7 @@
 <!--
 @date: 2026-06-08 19:00:00
 @categories: AI, AIOps
-@tags: AI, Azure, AKS, Kubernetes, kubernetes-service, kubernetes-ingress, Claude.write
+@tags: AI, AIOps, Azure, AKS, Kubernetes, kubernetes-service, kubernetes-ingress, Claude.write
 -->
 
 
