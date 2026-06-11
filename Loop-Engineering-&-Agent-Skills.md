@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-11 20:20:00
 @categories: AI, Loop Engineering
-@tags: AI, loop-engineering, agent-skills, BorisCherny, SDLC, Google, Claude.write
+@tags: AI, loop-engineering, agent-skills, PeterSteinberger, BorisCherny, SDLC, Google, Claude.write
 -->
+
 
 # Loop Engineering & Agent Skills [#](https://claude.ai/public/artifacts/200425b0-b8ab-4e7a-9a2f-65dfc632764c)
 ## AI 코딩 에이전트의 미래: 프롬프트에서 루프 설계로
