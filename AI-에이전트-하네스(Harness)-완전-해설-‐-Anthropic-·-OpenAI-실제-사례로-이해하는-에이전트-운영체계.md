@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-31 21:00:00
 @categories: AI, Harness
-@tags: AI, Harness, harness-engineering, ai-agent, Anthropic, Planner, Generator, Evaluator, OpenAI, AGENTS.md, progressive-disclosure, Skills, multi-agent, Claude.write
+@tags: AI, Harness, harness-engineering, ai-agent, Anthropic, Planner-Generator-Evaluator, OpenAI, AGENTS.md, progressive-disclosure, Skills, multi-agent, Claude.write
 -->
+
 
 # AI 에이전트 하네스(Harness) 완전 해설 - Anthropic · OpenAI 실제 사례로 이해하는 에이전트 운영체계 [#](https://claude.ai/public/artifacts/0520efe9-c3c1-45ea-b876-1d38cf2a7212)
 
