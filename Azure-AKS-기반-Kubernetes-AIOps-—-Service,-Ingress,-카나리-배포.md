@@ -5,7 +5,7 @@
 -->
 
 
-# Azure AKS 기반 Kubernetes AIOps 실전 과정 — Service, Ingress, 카나리 배포 [#](https://claude.ai/public/artifacts/73258a36-6b7c-457c-85e4-42af13b621c2)
+# Azure AKS 기반 Kubernetes AIOps — Service, Ingress, 카나리 배포 [#](https://claude.ai/public/artifacts/73258a36-6b7c-457c-85e4-42af13b621c2)
 
 > **실습 환경:** Microsoft Azure Kubernetes Service (AKS) | Kubernetes v1.34.7 | 2026년 6월 기준
 
