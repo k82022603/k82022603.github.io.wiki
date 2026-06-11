@@ -9,6 +9,10 @@
 > **배경**: GeekNews(news.hada.io) 및 Hacker News 커뮤니티의 실무 실험에서 도출된 패턴을 기반으로,  
 > Claude Opus 4.8 · DeepSeek V4 Pro · DeepSeek V4 Flash의 최신 공식 사양과 설계 원리를 종합하여 작성
 
+## 관련글
+
+[**DeepSeek V4 Pro vs GPT-5.5 Pro: 정밀도 대결**](https://k82022603.github.io/posts/deepseek-v4-pro-vs-gpt-5.5-pro-%EC%A0%95%EB%B0%80%EB%8F%84-%EB%8C%80%EA%B2%B0/)
+
 ---
 
 ## 1. 이 아키텍처가 존재하는 이유
