@@ -5,6 +5,7 @@
 -->
 
 # Azure AKS 기반 Kubernetes AIOps — Volume 과 StorageClass [#](https://claude.ai/public/artifacts/058bacd3-bf58-477a-8405-39ac98c1a55f)
+## Volume, StorageClass, ConfigMap, Secret & Claude Code 운영 프롬프트
 
 > **작성 일자**: 2026-06-09 (검토 및 수정: 2026-06-10)  
 > **과정명**: MS Azure Kubernetes 기반 AIOps 실전 과정  
