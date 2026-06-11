@@ -7,9 +7,14 @@
 # Azure AKS 기반 Kubernetes AIOps — 특수 워크로드 관리 [#](https://claude.ai/public/artifacts/fcb8a502-7298-4197-a414-5c322b907849)
 ## DaemonSet · Job · CronJob 완전 가이드
 
-> 작성일: 2026-06-09  
 > 과정: MS Azure Kubernetes 기반 AIOps 실전 (psedu.gitbook.io/k8s-aiops-aks)  
 > 실습 환경: AKS (Korea Central) · Kubernetes v1.34.7 · Azure CNI · 워커 노드 2개
+
+## 관련 문서
+
+[**Lab 5 - 특수 워크로드 관리**](https://psedu.gitbook.io/k8s-aiops-aks/lab-5-pod-part-2)
+
+[**Kubernetes AIOps 실전.pdf**](https://drive.google.com/file/d/1aA2YTol6pRqIkpTyQs0GtZghoVqr7P0E/view?usp=sharing)
 
 ---
 
