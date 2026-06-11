@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-27 20:30:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, ai-infra, FinOps, AWS, multi-model-architecture, Claude.write
 -->
+
 
 # AI는 왜 돈이 안 될까? — AX 시대의 인프라·비용·운영 문제와 글로벌 대응 전략 [#](https://claude.ai/public/artifacts/ca97cfe4-ad6b-45eb-95a9-8af1b8e15f81)
 
