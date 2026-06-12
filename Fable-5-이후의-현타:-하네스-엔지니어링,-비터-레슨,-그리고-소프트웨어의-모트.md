@@ -4,6 +4,7 @@
 @tags: AI, Harness, harness-engineering, Fable-5, bitter-lesson, Claude.write
 -->
 
+
 # Fable 5 이후의 현타: 하네스 엔지니어링, 비터 레슨, 그리고 소프트웨어의 모트 [#](https://claude.ai/public/artifacts/19a94032-be26-49cd-a7ed-4265f6bbdc8a)
 ## 실무자들의 체감 리뷰를 출발점으로, "지금 깎는 게 무슨 의미인가"라는 질문에 정직하게 답하다
 
@@ -94,14 +95,14 @@ Fable 5는 입력 $10/M, 출력 $50/M으로 Opus 4.8의 두 배다. 장시간 �
 
 ```mermaid
 flowchart TD
-    subgraph OLD["이전 패러다임\n역량 기반 우위"]
+    subgraph OLD["이전 패러다임 - 역량 기반 우위"]
         O1["프롬프트 엔지니어링 숙련도"]
         O2["하네스 설계 능력"]
         O3["도메인 지식 깊이"]
         O4["→ 개인의 기술 투자로 격차 극복 가능"]
     end
 
-    subgraph NEW["Fable 5 이후 패러다임\n구매력 기반 우위"]
+    subgraph NEW["Fable 5 이후 패러다임 - 구매력 기반 우위"]
         N1["Max 계정 5개 = 병렬 에이전트 5배"]
         N2["토큰 예산 = 지능의 지속시간 구매"]
         N3["더 많은 Fable 5 = 더 빠른 실행"]
