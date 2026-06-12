@@ -1,7 +1,7 @@
 <!--
 @date: 2026-06-12 01:10:00
 @categories: AI, Claude
-@tags: AI, claude-code, Fable-5, Anthropic, claude-code-source-leak, system-prompt, behavioral-norms, operational-instructions, self-referential-defense, Claude.write
+@tags: AI, claude-code, Fable-5, Anthropic, claude-code-source-leak, system-prompt, behavioral-norms, operational-instructions, self-referential-defense, ai-guardrails, Claude.write
 -->
 
 
