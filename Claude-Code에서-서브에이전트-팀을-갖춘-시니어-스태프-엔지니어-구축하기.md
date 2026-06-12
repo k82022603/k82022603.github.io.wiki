@@ -46,6 +46,8 @@
 
 ---
 
+
+
 ## 1. 개요 및 핵심 통찰
 
 ### 주니어와 시니어 엔지니어의 차이
@@ -71,6 +73,8 @@ AI 에이전트는 바로 이 지점에서 실패한다. 에이전트는 리뷰�
 ---
 
 ## 2. 전체 시스템 아키텍처
+
+![image_02](https://miro.medium.com/v2/resize:fit:4800/format:webp/1*I08rZPc6O6w_3guzssUfHw.png)
 
 아래 다이어그램은 이 시스템의 전체 흐름을 보여준다. 인간 스테이크홀더가 최상위 권한을 가지며, 스태프 엔지니어가 중심 조율자 역할을 한다.
 
@@ -131,7 +135,11 @@ flowchart TD
 
 ---
 
+
+
 ## 3. 팀 코드베이스 구조
+
+![image_03](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*YCdwfyYvk7208Y1-qHeieQ.png)
 
 ### 조직 스캐폴딩을 먼저 구축한다
 
@@ -167,6 +175,8 @@ senior_staff_engineer/
 ---
 
 ## 4. Hooks: 관리 레이어
+
+![image_04](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*eYulFW1w5whqPlukc_cOmA.png)
 
 ### 보이지 않는 관리 인프라
 
@@ -307,6 +317,8 @@ flowchart TD
 
 ## 6. 브레인스토밍과 설계 단계
 
+![image_06](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*rkFzhXBl9Uq3wDYHzydOwA.png)
+
 ### 코드 이전에 생각이 먼저다
 
 Amazon은 제품을 만들기 전에 보도자료를 작성한다. Basecamp는 피치 문서를 작성한다. Google은 단일 함수가 정의되기 전에 세 단계의 엔지니어가 리뷰하는 설계 문서를 작성한다. 공통 주제는 구축 전에 사고가 먼저라는 것이다.
@@ -381,6 +393,8 @@ flowchart LR
 
 ## 7. 스펙 리뷰: 논리적 허점 탐지
 
+![image_07](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*Hw-iGaQ_oJun0lNPPbv8eA.png)
+
 ### 분리된 관점의 힘
 
 모든 엔지니어링 조직에서 아키텍트는 시스템을 설계하고 떠나지 않는다. 항상 설계 리뷰에서 "데이터베이스가 다운되고 사용자가 세 번 재시도하면 어떻게 되나요?"라고 말하는 시니어가 있다. 코드 한 줄이 작성되기 전에 구멍을 뚫는 사람.
@@ -411,6 +425,7 @@ flowchart TD
 
 ### 5가지 감사 카테고리
 
+
 리뷰어는 다음 5가지 카테고리에 대해 집중적으로 확인한다.
 
 | 카테고리 | 확인 내용 |
@@ -428,6 +443,8 @@ flowchart TD
 ---
 
 ## 8. 비주얼 컴패니언: 브라우저 화이트보드
+
+![image_08](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*7HgzkuYGEgHkuubVdXMF2A.png)
 
 ### 화이트보드가 필요한 순간
 
@@ -478,6 +495,8 @@ UI 주제에 관한 질문이 자동으로 시각적 질문은 아니다. "이 �
 ---
 
 ## 9. 계획 작성: 백로그 그루밍
+
+![image_09](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*yVox0dQpkyNrxmBTOfRdpQ.png)
 
 ### 누가 봐도 명확한 티켓
 
@@ -538,6 +557,8 @@ flowchart TD
 
 ## 10. 계획 리뷰: 그루밍 게이트키퍼
 
+![image_10](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*ZjAoH4t1vmxHuUr1KSBqqg.png)
+
 스펙에 스펙 리뷰어가 있었던 것처럼, 구현 계획에는 계획 리뷰어가 있다. `skills/writing-plans/plan-document-reviewer-prompt.md`는 신선한 서브에이전트를 파견하여 하나의 질문에 답하게 한다. 엔지니어가 막히지 않고 이 계획을 실제로 따를 수 있는가?
 
 ```
@@ -563,6 +584,10 @@ flowchart TD
 ---
 
 ## 11. 서브에이전트 기반 개발: 위임의 기술
+
+
+![image_11](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*wL-1GWdoP8eLvl2IrYjf1Q.png)
+
 
 ### 매니저는 모든 코드를 직접 작성하지 않는다
 
@@ -623,6 +648,8 @@ flowchart TD
 
 ## 12. 구현자 프롬프트: 개발자 직무 기술서
 
+![image_12](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*xzQFBTVV_eHm9pAjEobqxw.png)
+
 ### "추측하지 마라"
 
 회사가 개발자를 고용할 때, 온보딩 문서, 코딩 표준, 첫 번째 태스크가 있다. `skills/subagent-driven-development/implementer-prompt.md`가 정확히 이것이다. 모든 서브에이전트가 받는 직무 기술서다.
@@ -633,7 +660,7 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    subgraph JOB_BRIEF["직무 브리핑\n격리된 컨텍스트 · 모든 것 선행 제공"]
+    subgraph JOB_BRIEF["직무 브리핑 - 격리된 컨텍스트 · 모든 것 선행 제공"]
         JB["📋 직무 브리핑\n전체 태스크 텍스트\n관련 파일 · 제약사항"]
     end
 
@@ -674,6 +701,8 @@ flowchart TD
 ---
 
 ## 13. 스펙 및 코드 품질 리뷰어: 준법 감시관
+
+![image_13](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*B11xN8I4bhzpCF6qwfFYHw.png)
 
 ### 두 개의 순차 게이트
 
@@ -722,6 +751,8 @@ flowchart LR
 ---
 
 ## 14. 테스트 주도 개발: 철의 법칙
+
+![image_14](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*rq5leQylpXPZYqkXmBOjCQ.png)
 
 ### 전문가와 아마추어를 구분하는 규율
 
@@ -796,6 +827,8 @@ flowchart TD
 
 ## 15. 테스팅 안티패턴: 게으른 QA 훈련
 
+![image_15](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*MCX936lJPXtFEelibNYTCQ.png)
+
 TDD가 철의 법칙이라면, `skills/test-driven-development/testing-anti-patterns.md`는 모든 신규 입사자가 첫날 시청하는 교육 비디오다. 엔지니어가 좋아 보이지만 아무것도 증명하지 못하는 테스트를 작성하는 특정 방식들 - 전체 조직에 걸쳐 테스트 스위트에 대한 신뢰를 파괴하는 패턴 - 을 문서화한다.
 
 파일은 세 가지 고유의 철의 법칙으로 시작한다. 목 동작을 절대 테스트하지 마라. 프로덕션 클래스에 테스트 전용 메서드를 절대 추가하지 마라. 의존성을 이해하지 않고 절대 목을 사용하지 마라.
@@ -842,6 +875,8 @@ flowchart LR
 ---
 
 ## 16. 체계적 디버깅: 포렌식 엔지니어링
+
+![image_16](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*N3EcDhInmLO7B21ZeC1z9w.png)
 
 ### 두 가지 유형의 디버거
 
@@ -897,6 +932,8 @@ flowchart TD
 
 ## 17. 근본 원인 추적과 심층 방어
 
+![image_17](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*mRIrB8DcGKfvbKjjlT8SmQ.png)
+
 ### 형사의 도구 세트
 
 근본 원인 추적은 하나의 질문에 답한다. 오류가 여기서 나타났지만, 나쁜 데이터는 어디서 왔는가? 이것은 레벨 1 지원 엔지니어(서버를 재시작하는 사람)와 업스트림 서비스의 잘못된 구성까지 충돌을 추적하는 스태프 엔지니어의 차이다.
@@ -949,6 +986,8 @@ flowchart RL
 ---
 
 ## 18. 완료 전 검증: 최종 사인오프
+
+![image_18](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*w2p97CZhp8OikSJ5SC6ykg.png)
 
 ### 증거 기반 검증
 
@@ -1015,6 +1054,8 @@ flowchart LR
 
 ## 19. 피어 리뷰 미팅: 코드 리뷰 문화
 
+![image_19](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*ybVe4Q29GPPBMv-f4GvsUg.png)
+
 ### 잘 하면 최고, 잘못하면 최악
 
 코드 리뷰는 대부분의 엔지니어링 조직이 문화를 구축하거나 파괴하는 곳이다. 잘 하면 소프트웨어 엔지니어링에서 가장 효과적인 단일 품질 관행이다. 잘못하면 형식적인 고무 도장 또는 정치적 전쟁터가 된다.
@@ -1065,6 +1106,8 @@ flowchart TD
 
 ## 20. Git Worktrees: 생물학적 격리 용기
 
+![image_20](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*klvBdRAhY1AOlXHFqr3p_g.png)
+
 ### 생물학적 격리의 원칙
 
 생물학 실험실에서는 격리 수준이라는 개념이 있다. 연구원이 위험한 병원체로 작업할 때, 점심을 먹는 것과 같은 벤치에서 작업하지 않는다. 음압, 별도의 환기, 에어록이 있는 격리된 챔버에서 작업한다. 원칙은 단순하다. 위험한 작업은 격리된 환경에서 이루어지므로, 무언가 잘못되더라도 피해가 격리된다.
@@ -1109,6 +1152,8 @@ flowchart TD
 ---
 
 ## 21. 개발 브랜치 마무리: 릴리스 엔지니어링
+
+![image_21](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*56TEpWXQp4IH4MxYg6vaWw.png)
 
 ### 가장 만족스럽고 가장 위험한 순간
 
@@ -1163,6 +1208,8 @@ flowchart TD
 ---
 
 ## 22. 스킬 작성 아카데미
+
+![image_22](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*bFX5-CvVctk4UXnkl3Lb6g.png)
 
 ### 프로세스 문서화에 TDD 적용
 
@@ -1222,6 +1269,8 @@ flowchart LR
 
 ## 23. 에이전트와 커맨드: 팀 디렉토리
 
+![image_23](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*kjCMjiF2LvlANyxQmsKm0w.png)
+
 ### 팀 로스터와 현명한 폐기 처리
 
 `agents/` 디렉토리는 팀 로스터다. 현재 하나의 에이전트가 있다. `code-reviewer.md`는 5가지 차원에서 완성된 작업을 평가하는 아키텍처 수준 페르소나를 시니어 코드 리뷰어 서브에이전트로 정의한다.
@@ -1243,17 +1292,29 @@ commands/
 
 ### 유튜브 트랜스크립트 기반 인터랙티브 스킬 상관관계 가이드
 
+![image_24_01](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*uW9jv-mibpHPFOC8y2QNWA.png)
+
 저자는 유튜브 트랜스크립트 모음에서 인터랙티브 스킬 상관관계 비주얼 가이드를 구축하는 실제 작업으로 시스템을 테스트했다.
 
 첫 번째 행동은 경험 많은 시니어가 새 프로젝트 첫날 할 것이다. 탐색. 브레인스토밍 스킬을 호출하고, 프로젝트 구조를 스캔하는 서브에이전트를 파견하고, 어떤 의견을 형성하기 전에 문서를 읽기 시작한다. 계획 없음. 아키텍처 없음. 조용히 무엇이 존재하는지 이해하기.
 
+![image_24_02](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*MpO7KFzM_K8dg6wkd_Z6LQ.png)
+
 탐색이 끝나면 모든 단계가 추적된 전체 브레인스토밍 체크리스트를 할 일 목록으로 만든다. "프로젝트 컨텍스트 탐색"이 이미 체크되어 있다. 이제 "비주얼 컴패니언 제공"으로 넘어간다 - 대부분의 개발자와 Claude Code의 계획 모드조차도 완전히 건너뛸 단계. 에이전트는 다가오는 설계 질문 중 일부가 브라우저에서 시각적으로 더 잘 답변될 것이라고 제안하므로, 단일 명확화 질문을 하기 전에 화이트보드 컴패니언을 제공한다.
+
+![image_24_03](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*XzvlcGFJPSgZYd7EZ1Hr7w.png)
 
 승낙하자마자, 비주얼 컴패니언 서버를 실행하고, localhost URL을 확인하고, 즉시 첫 번째 명확화 질문으로 이동한다. 하지만 질문하기 전에 탐색 중에 발견한 것을 요약한다. 56개의 원시 트랜스크립트, 유형별로 분류된 88개의 위키 페이지, Obsidian 위키링크를 통한 교차 참조 구조. 방향을 요청하기 전에 숙제를 보여준다.
 
+![image_24_04](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*nSKfw_j9uhSUzb5astfprg.png)
+
 이어지는 소크라테스식 질문, 한 번에 하나씩, 정확히 브레인스토밍 스킬이 요구하는 것이다. 각 질문은 이전 답변을 기반으로 한다. 일괄 질문 없음. 다섯 가지 설문이 없다. 하나의 생각 흐름, 깊이 있게 추구된다.
 
+![image_24_05](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*su0uMpTHB_-mfuKxOK5zEA.png)
+
 충분한 이해를 가지게 되면, 코드로 점프하지 않는다. 지식 탐색기를 위한 세 가지 다른 접근법을 보여주는 HTML을 비주얼 컴패니언에 작성한다. 색상으로 코딩되고, 드래그 가능하고, 확대 축소 가능하고, 세부 사항을 위해 클릭 가능한 완전한 인터랙티브 목업. 단 한 줄의 프로덕션 코드도 존재하기 전에 승인을 위한 설계를 제시하는 것이다.
+
+![image_24_06](https://miro.medium.com/v2/resize:fit:2000/format:webp/1*34gVHtMT3X-dHRu1XFZzhw.png)
 
 그 지점까지의 전체 세션은 순수한 사고였다. 구현 없음. 스캐폴딩 없음. "프로젝트 구조를 설정하자"가 없었다. 코드베이스를 탐색하고, 집중된 질문을 하고, 인간의 승인을 위한 시각적 접근법을 제시한 에이전트 - 시니어 스태프 엔지니어가 설계 회의를 운영하는 정확한 방식.
 
