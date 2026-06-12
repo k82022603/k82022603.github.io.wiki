@@ -5,7 +5,7 @@
 -->
 
 
-# 쓰레드-에이전트공장(Threads Agent Factory)
+# 쓰레드-에이전트공장(Threads Agent Factory) [#](https://claude.ai/public/artifacts/ac70cfea-c283-4c56-b6d6-6c14354cab0f)
 
 **소셜 실사용에서 AI 에이전트를 자동 제조·검증·출시하는 자가성장 파이프라인**
 
