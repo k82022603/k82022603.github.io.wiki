@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-12 01:00:00
-@categories: AI, Claude
+@categories: AI, Claude Fable 5
 @tags: AI, claude-mythos, Fable-5, Anthropic, ai-guardrails, GPT-5.5, Claude.write
 -->
+
 
 # Claude Fable 5 실사용 후기 분석 — Mythos 클래스 모델의 첫 공개 배포 [#](https://claude.ai/public/artifacts/f6e1cda6-68af-450b-a77e-1a43b33dc226)
 
