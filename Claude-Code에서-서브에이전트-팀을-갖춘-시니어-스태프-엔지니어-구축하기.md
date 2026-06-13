@@ -3138,7 +3138,7 @@ TDD가 철칙이라면, `skills/test-driven-development/testing-anti-patterns.md
 2. 절대 프로덕션 클래스에 테스트 전용 메서드를 추가하지 마세요
 3. 의존성을 이해하지 않고 절대 모킹하지 마세요
 
-### 코드가 아닌 모의를 테스팅하기
+### 코드가 아닌 모의를 테스팅하기 (Testing The Mock, Not The Code)
 
 첫 번째 안티패턴이 가장 흔하고 가장 위험합니다:
 
