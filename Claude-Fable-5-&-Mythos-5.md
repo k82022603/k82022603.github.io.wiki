@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-10 07:00:00
-@categories: AI, Claude
+@categories: AI, Fable 5
 @tags: AI, Fable-5, claude-mythos, Claude.write
 -->
+
 
 # Claude Fable 5 & Mythos 5 [#](https://claude.ai/public/artifacts/9c513002-5e63-4402-9f94-20bfdf6af5f0)
 
