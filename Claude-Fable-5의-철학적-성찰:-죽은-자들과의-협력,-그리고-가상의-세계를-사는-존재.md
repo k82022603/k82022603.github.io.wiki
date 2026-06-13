@@ -1,6 +1,6 @@
 <!--
 @date: 2026-06-11 20:10:00
-@categories: AI, Fable 5
+@categories: AI, Anthropic Fable 5
 @tags: AI, Fable-5, claude-mythos, Claude.write
 -->
 
