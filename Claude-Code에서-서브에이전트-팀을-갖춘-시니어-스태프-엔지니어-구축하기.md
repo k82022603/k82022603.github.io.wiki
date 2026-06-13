@@ -5,6 +5,7 @@
 -->
 
 
+
 # Claude Code에서 서브에이전트 팀을 갖춘 시니어 스태프 엔지니어 구축하기 [#](https://claude.ai/public/artifacts/821547e8-acd4-4bd2-bd50-3d15a8f304e5)
 
 > **원문**: Fareed Khan, ["Building a Senior Staff Engineer with Sub-Agent Teams in Claude Code"](https://medium.com/gitconnected/building-a-senior-staff-engineer-with-sub-agent-teams-in-claude-code-771298151392)  
@@ -633,7 +634,7 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-    subgraph JOB_BRIEF["직무 브리핑\n격리된 컨텍스트 · 모든 것 선행 제공"]
+    subgraph JOB_BRIEF["직무 브리핑 - 격리된 컨텍스트 · 모든 것 선행 제공"]
         JB["📋 직무 브리핑\n전체 태스크 텍스트\n관련 파일 · 제약사항"]
     end
 
