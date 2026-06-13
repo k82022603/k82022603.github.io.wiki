@@ -1,6 +1,6 @@
 <!--
 @date: 2026-06-12 07:50:00
-@categories: AI, Claude
+@categories: AI, Claude Fable 5
 @tags: AI, claude-code, Fable-5, Anthropic, safety-classifiers, prompt-engineering, Harness, Claude.write
 -->
 
