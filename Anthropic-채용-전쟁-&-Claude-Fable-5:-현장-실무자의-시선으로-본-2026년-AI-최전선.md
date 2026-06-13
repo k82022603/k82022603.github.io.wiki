@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-12 07:40:00
-@categories: AI, Material
+@categories: AI, Claude Fable 5
 @tags: AI, claude-code, Fable-5, Anthropic, Claude.write
 -->
+
 
 # Anthropic 채용 전쟁 & Claude Fable 5: 현장 실무자의 시선으로 본 2026년 AI 최전선 [#](https://claude.ai/public/artifacts/a085711e-3b48-449c-87ba-d5739f787b70)
 
