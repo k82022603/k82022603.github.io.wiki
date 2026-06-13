@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-31 10:00:00
 @categories: AI, Harness
-@tags: AI, agent-harness, harness-engineering, harness-interface, harness-infrastructure, Claude.write
+@tags: AI, ai-research-papers, agent-harness, harness-engineering, harness-interface, harness-infrastructure, Claude.write
 -->
+
 
 
 # 쉽게 읽는 「Code as Agent Harness」 논문 해설 [#](https://claude.ai/public/artifacts/6fef1707-f70c-42b3-9edf-4469d405a4c9)
