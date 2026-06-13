@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-06 01:00:00
 @categories: AI, 중국 AI 미래지도
-@tags: AI, 중국AI미래지도, PhoneWorld, Tencent, mobile-agents, human-in-the-loop, Claude.write
+@tags: AI, 중국AI미래지도, ai-research-papers, PhoneWorld, Tencent, mobile-agents, human-in-the-loop, Claude.write
 -->
+
 
 
 
