@@ -898,7 +898,7 @@ flowchart TD
 
 ## 17. 근본 원인 추적과 심층 방어
 
-### 형사의 도구 세트
+### 형사의 도구 세트 (The Detective’s Toolkit)
 
 근본 원인 추적은 하나의 질문에 답한다. 오류가 여기서 나타났지만, 나쁜 데이터는 어디서 왔는가? 이것은 레벨 1 지원 엔지니어(서버를 재시작하는 사람)와 업스트림 서비스의 잘못된 구성까지 충돌을 추적하는 스태프 엔지니어의 차이다.
 
@@ -906,7 +906,7 @@ flowchart TD
 
 ```mermaid
 flowchart RL
-    subgraph LEVEL5["Level 5: 소스\n테스트 설정 · 빈 값"]
+    subgraph LEVEL5["Level 5: 소스 - 테스트 설정 · 빈 값"]
         L5["🎯 setupCoreTest()가\n{ tempDir: '' }를 반환"]
     end
 
@@ -3226,7 +3226,8 @@ Cloudflare 같은 회사에서, 프로덕션 장애가 발생하면 랜덤 수�
 
 ![근본 원인 추적](https://miro.medium.com/v2/resize:fit:2000/1*mRIrB8DcGKfvbKjjlT8SmQ.png)
 
-### 탐정의 툴킷
+### 탐정의 툴킷 (The Detective’s Toolkit)
+
 
 > 근본 원인 추적은 하나의 질문에 답합니다: **오류가 여기에 있는데, 나쁜 데이터는 어디서 왔는가?**
 
