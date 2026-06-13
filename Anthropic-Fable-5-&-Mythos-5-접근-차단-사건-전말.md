@@ -1,6 +1,6 @@
 <!--
 @date: 2026-06-13 15:00:00
-@categories: AI, Fable 5
+@categories: AI, Anthropic Fable 5
 @tags: AI, claude-mythos, Fable-5, Anthropic, Promoting-Advanced-Artificial-Intelligence-Innovation-and-Security, Anthropic Department-of-War, Claude.write
 -->
 
