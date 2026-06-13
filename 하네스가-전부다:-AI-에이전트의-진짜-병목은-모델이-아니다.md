@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-01 12:10:00
 @categories: AI, Harness
-@tags: AI, ai-agent, complete-designed-environment, ACI, agent-computer-interface, Anthropic, OpenA,I harness-engineering, awesome-agent-harness, life-harness, Claude.write
+@tags: AI, ai-agent, complete-designed-environment, ACI, agent-computer-interface, Anthropic, OpenAI, harness-engineering, agent-harness, life-harness, Claude.write
 -->
+
 
 
 # 하네스가 전부다: AI 에이전트의 진짜 병목은 모델이 아니다[#](https://claude.ai/public/artifacts/e9b6be4a-762a-4b12-8230-42327b42677b)
