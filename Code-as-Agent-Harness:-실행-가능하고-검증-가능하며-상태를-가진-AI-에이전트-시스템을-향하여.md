@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-30 21:00:00
 @categories: AI, Harness
-@tags: AI, agent-harness, harness-engineering, harness-interface, harness-infrastructure, Claude.write
+@tags: AI, ai-research-papers, agent-harness, harness-engineering, harness-interface, harness-infrastructure, Claude.write
 -->
+
 
 # Code as Agent Harness: 실행 가능하고 검증 가능하며 상태를 가진 AI 에이전트 시스템을 향하여
 
