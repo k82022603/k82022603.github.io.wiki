@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-12 06:30:00
-@categories: AI, Claude
+@categories: AI, Claude Fable 5
 @tags: AI, claude-code, Fable-5, Anthropic, Claude.write
 -->
+
 
 
 # Claude Fable 5 완전 분석: 두 줄짜리 프롬프트로 만드는 3D 게임의 시대 [#](https://claude.ai/public/artifacts/c48a0bb5-21dc-4db5-a9ba-69bdb8e85e31)
