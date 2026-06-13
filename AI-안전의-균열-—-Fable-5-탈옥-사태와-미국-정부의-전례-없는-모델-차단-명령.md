@@ -1,7 +1,7 @@
 <!--
 @date: 2026-06-13 20:00:00
 @categories: AI, Claude Fable 5
-@tags: AI, claude-mythos, Fable-5, Anthropic, Promoting-Advanced-Artificial-Intelligence-Innovation-and-Security, Anthropic Department-of-War, Jailbreak, Pack-Hunt, Claude.write
+@tags: AI, claude-mythos, Fable-5, Anthropic, Promoting-Advanced-Artificial-Intelligence-Innovation-and-Security, Anthropic Department-of-War, Jailbreak, Pack-Hunt, Amazon, Claude.write
 -->
 
 
