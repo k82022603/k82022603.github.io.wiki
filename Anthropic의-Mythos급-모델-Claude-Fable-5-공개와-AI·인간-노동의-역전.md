@@ -11,6 +11,7 @@
 >
 > **기반 자료**: Anthropic 공식 발표(2026-06-09), Threads 현장 반응([editor_soo](https://www.threads.com/@editor_soo/post/DZeW5BYk50w), [hyeyum_people]( https://www.threads.com/@hyeyum_people/post/DZeZqUFmYFW), [aychan3927]( https://www.threads.com/@aychan3927/post/DZeaAhWD9Ep)), TechCrunch, The Hacker News, IT Pro, Claude API 공식 문서, WinCentral 프롬프팅 가이드 외
 
+
 ---
 
 ## 목차
