@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-15 07:00:00
 @categories: AI, Hermes Agent 
-@tags: AI, Opik, Ollie, self-correction, Comet, Harness, harness-engineering, agent-harness,  ai-agent,, hermes-agent, opik-mcp, Claude.write
+@tags: AI, Opik, Ollie, self-correction, Comet, Harness, harness-engineering, agent-harness,  ai-agent, hermes-agent, opik-mcp, Claude.write
 -->
+
 
 # Opik의 자가복구 루프, Hermes Agent로 구현하기 — 가능성 검토와 아키텍처 설계 [#](https://claude.ai/public/artifacts/315c6536-042a-4c75-9be7-f2279766347a)
 
