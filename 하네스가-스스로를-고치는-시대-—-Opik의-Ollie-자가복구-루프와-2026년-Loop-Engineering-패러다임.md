@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-14 15:00:00
 @categories: AI, Harness 
-@tags: AI, Opik, Comet, Harness, harness-engineering, agent-harness, loop-engineering, LLM-as-a-judge, agent-sandbox, agent-optimizer, cost-intelligence, Claude.write
+@tags: AI, Opik, Ollie, Comet, self-correction, Harness, harness-engineering, agent-harness, loop-engineering, LLM-as-a-judge, agent-sandbox, agent-optimizer, cost-intelligence, Claude.write
 -->
+
 
 # 하네스가 스스로를 고치는 시대 — Opik의 Ollie 자가복구 루프와 2026년 'Loop Engineering' 패러다임 [#](https://claude.ai/public/artifacts/a7183d1e-20c6-44e4-ad01-13449f15f6a6)
 
