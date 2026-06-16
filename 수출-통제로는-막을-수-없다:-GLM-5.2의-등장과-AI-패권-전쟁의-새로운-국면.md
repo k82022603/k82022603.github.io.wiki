@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-15 23:10:00
 @categories: AI, Model
-@tags: AI, GLM, open-source-model, ai-sovereignty, Fable-5, Promoting-Advanced-Artificial-Intelligence-Innovation-and-Security, Claude.write
+@tags: AI, GLM-5.2, open-source-model, ai-sovereignty, Fable-5, Promoting-Advanced-Artificial-Intelligence-Innovation-and-Security, Claude.write
 -->
+
 
 
 # 수출 통제로는 막을 수 없다: GLM 5.2의 등장과 AI 패권 전쟁의 새로운 국면 [#](https://claude.ai/public/artifacts/84bff0ae-634e-4341-9de8-e2342e1a5196)
