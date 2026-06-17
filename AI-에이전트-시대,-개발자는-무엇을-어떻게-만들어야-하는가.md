@@ -1,3 +1,10 @@
+<!--
+@date: 2026-06-17 20:20:00
+@categories: AI, Material  
+@tags: AI, ai-agent, developer-identity, MCP, harness-engineering, multi-agent-orchestration,  ai-observability, vertical-ai, coding-agents, spec-first, feedback-loops, tool-consumer, tool-builder, system-designer, Claude.write
+-->
+
+
 # AI 에이전트 시대, 개발자는 무엇을 어떻게 만들어야 하는가 [#](https://claude.ai/public/artifacts/d8f3c0e5-8adf-401c-bd2a-0c9cdfdddf64)
 
 > 2026년, 소프트웨어 개발의 본질이 바뀌고 있다. 코드를 타이핑하던 손이 에이전트를 설계하는 손으로 바뀌는 전환점에서, 무엇을 만들고 어떻게 만들 것인가를 정리한다.
