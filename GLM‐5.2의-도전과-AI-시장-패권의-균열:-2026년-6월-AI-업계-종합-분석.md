@@ -493,4 +493,4 @@ GLM-5.2의 성과가 인상적인 것은 사실이지만, 몇 가지 중요한 �
 - codersera.com: "GLM 5.2 Release — 1M Context, Coding-First" (2026.06.13)
 - eciks.org: "Z.ai's new 753B-parameter GLM-5.2 outperforms OpenAI's GPT-5.5" (2026.06.17)
 - Ramp AI Index (2026.05): 미국 기업 AI 채택 현황
-- Threads 포스트: @roach_log, @uljirang, @vibe_make_r, @svy.04, @claudeduck.kr (2026.06.17)
+- Threads 포스트: [@roach_log](https://www.threads.com/@roach_log/post/DZqqHgmAdZ0), [@uljirang]( https://www.threads.com/@uljirang/post/DZqZmPBEkey), [@vibe_make_r]( https://www.threads.com/@vibe_make_r/post/DZq1_jvGfzg), [@svy.04](https://www.threads.com/@svy.04/post/DZqkfPrAUvQ), [@claudeduck.kr]( https://www.threads.com/@claudeduck.kr/post/DZrAuQ1k447) (2026.06.17)
