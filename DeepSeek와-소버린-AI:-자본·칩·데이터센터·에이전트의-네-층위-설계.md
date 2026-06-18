@@ -1,13 +1,17 @@
 <!--
 @date: 2026-06-18 00:30:00
-@categories: AI, Model
-@tags: AI, LLM, DeepSeek, sovereign-ai, DeepSeek-V4, OpenRouter, deepseek-code, Harness, ai-native, Claude.write
+@categories: AI, 중국 AI 미래지도
+@tags: AI, 중국AI미래지도, LLM, DeepSeek, sovereign-ai, DeepSeek-V4, OpenRouter, deepseek-code, Harness, ai-native, Claude.write
 -->
 
 # DeepSeek와 소버린 AI: 자본·칩·데이터센터·에이전트의 네 층위 설계 [#](https://claude.ai/public/artifacts/b9cf279d-0af8-4363-a0af-ad9aa9f9f33d)
 
 > **2026년 6월 기준 최신 정보 기반 분석 리포트**  
 > 소버린 AI(Sovereign AI)란 무엇이며, DeepSeek는 어떻게 그것을 엔지니어링으로 설계하고 있는가
+
+## 관련글
+
+[**소버린 AI의 정수를 보여주는 DeepSeek**](https://www.facebook.com/share/p/1CyfCgy9BY/)
 
 ---
 
