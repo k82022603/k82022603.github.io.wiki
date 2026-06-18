@@ -7,7 +7,7 @@
 # OpenRouter Fusion: 멀티 모델 심의로 프론티어 성능을 초월하다 [#](https://claude.ai/public/artifacts/d176002e-3a43-42b4-bf81-1d2a2d90dcbe)
 
 > 작성일: 2026년 6월 17일  
-> 출처: OpenRouter 공식 블로그, API 문서, DRACO 벤치마크, GeekNews 커뮤니티 토론
+> 출처: [OpenRouter 공식 블로그](https://openrouter.ai/openrouter/fusion), [API 문서]( https://openrouter.ai/docs/api/api-reference/responses/create-responses), DRACO 벤치마크, [GeekNews]( https://news.hada.io/topic?id=30537) 커뮤니티 토론
 
 ---
 
