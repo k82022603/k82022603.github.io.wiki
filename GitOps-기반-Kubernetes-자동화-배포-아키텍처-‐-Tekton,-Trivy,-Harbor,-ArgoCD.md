@@ -4,15 +4,11 @@
 @tags: Kubernetes, GitOps, Tekton, Trivy, Harbor, ArgoCD, Claude.write
 -->
 
-# GitOps 기반 자동화 배포 아키텍처 - Tekton, Trivy, Harbor, ArgoCD [#](https://claude.ai/public/artifacts/45a61712-c917-4536-8802-1786f1388e2e)
-
-> **제안사**: 테크넥서스(TechNexus) | **고객사**: 블루페이은행(BluePay Bank)
-
----
+# GitOps 기반 Kubernetes 자동화 배포 아키텍처 - Tekton, Trivy, Harbor, ArgoCD [#](https://claude.ai/public/artifacts/45a61712-c917-4536-8802-1786f1388e2e)
 
 ## 개요
 
-이 자료는 테크넥서스(TechNexus)가 블루페이은행에 제안한 아키텍처를 기반으로 하며, 핵심 메시지는 다음과 같다.
+이 자료는 블루페이은행의 자동화 배포 아키텍처를 기반으로 하며, 핵심 메시지는 다음과 같다.
 
 > **"GitOps 기반 CI/CD 체계를 통해 자동화된 배포와 표준화된 운영 프로세스로 보안·일관성·안정성을 확보한다."**
 
