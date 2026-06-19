@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-18 00:10:00
 @categories: AI, Model
-@tags: AI, LLM, GLM-5.2, Gajae-Code, Kimi-K2.7, Claude.write
+@tags: AI, LLM, GLM-5.2, gajae-code, Kimi-K2.7, Claude.write
 -->
+
 
 # GLM-5.2의 도전과 AI 시장 패권의 균열: 2026년 6월 AI 업계 종합 분석 [#](https://claude.ai/public/artifacts/9c1116d9-1acf-4dd8-b09d-30c4bfe60d61)
 
