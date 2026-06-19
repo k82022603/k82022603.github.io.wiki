@@ -200,16 +200,16 @@ DeepSeek는 2023년 설립된 중국의 AI 기업이다. DeepSeek V4는 MIT 라�
 ```mermaid
 quadrantChart
     title AI 모델 선택의 딜레마: 성능 vs 비용 vs 지정학적 리스크
-    x-axis 낮은 비용 --> 높은 비용
-    y-axis 낮은 성능 --> 높은 성능
-    quadrant-1 최고지만 비쌈
-    quadrant-2 비싸고 성능 낮음
-    quadrant-3 저렴하고 성능 낮음
-    quadrant-4 성능 좋고 저렴함
-    Claude Opus 4.8: [0.9, 0.88]
-    DeepSeek V4-Pro: [0.2, 0.78]
-    DeepSeek V4-Flash: [0.05, 0.55]
-    GPT-5.5: [0.95, 0.90]
+    x-axis "낮은 비용 --> 높은 비용"
+    y-axis "낮은 성능 --> 높은 성능"
+    quadrant-1 "최고지만 비쌈"
+    quadrant-2 "비싸고 성능 낮음"
+    quadrant-3 "저렴하고 성능 낮음"
+    quadrant-4 "성능 좋고 저렴함"
+    "Claude Opus 4.8": [0.9, 0.88]
+    "DeepSeek V4-Pro": [0.2, 0.78]
+    "DeepSeek V4-Flash": [0.05, 0.55]
+    "GPT-5.5": [0.95, 0.90]
 ```
 
 *성능 수치는 SWE-bench 등 공개 벤치마크 기반 상대적 비교이며, 절대적 평가가 아님*
