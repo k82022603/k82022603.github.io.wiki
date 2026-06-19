@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-03 20:10:00
 @categories: AI, RAG & Knowledge Retrieval
-@tags: AI, AndrejKarpathy, RAG, llm-wiki, Obsidian, Lint, Heal, cli-tools, Autoresearch, Markdown, single-source-of-truth, compounding-structure, Inspectability, tool-agnosticism, deep-research, llm-knowledge-base-system, Claude.write
+@tags: AI, AndrejKarpathy, RAG, llm-wiki, Obsidian, Lint, Heal, cli-tools, Autoresearch, Markdown, source-of-truth, compounding-structure, Inspectability, tool-agnosticism, deep-research, llm-knowledge-base-system, Claude.write
 -->
+
 
 
 # Karpathy의 LLM 지식 베이스 아키텍처: 날 것의 데이터를 살아있는 위키로 [#](https://claude.ai/public/artifacts/4aea13de-999a-4bd7-84e2-9cf6e8eb641a)
