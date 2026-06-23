@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-22 01:00:00
 @categories: AI, Harness 
-@tags: AI, LazyCodex, Oh-My-OpenAgent, OmO, codex-cli, GPT-5.5-Codex, Ultracode, Claude.write
+@tags: AI, LazyCodex, oh-my-openagent, OmO, codex-cli, GPT-5.5-Codex, Ultracode, Claude.write
 -->
+
 
 
 # LazyCodex & Oh-My-OpenAgent(OmO) [#](https://claude.ai/public/artifacts/f6359e4d-1928-40cb-b5f5-a6748af14699)
