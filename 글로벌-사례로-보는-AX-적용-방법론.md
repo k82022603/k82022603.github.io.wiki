@@ -6,6 +6,15 @@
 
 # 글로벌 사례로 보는 AX 적용 방법론 [#](https://claude.ai/public/artifacts/24ccf2d9-3ab8-4cc2-b0d0-06210d2c8d38)
 
+> 
+> https://www.threads.com/@doroonja/post/DZwtTTQDjvC
+> 
+> AX를 AI를 통한 업무 자동화로 생각하는 경우가 많아보여. AX는 AI 에이전트를 직원이나 동료로 두고 같이 업무하는 환경이 되는거야. 즉, 에이전트 동료가 처음에는 A 일을 하지만 점점 B,C를 할 수 있어야 해.
+> 
+> 혹 AX 컨설팅 받았는데 결과가 확장 불가능한 형태면 잘못된거니 환불 받자
+> 
+
+
 ## 목차
 
 1. 들어가며
