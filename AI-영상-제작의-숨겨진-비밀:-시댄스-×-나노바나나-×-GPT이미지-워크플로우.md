@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-20 10:00:00
-@categories: AI, Material 
+@categories: AI, AI Video/Image 
 @tags: AI, ai-video, Seedance, Nano-Banana, GPT, ChatGPT-image, Claude.write
 -->
+
 
 
 # AI 영상 제작의 숨겨진 비밀: 시댄스 × 나노바나나 × GPT이미지 워크플로우 [#](https://claude.ai/public/artifacts/25d11d7d-1df6-4de3-8d99-5bb36d1b514a)
