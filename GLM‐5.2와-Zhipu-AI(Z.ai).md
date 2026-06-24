@@ -4,10 +4,9 @@
 @tags: AI, GLM-5.2, Zhipu-AI, IndexShare, long-horizon-coding, Claude.write
 -->
 
-
-
 # GLM-5.2와 Zhipu AI(Z.ai) [#](https://claude.ai/public/artifacts/66a8544a-16b6-40ce-8c6b-3b16b51288c1)
-> **2026년 6월 기준 | AI 지능지수 오픈웨이트 1위 모델 & 홍콩 증시 초대형 이슈**
+
+> **2026년 6월 기준 AI 지능지수 오픈웨이트 1위 모델 & 홍콩 증시 초대형 이슈**
 
 ## 관련글
 
