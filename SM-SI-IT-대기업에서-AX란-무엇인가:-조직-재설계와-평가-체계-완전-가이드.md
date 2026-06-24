@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-16 07:00:00
 @categories: AI, AX (AI Transformation) 
-@tags: AI, ai-transformation, ai-native, conway-law, DevOps-AX, reverse-conway-maneuver, vibe-coding, team-topologies, 10x-developer, Claude.write
+@tags: AI, ai-transformation, ai-native, conway-law, DevOps-AX, reverse-conway-maneuver, vibe-coding, team-topologies, 10x-developer, ax-squad, Claude.write
 -->
+
 
 # SM/SI IT 대기업에서 AX란 무엇인가: 조직 재설계와 평가 체계 완전 가이드 [#](https://claude.ai/public/artifacts/5be4f99c-69fc-4658-836e-82097f1fce7d)
 
