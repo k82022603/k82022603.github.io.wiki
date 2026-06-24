@@ -1,12 +1,17 @@
 <!--
 @date: 2026-06-24 00:30:00
 @categories: AI, Model 
-@tags: AI, GLM-5.2, Zhipu-AI, IndexShare, Claude.write
+@tags: AI, GLM-5.2, Zhipu-AI, IndexShare, long-horizon-coding, Claude.write
 -->
+
 
 
 # GLM-5.2와 Zhipu AI(Z.ai) [#](https://claude.ai/public/artifacts/66a8544a-16b6-40ce-8c6b-3b16b51288c1)
 > **2026년 6월 기준 | AI 지능지수 오픈웨이트 1위 모델 & 홍콩 증시 초대형 이슈**
+
+## 관련글
+
+[**이번 주 AI 최대 쇼크는, 중국의 GLM 5.2 모델 발표다**](https://www.facebook.com/share/p/1GwfK6hpxb/)
 
 ---
 
