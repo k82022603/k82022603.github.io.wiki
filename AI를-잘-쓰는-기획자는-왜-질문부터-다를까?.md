@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-04 11:40:00
 @categories: AI, Material
-@tags: AI, Designer, Prompt, Claude.write
+@tags: AI, Planner, Prompt, Claude.write
 -->
+
 
 # AI를 잘 쓰는 기획자는 왜 질문부터 다를까?
 > 낯선 도메인에 던져진 서비스 기획자가 실무에서 배운 프롬프트 업그레이드
