@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-21 19:00:00 +0900
 @categories: AI, Material
-@tags: AI, Material, Essence-of-Essence, Claude.write
+@tags: AI, web-design, web-planning, Material, Essence-of-Essence, Claude.write
 -->
+
 
 # 웹기획·웹디자인을 위한 에센스 오브 에센스(Essence of Essence) 실전 가이드
 
