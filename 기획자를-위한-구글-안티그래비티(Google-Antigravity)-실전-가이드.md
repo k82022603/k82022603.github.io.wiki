@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-22 20:00:00 +0900
 @categories: AI, Antigravity 
-@tags: AI, Antigravity,  design-system, Guide, Claude.write
+@tags: AI, Planner, Antigravity, Planning, design-system, Guide, Claude.write
 -->
+
 
 # 기획자를 위한 구글 안티그래비티(Google Antigravity) 실전 가이드 [#](https://claude.ai/public/artifacts/83b95ca5-1df9-400a-b904-cb038776937a)
 
