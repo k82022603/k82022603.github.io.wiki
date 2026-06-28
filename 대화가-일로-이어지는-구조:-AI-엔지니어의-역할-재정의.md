@@ -1,7 +1,7 @@
 <!--
 @date: 2026-06-28 10:50:00
 @categories: AI, Material 
-@tags: AI, ai-engineer, Claude.write
+@tags: AI, ai-engineer, 단상, Claude.write
 -->
 
 
