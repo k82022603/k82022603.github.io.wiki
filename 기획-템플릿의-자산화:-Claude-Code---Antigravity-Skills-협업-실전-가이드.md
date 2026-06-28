@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-21 19:30:00 +0900
 @categories: AI, Claude Code & Google Antigravity
-@tags: AI,  claude-code, Antigravity,  design-system, Essence-of-Essence, Claude.write
+@tags: AI, Planning, claude-code, Antigravity,  design-system, Essence-of-Essence, Claude.write
 -->
+
 
 
 # 기획 템플릿의 자산화: Claude Code + Antigravity Skills 협업 실전 가이드 [#](https://claude.ai/public/artifacts/a50bedb3-6706-4f00-8707-1fffe1ca77ce)
