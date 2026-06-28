@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-04 11:50:00
 @categories: AI, Codex vs Claude Code
-@tags: AI, Designer, Prompt, Codex, claude-code, Cowork, Claude.write
+@tags: AI, Planner, Prompt, Codex, claude-code, Cowork, Claude.write
 -->
+
 
 
 # Codex vs Claude Code / Cowork — 서비스 기획자를 위한 프롬프트 전략 비교 [#](https://claude.ai/public/artifacts/bfb5a325-365f-47d6-a649-3db28a364e8b)
