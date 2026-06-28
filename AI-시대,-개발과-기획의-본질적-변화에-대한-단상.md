@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-20 20:00:00 +0900
 @categories: AI, Material
-@tags: AI, vibe-coding, Claude.write
+@tags: AI, vibe-coding, PM, Planner, Claude.write
 -->
+
 
 # AI 시대, 개발과 기획의 본질적 변화에 대한 단상 [#](https://claude.ai/public/artifacts/4aaf359f-788c-470f-a83e-0c51b79700d6)
 
