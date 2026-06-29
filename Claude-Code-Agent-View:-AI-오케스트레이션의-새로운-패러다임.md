@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-14 07:30:00
 @categories: AI, Claude Code
-@tags: AI, agent-view, claude-agent, supervisor-process, Worktrees, Claude.write
+@tags: AI, agent-view, claude-agent, Supervisor, Worktrees, Claude.write
 -->
+
 
 
 # Claude Code Agent View: AI 오케스트레이션의 새로운 패러다임 [#](https://claude.ai/public/artifacts/5777761f-7f42-4a28-89e2-7e303a0ba0bd)
