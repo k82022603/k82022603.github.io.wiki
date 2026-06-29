@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-04 20:00:00
 @categories: AI, Platform & Framework
-@tags: AI, agentic-platform, Oreo, ReKA, sLLM, LoRA, A2A, AgenticOps, Ralph, Claude.write
+@tags: AI, agentic-platform, Oreo, ReKA, sLLM, LoRA, A2A, AgenticOps, Ralph, 단상, Claude.write
 -->
+
 
 # Oreo Enterprise Agentic AI Platform: 계약 기반 에이전트 운영 체계 [#](https://claude.ai/public/artifacts/b8982671-0a4b-4539-8fa5-bbe4c9b0d800)
 
