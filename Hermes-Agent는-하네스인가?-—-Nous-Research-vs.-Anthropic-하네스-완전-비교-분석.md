@@ -1,8 +1,10 @@
 <!--
 @date: 2026-06-05 01:00:00
 @categories: AI, Harness
-@tags: AI, Harness, agent-harness, hermes-agent, Nous-Research, Anthropic , claude-code, claude-managed-agents, claude-cowork, claude-agent-sdk, claude-design, OpenClaw, LangGraph, DeepAgents , LangSmith, Claude.write
+@tags: AI, Harness, agent-harness, hermes-agent, Nous-Research, Anthropic , claude-code, claude-managed-agents, claude-cowork, claude-agent-sdk, claude-design, OpenClaw, LangGraph, deep-agents , LangSmith, Claude.write
 -->
+
+
 
 # Hermes Agent는 하네스인가? — Nous Research vs. Anthropic 하네스 완전 비교 분석 [#](https://claude.ai/public/artifacts/68f1a586-0d83-4f14-947a-034f3ccf061b)
 
