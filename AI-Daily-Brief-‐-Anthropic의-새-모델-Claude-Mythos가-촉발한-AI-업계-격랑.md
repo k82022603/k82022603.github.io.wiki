@@ -1,8 +1,10 @@
 <!--
 @date: 2026-04-02 20:30:00
 @categories: AI, Material
-@tags: AI, Anthropic, claude-mythos, Capybara, claude-code-source-leak, Gemini, shopify-tinker, OpenAI, Codex, adult-mode, IPO, Claude.write
+@tags: AI, Anthropic, claude-mythos, Capybara, claude-code-source-leak, Gemini, Shopify, OpenAI, Codex, adult-mode, IPO, Claude.write
 -->
+
+
 
 # AI Daily Brief - Anthropic의 새 모델 Claude Mythos가 촉발한 AI 업계 격랑 [#](https://claude.ai/public/artifacts/f5797a50-86fc-40b8-91be-784b6ecbe547)
 
