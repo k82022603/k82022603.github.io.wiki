@@ -4,6 +4,7 @@
 @tags: AI, Harness, GLM-5.2, claude-tag, LangChain, LangGraph, deep-agents, Claude.write
 -->
 
+
 # GLM 5.2 기반 "Claude Tag" 동등 하네스 구현 설계서 [#](https://claude.ai/public/artifacts/2db03c73-eedb-41df-9e03-ef351347dff1)
 ## LangChain + LangGraph + Deep Agents 오픈소스 스택으로 팀 AI 구현하기
 
@@ -863,8 +864,8 @@ async def deep_agent_plan(task_description: str, llm) -> list:
 
 Deep Agents는 SKILL.md 파일을 통해 특화된 도메인 지식을 동적으로 로드한다. 회사 고유의 업무 프로세스를 SKILL.md로 정의하면 에이전트가 자동으로 적용한다.
 
+`skills/slack-channel-agent/SKILL.md`
 ```markdown
-<!-- skills/slack-channel-agent/SKILL.md -->
 ---
 name: slack-channel-agent
 description: >
