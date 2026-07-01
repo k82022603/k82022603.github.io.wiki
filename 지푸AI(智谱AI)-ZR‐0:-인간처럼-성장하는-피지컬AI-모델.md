@@ -1,7 +1,7 @@
 <!--
 @date: 2026-07-01 20:00:00
 @categories: AI, 중국 AI 미래지도
-@tags: AI, 중국AI미래지도, Z.ai, ZR-0, ECoT, cross-embodiment-transfer, Claude.write
+@tags: AI, 중국AI미래지도, physical-ai, Z.ai, ZR-0, ECoT, cross-embodiment-transfer, Claude.write
 -->
 
 
