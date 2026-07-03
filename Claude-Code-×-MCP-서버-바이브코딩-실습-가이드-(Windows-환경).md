@@ -1,8 +1,9 @@
 <!--
 @date: 2026-07-02 21:00:00
 @categories: AI, Claude Code
-@tags: AI, MCP, Windows, Claude.write
+@tags: AI, claude-code, MCP, Windows, Claude.write
 -->
+
 
 # Claude Code × MCP 서버 바이브코딩 실습 가이드 (Windows 환경) [#](https://claude.ai/public/artifacts/30c60645-6455-4696-8aac-dccee4ee2b7f)
 
