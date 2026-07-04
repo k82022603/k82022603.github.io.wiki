@@ -1,3 +1,10 @@
+<!--
+@date: 2026-07-04 09:10:00
+@categories: AI, Harness
+@tags: AI, Harness, harness-engineering, Medium, Claude.write
+-->
+
+
 # 하네스 엔지니어링 개념편 심층 해설: 왜 당신의 AI 에이전트는 계속 실패하는가 [#](https://claude.ai/public/artifacts/d1c0b4e3-15f7-4f2f-90a5-ad01efbd2ff2)
 
 - 원문: Nick T. (Ph.D.), "Harness Engineering: Understand this will make your AI Agent performs better than 80% of others", ai.plainenglish.io, 2026-04-06
