@@ -1,7 +1,7 @@
 <!--
 @date: 2026-06-25 07:10:00
 @categories: AI, Claude
-@tags: AI, claude-tag, hermes-agent, Slack, Claude.write
+@tags: AI, claude-tag, hermes-agent, Slack, ambient-behavior, Claude.write
 -->
 
 
