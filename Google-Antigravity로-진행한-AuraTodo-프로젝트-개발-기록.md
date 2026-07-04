@@ -1,8 +1,9 @@
 <!--
 @date: 2026-07-04 09:00:00
 @categories: AI, Antigravity
-@tags: AI, Antigravity, Guide, harness-engineering, Claude.write
+@tags: AI, Antigravity, vibe-coding, harness-engineering, Claude.write
 -->
+
 
 
 # Google Antigravity로 진행한 "AuraTodo" 프로젝트 개발 기록 [#](https://claude.ai/public/artifacts/8671d5d1-6f7a-4244-a270-0861a3fd9f23)
