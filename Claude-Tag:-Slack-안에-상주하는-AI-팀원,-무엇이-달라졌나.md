@@ -1,8 +1,9 @@
 <!--
 @date: 2026-07-04 12:30:00
 @categories: AI, Claude
-@tags: AI, claude-tag, Slack, Claude.write
+@tags: AI, claude-tag, Slack, BorisCherny, Multiplayer, Memory, ambient-behavior, asynchronous-work, Claude.write
 -->
+
 
 
 
