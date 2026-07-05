@@ -7,9 +7,9 @@
 
 # 헤르메스 에이전트(Hermes Agent)를 둘러싼 가장 위험한 오해 — "알아서 똑똑해진다"는 착각과 실제 작동 원리 [#]()
 
-> 작성 기준일: 2026년 7월 5일
-> 분석 대상 원문: Threads, @hyun_dah, 게시물 링크(DaXHrYVASVy) — "헤르메스를 두고 가장 위험한 오해"
-> 검증 방법: Nous Research 공식 문서(hermes-agent.nousresearch.com), GitHub 저장소(NousResearch/hermes-agent) 릴리스 노트, 그리고 다수의 독립 기술 분석 글을 교차 대조하여 작성함
+- 작성 기준일: 2026년 7월 5일
+- 분석 대상 원문: Threads, @hyun_dah, 게시물 링크(DaXHrYVASVy) — "헤르메스를 두고 가장 위험한 오해"
+- 검증 방법: Nous Research 공식 문서(hermes-agent.nousresearch.com), GitHub 저장소(NousResearch/hermes-agent) 릴리스 노트, 그리고 다수의 독립 기술 분석 글을 교차 대조하여 작성함
 
 > 
 > https://www.threads.com/@hyun_dah/post/DaXHrYVASVy
