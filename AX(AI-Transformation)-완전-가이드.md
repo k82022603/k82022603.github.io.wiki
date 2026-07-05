@@ -10,7 +10,6 @@
 
 > **대상 독자**: AI·IT 분야 입문자, AX 전략을 처음 접하는 실무자  
 > **출처 및 근거**: Deloitte State of AI 2026, Harvard Business Review(2026.03), RAND Corporation, Databricks Blog(2026.05) 등 공개된 최신 연구 자료  
-> **작성일자**: 2026-07-01
 
 ## 관련글
 
