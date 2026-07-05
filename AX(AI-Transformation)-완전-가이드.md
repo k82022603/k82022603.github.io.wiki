@@ -1,8 +1,11 @@
 <!--
 @date: 2026-07-05 09:10:00
-@categories: AX (AI Transformation) 
+@categories: AI, AX (AI Transformation) 
 @tags: AI, Harness, harness-engineering, ai-talent, Claude.write
 -->
+
+
+
 
 
 # AX(AI Transformation) 완전 가이드 [#](https://claude.ai/public/artifacts/34203458-36ee-42a2-81b6-a65f09789d7e)
