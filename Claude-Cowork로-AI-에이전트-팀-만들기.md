@@ -4,9 +4,10 @@
 @tags: AI, Cowork, claude-cowork, ai-agent, Claude.write
 -->
 
+
 # Claude Cowork로 AI 에이전트 팀 만들기 [#](https://claude.ai/public/artifacts/9ac52d4e-08f5-43b8-9c8e-c71d3e7181f2)
 
-> 이 문서는 Khairallah AL-Awady(X 계정 @eng_khairallah1)가 게시한 ["How to Build Your First Team of AI Agents Using Claude (Full Course)"](https://x.com/eng_khairallah1/status/2074410155689542072) 가이드를 원문 그대로 정리하고, Claude Cowork의 공식 문서·발표 자료를 웹 검색으로 확인해 사실관계를 대조한 자료입니다. 확인되지 않거나 과장된 부분은 추측하지 않고 그대로 "확인 불가" 또는 "실제와 다름"으로 표시했습니다.
+이 문서는 Khairallah AL-Awady(X 계정 @eng_khairallah1)가 게시한 ["How to Build Your First Team of AI Agents Using Claude (Full Course)"](https://x.com/eng_khairallah1/status/2074410155689542072) 가이드를 원문 그대로 정리하고, Claude Cowork의 공식 문서·발표 자료를 웹 검색으로 확인해 사실관계를 대조한 자료입니다. 확인되지 않거나 과장된 부분은 추측하지 않고 그대로 "확인 불가" 또는 "실제와 다름"으로 표시했습니다.
 
 ---
 
