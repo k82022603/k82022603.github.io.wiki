@@ -7,6 +7,12 @@
 
 # Claude Code vs Codex(GPT-5.6 Sol) 논쟁과 Claude Fable 5 종량제 전환 — 2026년 7월 AI 코딩 도구 지형 심층 분석 [#](https://claude.ai/public/artifacts/658b42d7-789f-4950-be8e-f8e5434cf624)
 
+## 관련글
+
+[**Claude Code Opus 4.x와 Fable 5로 작업한 내용들을 Codex GPT-5.6-Sol로 재검토하는 중입니다. Claude Code 개발 스타일의 문제점이 그대로 드러나네요**](https://www.facebook.com/share/p/1FXUegkDKL/)
+
+---
+
 ## 목차
 1. 이 문서의 목적과 원문 게시물 개요
 2. 원문 게시물과 댓글 스레드 요약
