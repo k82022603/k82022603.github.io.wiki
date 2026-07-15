@@ -5,7 +5,7 @@
 -->
 
 
-# Claude Fable 5 vs GPT-5.6 Sol
+# Claude Fable 5 vs GPT-5.6 Sol [#](https://claude.ai/public/artifacts/fe99d7b3-31ba-4f42-948d-8863a1ce229a)
 
 >-  원문: Threads @choi.openai, 2026-07-09 게시
 >-  원문 링크: https://www.threads.com/@choi.openai/post/DajkjPej7l8
