@@ -1,6 +1,6 @@
 <!--
 @date: 2026-07-09 23:00:00
-@categories: AI, Model
+@categories: AI, Codex vs Claude Code
 @tags: AI, Fable-5, GPT-5.6-Sol, Claude.write
 -->
 
