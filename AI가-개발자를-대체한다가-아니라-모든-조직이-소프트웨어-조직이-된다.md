@@ -1,8 +1,9 @@
 <!--
 @date: 2026-07-16 00:30:00
-@categories: AI, AX (AI Transformation
+@categories: AI, AX (AI Transformation)
 @tags: AI, AX, Fable-5, vibe-coding, Claude.write
 -->
+
 
 # "AI가 개발자를 대체한다"가 아니라 "모든 조직이 소프트웨어 조직이 된다" [#](https://claude.ai/public/artifacts/de1554ec-c9bd-4c9c-a59e-c4ad8f7fc130)
 
