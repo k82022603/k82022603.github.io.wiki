@@ -1,8 +1,9 @@
 <!--
 @date: 2026-07-03 22:50:00
-@categories: AI, AI Material
+@categories: AI, Material
 @tags: AI, Google, DESIGN.md, Atlassian, Claude.write
 -->
+
 
 
 # Atlassian의 DESIGN.md 실험기: 포터블 디자인 컨텍스트, 실전에서는 어땠나 [#](https://claude.ai/public/artifacts/5173b8a7-8c36-4096-8597-cace4f5c303d)
