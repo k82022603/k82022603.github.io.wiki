@@ -252,7 +252,7 @@ pie showData
 
 ## 16. 참고 자료
 
-- EO Korea, 「AI는 수단입니다. 진짜 경쟁력은 '기업의 뇌(Enterprise IQ)'에 있습니다 | BCG 다큐멘터리」, 2026.7.13, https://www.youtube.com/watch?v=N-hWdhKJmdU
+- EO Korea, 「AI는 수단입니다. 진짜 경쟁력은 '기업의 뇌(Enterprise IQ)'에 있습니다. BCG 다큐멘터리」, 2026.7.13, https://www.youtube.com/watch?v=N-hWdhKJmdU
 - BCG Henderson Institute, "AI Will Reshape More Jobs Than It Replaces", 2026.4.3, https://bcghendersoninstitute.com/ai-will-reshape-more-jobs-than-it-replaces/
 - BCG, "AI Will Reshape More Jobs Than It Replaces", https://www.bcg.com/publications/2026/ai-will-reshape-more-jobs-than-it-replaces
 - BCG, "BCG Reports $14.4 Billion in Revenue, Marking 22nd Consecutive Year of Growth", 2026.4.23, https://www.bcg.com/press/23april2026-bcg-revenue-22nd-consecutive-year-growth
