@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-04 10:00:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, ai-engineering, ai-engineer, Claude.write
 -->
+
 
 # AI 엔지니어링 필드 가이드 (AI Engineering Field Guide) [#](https://claude.ai/public/artifacts/6e62a1d3-f601-4990-aa86-2e3011750bbe)
 
