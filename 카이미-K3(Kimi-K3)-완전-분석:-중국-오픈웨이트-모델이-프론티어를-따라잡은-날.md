@@ -1,11 +1,20 @@
 <!--
-@date: 2026-07-18 11:00:00
+@date: 2026-07-18 12:00:00
 @categories: AI, Model
-@tags: AI, Kimi-K3, Medium, Claude.write
+@tags: AI, Kimi-K3, Claude.write
 -->
 
-
 # 카이미 K3(Kimi K3) 완전 분석: 중국 오픈웨이트 모델이 프론티어를 따라잡은 날 [#](https://claude.ai/public/artifacts/422461fb-3705-4144-8a43-d154f1f437d7)
+
+## 관련글
+
+[**[ 중국 AI는 더 이상 싸구려 짝퉁이 아니다. 한국의 개인과 기업의 해결책은 다르다.]**](https://www.facebook.com/share/p/1EGn7TqHws/)
+
+[**Kimi K3**](https://platform.kimi.ai/docs/guide/kimi-k3-quickstart)
+
+[**코드 아레나에서 중국 Kimi-K3가 압도적인 1위를 차지했다.**](https://www.facebook.com/share/p/1QK9SamYPR/)
+
+[**I've been using Kimi K3 for ~16 hours now.**](https://x.com/enzo_gte/status/2078102070482153717)
 
 ## 목차
 
