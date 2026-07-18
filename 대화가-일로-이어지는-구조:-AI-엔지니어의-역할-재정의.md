@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-28 10:50:00
-@categories: AI, Material 
+@categories: AI, AX (AI Transformation)
 @tags: AI, ai-engineer, 단상, Claude.write
 -->
+
 
 
 # 대화가 일로 이어지는 구조: AI 엔지니어의 역할 재정의 [#](https://claude.ai/public/artifacts/2c362aef-76ac-4207-87eb-478367b38389)
