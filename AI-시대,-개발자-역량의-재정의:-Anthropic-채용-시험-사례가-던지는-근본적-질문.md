@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-29 02:00:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, Anthropic, Claude, Developer, Claude.write
 -->
+
 
 # AI 시대, 개발자 역량의 재정의: Anthropic 채용 시험 사례가 던지는 근본적 질문 [#](https://claude.ai/public/artifacts/9bee1c5f-20ce-44b9-b97f-ecd7c4e80be2)
 
