@@ -7,6 +7,10 @@
 
 # 기획자, 디자이너가 알아야 할 프롬프트 엔지니어링 vs. 컨텍스트 엔지니어링 vs. 인텐트 엔지니어링, 그리고 오케스트레이션 우선 사고 [#](https://claude.ai/public/artifacts/c491389b-8f4e-462e-a88a-529b1ab79afd)
 
+## 관련글
+
+[**AI가 너무 잘 작동해서 회사가 망가졌다**](https://k82022603.github.io/posts/ai%EA%B0%80-%EB%84%88%EB%AC%B4-%EC%9E%98-%EC%9E%91%EB%8F%99%ED%95%B4%EC%84%9C-%ED%9A%8C%EC%82%AC%EA%B0%80-%EB%A7%9D%EA%B0%80%EC%A1%8C%EB%8B%A4-%EC%9D%B8%ED%85%90%ED%8A%B8-%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81(intent-engineering)%EC%9D%98-%EB%93%B1%EC%9E%A5/)
+
 ---
 
 ## 문서 개요
