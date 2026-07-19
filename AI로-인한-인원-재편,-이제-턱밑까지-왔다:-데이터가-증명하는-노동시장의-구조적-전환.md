@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-22 08:10:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, Claude.write
 -->
+
 
 # AI로 인한 인원 재편, 이제 턱밑까지 왔다: 데이터가 증명하는 노동시장의 구조적 전환 [#](https://claude.ai/public/artifacts/e0aa0969-2dfd-4575-93d9-c2b43f40743f)
 
