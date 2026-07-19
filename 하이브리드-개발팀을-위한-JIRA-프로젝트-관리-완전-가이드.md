@@ -1,6 +1,6 @@
 <!--
 @date: 2026-01-22 19:40:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, Jira, project-management, claude-code, claude-code-agent, Guide, Claude.write
 @mermaid: true
 -->
