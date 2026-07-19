@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-04 07:30:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, Claude.write
 -->
+
 
 # AI 사용자 양극화 현상에 대한 깊이 있는 고찰 [#](https://claude.ai/public/artifacts/ab4c9a3f-6a62-4dbe-8014-45073b7c24bc)
 
