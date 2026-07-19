@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-14 20:00:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Claude, claude-code, ai-native-team, cross-functional-gap, Claude.write
 -->
+
 
 
 # AI 네이티브 엔지니어링 조직 운영하기 [#](https://claude.ai/public/artifacts/44c64d94-3649-4a91-a1f2-ccfc823648df)
