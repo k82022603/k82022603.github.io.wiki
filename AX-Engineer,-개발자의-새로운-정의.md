@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-21 08:30:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, ax-engineer, Claude.write
 -->
+
 
 
 # AX Engineer, 개발자의 새로운 정의 [#](https://claude.ai/public/artifacts/a639b1e9-f054-4005-b8d3-f455720e6d0b)
