@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-28 09:00:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI,  prompt-engineering, context-engineering, intent-engineering, enterprise-ai, delegation-frameworks, Claude.write
 -->
+
 
 # AI가 너무 잘 작동해서 회사가 망가졌다: 인텐트 엔지니어링(Intent Engineering)의 등장 [#](https://claude.ai/public/artifacts/088e4115-2cc9-4508-b24a-57a278084987)
 
