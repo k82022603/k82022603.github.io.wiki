@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-01 09:30:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, Developer, agentic-coding, Anthropic, Claude.write
 -->
+
 
 # AI 코딩 보조가 스킬 형성에 미치는 영향: Anthropic 연구의 심층 분석 [#](https://claude.ai/public/artifacts/935f8b59-d529-4867-b673-185bdd908a5f)
 
