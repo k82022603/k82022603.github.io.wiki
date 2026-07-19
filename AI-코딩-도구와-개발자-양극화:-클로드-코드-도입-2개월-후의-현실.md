@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-01 09:20:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, claude-code, Developer, agentic-coding, Claude.write
 -->
+
 
 # AI 코딩 도구와 개발자 양극화: 클로드 코드 도입 2개월 후의 현실 [#](https://claude.ai/public/artifacts/d315e09a-f622-48c9-ad7f-47c25822958f)
 
