@@ -1,8 +1,9 @@
 <!--
 @date: 2026-02-18 08:20:00
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, ai-native, ai-literacy, Anthropic, Claude.write
 -->
+
 
 # AI기업 Anthropic은 어떻게 일하는가 [#](https://claude.ai/public/artifacts/1c42a96f-ceb9-444c-b65c-2f23b663c98e)
 
