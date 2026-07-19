@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-29 03:10:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, BorisCherny, Claude, agentic-coding, Claude.write
 -->
+
 
 # 내부자의 증언: Claude Code 팀이 말하는 AI 코딩의 현실 [#](https://claude.ai/public/artifacts/e2a93ba1-c1c3-4c9e-9c3d-7140a667a891)
 
