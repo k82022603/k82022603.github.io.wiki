@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-25 14:00:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, Developer, Claude.write
 -->
+
 
 # AI 시대, 개발자의 생존 방정식이 바뀌고 있다 [#](https://claude.ai/public/artifacts/d22f8f1a-1db8-4c25-9c26-a5f39bf38480)
 
