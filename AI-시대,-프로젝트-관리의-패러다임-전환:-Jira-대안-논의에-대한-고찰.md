@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-22 19:20:00 +0900
-@categories: AI, Material
+@categories: AI, AX (AI Transformation)
 @tags: AI, Material, Jira, project-management, Claude.write
 -->
+
 
 # AI 시대, 프로젝트 관리의 패러다임 전환: Jira 대안 논의에 대한 고찰 [#](https://claude.ai/public/artifacts/f8e225c8-dd95-438d-8a74-517c86f4e38b)
 
