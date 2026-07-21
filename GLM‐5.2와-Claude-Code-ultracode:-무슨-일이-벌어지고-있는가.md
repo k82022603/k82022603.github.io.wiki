@@ -5,7 +5,7 @@
 -->
 
 
-# GLM-5.2와 Claude Code ultracode: 무슨 일이 벌어지고 있는가 [#](https://claude.ai/public/artifacts/33750bbe-68d0-40a6-9a29-d48c60a689f9)
+# GLM-5.2와 Claude Code ultracode: 무슨 일이 벌어지고 있는가 [#](https://claude.ai/public/artifacts/972d5412-c56d-4021-b3c9-2bfb8b88ffb7)
 
 작성일자: 2026-07-21
 
