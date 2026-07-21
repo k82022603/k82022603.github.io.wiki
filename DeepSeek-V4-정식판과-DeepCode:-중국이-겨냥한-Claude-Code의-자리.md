@@ -8,6 +8,10 @@
 
 # DeepSeek V4 정식판과 DeepCode: 중국이 겨냥한 Claude Code의 자리 [#](https://claude.ai/public/artifacts/5b42d51a-5ea4-40b3-b986-8a64e9b09ab4)
 
+## 관련글
+
+[**딥시크 V4 정식판 출시 임박, 'Harness' 품은 DeepCode로 Claude Code 정조준**](https://www.facebook.com/share/p/18wfjKrcHY/)
+
 ## 목차
 
 1. 들어가며 — 사흘 간격으로 벌어진 두 사건
