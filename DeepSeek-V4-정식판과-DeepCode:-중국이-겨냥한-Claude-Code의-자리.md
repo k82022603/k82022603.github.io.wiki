@@ -10,7 +10,7 @@
 
 ## 관련글
 
-[**딥시크 V4 정식판 출시 임박, 'Harness' 품은 DeepCode로 Claude Code 정조준**](https://www.facebook.com/share/p/18wfjKrcHY/)
+[**딥시크 V4 정식판 출시 임박, 'Harness' 품은 DeepCode로 Claude Code 정조준**](https://www.facebook.com/share/p/1BjJvraugf/)
 
 ## 목차
 
