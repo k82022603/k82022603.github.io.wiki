@@ -4,7 +4,7 @@
 @tags: AI, claude-code, Gemini-3.6, GPT-5.6, Opus-4.8, Fable-5, Kimi-K3, Claude.write
 -->
 
-# "Claude Code 시대의 종말"
+# "Claude Code 시대의 종말" [#](https://claude.ai/public/artifacts/d8d1175d-30db-4ffc-b27e-40225ef604a9)
 
 - 원문 출처: Threads, [@vesperchant](https://www.threads.com/@vesperchant/post/DbEgGWjEzjQ), 2026-07-22 게시
 - 본 문서 작성일자: 2026-07-22
