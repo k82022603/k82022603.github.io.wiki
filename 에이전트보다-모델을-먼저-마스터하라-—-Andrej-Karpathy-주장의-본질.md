@@ -1,8 +1,10 @@
 <!--
 @date: 2026-07-23 21:00:00
 @categories: AI, Material
-@tags: AI, AndrejKarpathy, Model, ai-agent, AutoResearch, Claude.write
+@tags: AI, AndrejKarpathy, Model, ai-agent, Autoresearch, Claude.write
 -->
+
+
 
 # 에이전트보다 모델을 먼저 마스터하라 — Andrej Karpathy 주장의 본질 [#](https://claude.ai/public/artifacts/1d228423-e718-48b4-a1eb-5f7f0b384580)
 
