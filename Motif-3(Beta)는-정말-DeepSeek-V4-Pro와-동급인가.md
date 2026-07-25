@@ -4,6 +4,7 @@
 @tags: AI, Motif-3, AAII, DeepSeek-V4, Claude.write
 -->
 
+
 # Motif 3(Beta)는 정말 DeepSeek V4 Pro와 "동급"인가 [#](https://claude.ai/public/artifacts/9470dbc2-6941-4b4f-9ef4-0396723cc9bd)
 
 ## — AAII 44점이라는 숫자를 어디까지 믿을 수 있는지에 대한 정밀 검토
