@@ -1,3 +1,9 @@
+<!--
+@date: 2026-07-25 10:00:00
+@categories: AI, Model
+@tags: AI, Motif-3, AAII, DeepSeek-V4, Claude.write
+-->
+
 # Motif 3(Beta)는 정말 DeepSeek V4 Pro와 "동급"인가 [#](https://claude.ai/public/artifacts/9470dbc2-6941-4b4f-9ef4-0396723cc9bd)
 
 ## — AAII 44점이라는 숫자를 어디까지 믿을 수 있는지에 대한 정밀 검토
@@ -5,6 +11,13 @@
 ![image_01](https://github.com/k82022603/k82022603.github.io/blob/fdfc464cda0c4e2f280433b2bacf4da1fc1b9cf6/assets/img/2026-07-25_232943.png?raw=true)
 
 [**Motif 3 (Beta) Intelligence, Performance & Price Analysis**](https://artificialanalysis.ai/models/motif-0714)
+
+
+## 관련글
+
+[**한국 AI 모델, 글로벌 성적표를 읽는 법**](https://k82022603.github.io/posts/%ED%95%9C%EA%B5%AD-ai-%EB%AA%A8%EB%8D%B8,-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%84%B1%EC%A0%81%ED%91%9C%EB%A5%BC-%EC%9D%BD%EB%8A%94-%EB%B2%95/)
+
+[**독파모, 미토스를 잡을 수 있을까 — 국산 사이버보안 AI 공모와 프론티어 투트랙 전략**]()
 
 
 ---
