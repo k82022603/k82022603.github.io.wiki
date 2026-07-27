@@ -1,12 +1,14 @@
 <!--
 @date: 2026-07-27 21:00:00
 @categories: AI, Vibe Coding
-@tags: AI, vibe-coding, Claude.write
+@tags: AI, vibe-coding, claude-code, Claude.write
 -->
 
 
 # "AI 바이브코딩 기초 클래스" Claude Code 실습 커리큘럼 설계서 [#](https://claude.ai/public/artifacts/f587d277-1738-455e-96b2-2958cdd3c287)
 ### — API 키 기반 20인 이상 동시 실습 환경 구축과 3가지 실습 시나리오 —
+
+> Claude API 200달러 충전했음. "AI 바이브코딩 기초  클래스" 실습을 Claude Code에서 하고 싶음. "요구사항분석->UI설계->UI개발->실습결과PPT제작"과 같이 구체적인 실습과정이 필요함. 실습 시나리오 3가지 만들어줘.  1가지는 앞에서 말한 STEP을 가지고, 나머지는 IT 개발과 관련 없는 분야로 만들어주면 됨. 20명 이상 수강생이 이미지와 같이 각각 발급 받은 API KEY 이용해서 각각 윈도우 피씨 터미널 (가능하면 UBUNTU WSL) 환경에서 실습할 예정임.
 
 ---
 
