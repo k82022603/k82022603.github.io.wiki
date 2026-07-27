@@ -1,7 +1,7 @@
 <!--
 @date: 2026-07-26 20:40:00
 @categories: AI, Claude Design
-@tags: AI, claude-design, Claude.write
+@tags: AI, claude-design, web-design, Claude.write
 -->
 
 # 클로드 디자인(Claude Design), 웹디자인 실무에 무엇을 바꾸는가 [#](https://claude.ai/public/artifacts/cc35069b-5d45-4f4a-9ae4-b747c60af824)
