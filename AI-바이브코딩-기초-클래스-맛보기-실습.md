@@ -4,6 +4,7 @@
 @tags: AI, vibe-coding, Antigravity, Codex, Claude.ai, Claude.write
 -->
 
+
 # "AI 바이브코딩 기초 클래스" 맛보기 실습 [#](https://claude.ai/public/artifacts/1db6d4fc-7535-4ea7-b7b1-00db9c448a71)
 ### — 동일한 시나리오로 Google Antigravity → OpenAI Codex → Claude.ai 순서 체험하기 (무료 계정) —
 
@@ -236,7 +237,7 @@ Tailwind CSS, Recharts, Lucide React도 포함해줘.
 - Google Antigravity 무료 이용 안내 관련 매체 보도 (2026년 상반기, 확인일 2026-07-28)
 - OpenAI, Codex 앱과 ChatGPT 데스크톱 앱 통합 발표 (2026년 7월 9일)
 - OpenAI Codex 요금제별 이용 조건 관련 매체 보도 (확인일 2026-07-28)
-- OpenAI, "Browser | ChatGPT Learn" — Codex/ChatGPT 데스크톱 앱의 Browser(Computer Use) 기능 공식 안내, developers.openai.com/codex/app/browser (확인일 2026-07-28)
+- OpenAI, "Browser - ChatGPT Learn" — Codex/ChatGPT 데스크톱 앱의 Browser(Computer Use) 기능 공식 안내, developers.openai.com/codex/app/browser (확인일 2026-07-28)
 
 ---
 
