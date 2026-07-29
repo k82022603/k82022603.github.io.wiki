@@ -60,7 +60,7 @@ Faithfulness 기준이 다른 두 지표보다 훨씬 높게(0.90) 설정되어 
 
 ### 3.2 5단계 파이프라인 전체 흐름
 
-RummiArena의 CI/CD는 `lint → test → quality → build → update-gitops`라는 5단계, 총 17개 Job으로 구성되어 있다. 각 단계는 이전 단계가 성공해야 다음 단계로 넘어가며, `allow_failure: false`로 설정된 Job이 하나라도 실패하면 그 시점에서 파이프라인 전체가 즉시 중단된다. 즉 17개 Job 중 단 1건이라도 실패하면 배포까지 이어지지 않는다.
+[RummiArena의 CI/CD](https://gitlab.com/k82022603/RummiArena/-/pipelines/2430630292)는 `lint → test → quality → build → update-gitops`라는 5단계, 총 17개 Job으로 구성되어 있다. 각 단계는 이전 단계가 성공해야 다음 단계로 넘어가며, `allow_failure: false`로 설정된 Job이 하나라도 실패하면 그 시점에서 파이프라인 전체가 즉시 중단된다. 즉 17개 Job 중 단 1건이라도 실패하면 배포까지 이어지지 않는다.
 
 ```mermaid
 flowchart LR
