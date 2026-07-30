@@ -1,8 +1,9 @@
 <!--
 @date: 2026-07-29 00:30:00
-@categories: AI, Vibe Coding
+@categories: AI, MCP
 @tags: AI, vibe-coding, MCP, Claude.write
 -->
+
 
 
 # MCP 서버 바이브코딩 실습 가이드 [#](https://claude.ai/public/artifacts/8fae9a25-9cd1-4689-91a1-a228f75b30e4)
