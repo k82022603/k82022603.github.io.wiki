@@ -7,7 +7,7 @@
 
 # Content Creation & Copywriting 심층 분석: 콘텐츠 제작·카피라이팅 세부 항목 전수 정리 [#](https://claude.ai/public/artifacts/09ce19d1-3ad3-4b3b-bbb8-311296157bd1)
 
-*이 문서는 앞서 작성한 [「사람들은 Claude를 실제로 어떻게 쓰고 있는가」](https://k82022603.github.io/posts/%EC%82%AC%EB%9E%8C%EB%93%A4%EC%9D%80-claude%EB%A5%BC-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%93%B0%EA%B3%A0-%EC%9E%88%EB%8A%94%EA%B0%80-anthropic-economic-index-%EA%B8%B0%EB%B0%98-%EC%A0%84%EC%88%98-%EC%A0%95%EB%A6%AC/) 문서의 4장에서 가장 큰 비중을 차지했던 "콘텐츠 제작 및 카피라이팅(Content Creation & Copywriting)" 항목을, Anthropic Economic Index가 공개하는 하위 분류(subtopic) 데이터를 이용해 한 단계 더 파고든 심화 자료다.*
+*이 문서는 앞서 작성한 [「사람들은 Claude를 실제로 어떻게 쓰고 있는가」](https://k82022603.github.io/posts/%EC%82%AC%EB%9E%8C%EB%93%A4%EC%9D%80-claude%EB%A5%BC-%EC%8B%A4%EC%A0%9C%EB%A1%9C-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%93%B0%EA%B3%A0-%EC%9E%88%EB%8A%94%EA%B0%80-anthropic-economic-index-%EA%B8%B0%EB%B0%98-%EC%A0%84%EC%88%98-%EC%A0%95%EB%A6%AC/) 문서의 4장에서 가장 큰 비중을 차지했던 "콘텐츠 제작 및 카피라이팅(Content Creation & Copywriting)" 항목을, [Anthropic Economic Index](https://www.anthropic.com/economic-index#us-usage)가 공개하는 하위 분류(subtopic) 데이터를 이용해 한 단계 더 파고든 심화 자료다.*
 
 ## 목차
 
