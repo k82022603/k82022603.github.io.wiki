@@ -282,4 +282,583 @@ flowchart LR
 
 ---
 
+# [별첨] 문장 분석: "Once you understand these three layers, AI agent failures stop looking random."
+
+
+## 1. 번역
+
+> **"Once you understand these three layers, AI agent failures stop looking random."**
+
+**번역:**
+> "이 세 가지 레이어를 이해하고 나면, AI 에이전트의 실패는 더 이상 무작위로 보이지 않게 됩니다."
+
+조금 더 자연스러운 서술체로 풀면 다음과 같습니다.
+
+> "이 세 층을 이해하고 나면, AI 에이전트가 실패하는 이유가 더 이상 무작위처럼 느껴지지 않습니다."
+
+이 문장은 "지금은 무작위(random)로 보이는 현상이, 세 가지 레이어(구조)를 이해하는 순간 더 이상 무작위로 보이지 않게 된다"는 **인식의 전환**을 서술하는 문장입니다. 기술 글이나 강의에서 "이 프레임워크를 이해하면 앞으로는 원인이 보인다"는 식의 도입부에 자주 쓰이는 수사적 패턴입니다.
+
+---
+
+## 2. 문법 구조 상세 분석
+
+이 문장은 크게 두 부분으로 나뉩니다.
+
+1. **부사절(Adverbial Clause):** `Once you understand these three layers`
+2. **주절(Main Clause):** `AI agent failures stop looking random`
+
+두 절은 쉼표(,)로 연결되어 있으며, 부사절이 문장 앞에 나올 때는 이렇게 쉼표로 구분하는 것이 표준적인 영어 문장 부호 규칙입니다.
+
+### 2-1. 부사절: "Once you understand these three layers"
+
+| 구성 요소 | 단어 | 품사/역할 |
+|---|---|---|
+| 종속접속사 | Once | 시간을 나타내는 접속사 ("~하고 나면", "일단 ~하면") |
+| 주어 | you | 대명사 |
+| 동사 | understand | 현재시제 동사 (미래/일반적 의미를 나타냄) |
+| 목적어 | these three layers | 지시형용사 + 명사구 |
+
+여기서 핵심은 **"Once"** 입니다. "Once"는 숫자 부사로 쓰일 때는 "한 번"이라는 뜻이지만, 이 문장처럼 절(clause) 앞에 붙어 접속사로 쓰일 때는 **"일단 ~하고 나면", "~하는 순간부터"** 라는 뜻이 됩니다. "When"보다 더 강하게 "그 시점 이후로는 계속 그렇다"는 뉘앙스를 담고 있습니다.
+
+또한 이 절의 동사 `understand`는 현재시제이지만 의미상으로는 **미래 혹은 일반적인 시점**을 가리킵니다. 이것은 영어의 "if/when/once" 계열 부사절에서 나타나는 전형적인 규칙으로, "미래의 일이라도 조건·시간 부사절 안에서는 현재시제를 쓴다"는 문법입니다. (예: If it rains tomorrow, we will stay home. — rains가 현재형인 것과 동일한 원리)
+
+### 2-2. 주절: "AI agent failures stop looking random"
+
+| 구성 요소 | 단어 | 품사/역할 |
+|---|---|---|
+| 주어 | AI agent failures | 복합명사구 (명사 + 명사 + 명사) |
+| 본동사 | stop | 본동사, 뒤에 동명사를 목적어로 취함 |
+| 동명사 | looking | stop의 목적어 역할을 하는 동명사 |
+| 형용사 보어 | random | looking(=look)의 주격보어 |
+
+이 주절이 문법적으로 가장 압축도가 높은 부분입니다. 세 가지를 순서대로 이해해야 합니다.
+
+**① 복합명사 "AI agent failures"**
+"AI agent"가 "failures"를 수식하는 형용사처럼 쓰인 구조입니다. 한국어라면 "AI 에이전트의 실패들"처럼 조사 "의"가 필요하지만, 영어는 명사를 그냇로 나란히 붙여서 앞의 명사가 뒤의 명사를 수식하게 만듭니다. 즉 "failures of AI agents(AI 에이전트들의 실패)"를 압축한 형태입니다.
+
+**② "stop + 동명사(V-ing)" 구조**
+`stop`은 뒤에 오는 동사의 형태에 따라 의미가 완전히 달라지는 동사입니다.
+
+- `stop + V-ing` = "~하던 것을 그만두다" (지금까지 하고 있던 행위/상태가 멈춤)
+- `stop + to V` = "~하기 위해 (하던 일을) 멈추다" (목적을 위한 별도의 행동)
+
+이 문장은 `stop looking`이므로 전자, 즉 "지금까지 무작위처럼 보이던 상태가 멈춘다"는 뜻입니다. 만약 `stop to look`이었다면 "보기 위해 멈추다"라는 전혀 다른 뜻이 되었을 것입니다.
+
+**③ "look + 형용사" — look의 연결동사(linking verb) 용법**
+`look`은 두 가지 전혀 다른 방식으로 쓰이는 다의어입니다.
+
+- **행동동사(action verb):** look at, look for → "(시선을 두어) 보다"
+- **연결동사(linking verb):** look + 형용사 → "~처럼 보이다, ~인 것 같다" (seem, appear와 같은 계열)
+
+이 문장의 `looking random`은 후자입니다. `random`은 명사가 아니라 형용사이고, `look`이 `be`나 `seem`처럼 주어의 상태를 서술하는 역할을 하고 있습니다. 그래서 "looking random"은 "무작위한 것을 바라보다"가 아니라 **"무작위처럼 보이다"** 로 해석해야 합니다.
+
+이 세 가지가 합쳐져서 `stop looking random` = **"더 이상 무작위처럼 보이지 않게 되다"** 라는 뜻이 완성됩니다.
+
+### 2-3. 구조 다이어그램
+
+```mermaid
+flowchart TD
+  ROOT["전체 문장 구조"]
+  ROOT --> ONCE
+  ROOT --> SUBJ2
+
+  subgraph ADVCLAUSE["부사절: 시간의 조건 (Once ~)"]
+    ONCE["Once<br/>종속접속사, '~하고 나면'"]
+    SUBJ1["you<br/>주어"]
+    VERB1["understand<br/>현재시제 동사 (미래 의미)"]
+    OBJ1["these three layers<br/>목적어"]
+    ONCE --> SUBJ1
+    SUBJ1 --> VERB1
+    VERB1 --> OBJ1
+  end
+
+  subgraph MAINCLAUSE["주절: 결과 서술"]
+    SUBJ2["AI agent failures<br/>복합명사 주어"]
+    VERB2["stop<br/>본동사"]
+    GER["looking<br/>동명사, stop의 목적어"]
+    ADJ["random<br/>형용사 보어, look의 보어"]
+    SUBJ2 --> VERB2
+    VERB2 --> GER
+    GER --> ADJ
+  end
+```
+
+---
+
+## 3. 핵심 문법 포인트 요약표
+
+| 포인트 | 설명 |
+|---|---|
+| Once (접속사) | "한 번"이 아니라 "~하고 나면"의 뜻. 시간+조건이 결합된 의미 |
+| 부사절의 현재시제 | 미래 의미라도 once/if/when절 안에서는 현재시제 사용 |
+| 명사 연쇄 (Noun stacking) | "AI agent failures"처럼 조사 없이 명사가 명사를 수식 |
+| stop + V-ing | "하던 행위를 그만두다" (stop + to V와 의미가 다름) |
+| look + 형용사 | look이 seem/appear와 같은 연결동사로 쓰여 "~처럼 보이다" |
+| 부사절 전치 + 쉼표 | 부사절이 문장 앞에 오면 쉼표로 주절과 구분 |
+
+---
+
+## 4. 유사한 문장 패턴들
+
+이 문장은 "Once + S + V(현재), S2 + stop/cease + V-ing/being + 형용사" 라는 하나의 템플릿으로 일반화할 수 있습니다. 기술 블로그나 설명형 글, 강의 자료의 도입부에서 자주 쓰이는 수사적 패턴입니다.
+
+| 예문 | 번역 |
+|---|---|
+| Once you learn the rules, chess stops looking complicated. | 규칙을 익히고 나면, 체스는 더 이상 복잡해 보이지 않는다. |
+| Once you see the pattern, the code stops looking messy. | 패턴이 보이기 시작하면, 코드는 더 이상 지저분해 보이지 않는다. |
+| Once you understand the API design, the framework stops feeling magical. | API 설계를 이해하고 나면, 그 프레임워크는 더 이상 마법처럼 느껴지지 않는다. |
+| After you master the basics, advanced topics stop seeming intimidating. | 기본기를 익히고 나면, 고급 주제들이 더 이상 위협적으로 느껴지지 않는다. |
+| Once she got used to the accent, the lecture stopped sounding difficult. | 억양에 익숙해지자, 강의가 더 이상 어렵게 들리지 않았다. |
+| Once you know the failure modes, the errors stop appearing unrelated. | 실패 유형을 알고 나면, 오류들이 더 이상 서로 무관해 보이지 않는다. |
+
+이 패턴의 공통 구조는 다음과 같습니다.
+
+```
+Once + [학습/이해의 행위], [대상] + stop(s) + V-ing + [겉으로 보이던 인상을 나타내는 형용사]
+```
+
+즉, "무언가를 배우기 전에는 이렇게 보였는데, 배우고 나면 그렇게 보이지 않는다"는 **인지적 전환(cognitive reframing)** 을 표현하는 데 특화된 구문입니다.
+
+---
+
+## 5. 영어권이 아닌 화자들이 이런 문장을 어려워하는 이유
+
+이 문장이 짧아 보이지만 실제로는 여러 문법 장치가 한 문장 안에 압축되어 있어서, 특히 한국어 화자에게는 다음과 같은 이유로 파싱(구문 해석)이 어렵습니다.
+
+**① 정보 밀도가 매우 높은 압축형 문장 구조**
+부사절(조건/시간) + 복합명사 주어 + 동사구(stop+Ving) + 연결동사 보어까지, 문법 요소 네 가지가 한 문장에 중첩되어 있습니다. 영어 원어민은 이런 구조를 하나의 "덩어리(chunk)"로 한 번에 처리하지만, 외국어 학습자는 단어를 순서대로 하나씩 해석하려는 경향이 있어 문장 뒤로 갈수록 앞의 의미를 놓치기 쉽습니다.
+
+**② "look"의 다의성 — 동사의 품사적 이중성**
+"look"이 상황에 따라 "보다(행동동사)"도 되고 "~처럼 보이다(연결동사)"도 됩니다. 한국어의 "보다"와 "보이다"는 형태 자체가 다른 별개의 단어이기 때문에, 영어에서는 왜 같은 단어 "look"이 형태 변화 없이 두 가지 역할을 하는지 직관적으로 다가오지 않습니다.
+
+**③ "stop + V-ing" vs "stop + to V" — 동사 보어 함정**
+이 구분은 영어 학습자들이 가장 자주 틀리는 문법 포인트 중 하나입니다. 한국어의 "멈추다/그만두다"는 이런 형태적 구분이 없기 때문에, "stop looking"과 "stop to look"의 의미 차이를 직관적으로 구별하기 어렵습니다.
+
+**④ 명사 연쇄 수식 구조 — 조사가 없는 언어의 낯섦**
+한국어는 "AI 에이전트**의** 실패"처럼 조사 "의"로 명사 간의 관계를 명시적으로 표시합니다. 반면 영어는 "AI agent failures"처럼 아무 표지 없이 명사를 나란히 붙여 앞 명사가 뒤 명사를 수식하게 합니다. 이런 무표지 수식 구조는 한국어에는 없는 방식이라, 어느 명사가 어느 명사를 꾸미는지 즉각적으로 판단하기 어렵습니다.
+
+**⑤ "Once"의 접속사 용법과 부사 용법의 혼동**
+"Once"는 "한 번"이라는 빈도부사로 훨씬 자주 노출되기 때문에, 학습자들은 문장 맨 앞의 "Once"를 보고도 반사적으로 "한 번은..."으로 해석하려는 경향이 있습니다. 접속사로서의 "once"("~하고 나면")는 상대적으로 덜 노출되는 용법이라 즉각적인 재인식이 늦습니다.
+
+**⑥ 조건·시간 부사절의 시제 일치 규칙**
+"Once you understand"가 미래의 의미인데도 현재시제로 쓰인 것은, 한국어의 시제 체계와 다른 영어 특유의 규칙(조건·시간 부사절에서는 미래 대신 현재시제 사용)입니다. 한국어 화자는 미래 의미라면 당연히 미래형이 와야 한다고 생각하기 쉬워, "will understand"를 기대하다가 "understand"만 보고 순간적으로 혼란을 느끼는 경우가 많습니다.
+
+**⑦ 부사절이 문장 맨 앞에 오는 어순**
+결과(주절)보다 조건(부사절)이 먼저 나오는 이 어순 자체는 한국어와 유사해 보이지만, 영어는 이 부사절 안에서도 "주어-동사-목적어" 순서를 지키면서 뒤에 다시 별도의 절이 이어지는 구조이기 때문에, 절과 절의 경계를 어디서 끊어 읽어야 할지 헷갈리기 쉽습니다.
+
+**정리하면**, 이 문장이 어려운 근본 원인은 단어 자체가 어려워서가 아니라, **영어가 문법 정보(수식 관계, 시제, 동사의 의미 범주)를 형태 변화 없이 어순과 문맥만으로 압축해서 전달**하기 때문입니다. 한국어처럼 조사와 어미로 문법 관계를 명시하는 언어의 화자에게는, 이런 "무표지 압축형" 문장이 구조적으로 낯설 수밖에 없습니다.
+
+---
+
+## 6. 요약
+
+| 항목 | 내용 |
+|---|---|
+| 원문 | Once you understand these three layers, AI agent failures stop looking random. |
+| 번역 | 이 세 가지 레이어를 이해하고 나면, AI 에이전트의 실패는 더 이상 무작위로 보이지 않게 됩니다. |
+| 핵심 문법 4가지 | ① Once(접속사) ② 명사 연쇄 수식 ③ stop+V-ing ④ look+형용사(연결동사) |
+| 어려움의 근본 원인 | 형태 변화 없이 어순·문맥만으로 문법 정보를 압축해서 전달하는 영어의 특성 |
+
+---
+
+# [별첨] 문장 분석: "Anthropic ran into this directly while building a coding assistant meant to work across many sessions."
+
+
+## 0. 배경 맥락
+
+이 문장의 주제는 Anthropic이 2025년 11월 26일 공개한 엔지니어링 블로그 글 **"Effective harnesses for long-running agents"** 에서 다루는 문제의식과 맞닿아 있습니다. 이 글은 에이전트가 여러 컨텍스트 윈도우(=세션)에 걸쳐 작업을 이어갈 때 겪는 어려움과, 이를 해결하기 위해 초기화 에이전트(initializer agent)와 코딩 에이전트(coding agent)로 역할을 나누는 하네스 구조를 다룹니다. (원문: https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)
+
+이 문장에 등장하는 **"this"** 는 바로 앞 문맥에서 언급된 문제, 즉 "에이전트가 세션이 바뀔 때마다 이전 세션의 기억을 잃는다"는 문제를 가리키는 지시대명사로 볼 수 있습니다. (문장만 단독으로 봤을 때는 정확히 무엇을 가리키는지는 앞뒤 문맥에 따라 달라지므로, 이 문서에서는 문법 구조 자체에 집중합니다.)
+
+---
+
+## 1. 번역
+
+> **"Anthropic ran into this directly while building a coding assistant meant to work across many sessions."**
+
+**번역:**
+> "Anthropic은 여러 세션에 걸쳐 작동하도록 설계된 코딩 어시스턴트를 만드는 과정에서 바로 이 문제에 직접 부딪혔다."
+
+조금 더 서술적으로 풀면:
+
+> "Anthropic은 여러 세션에 걸쳐 작동하는 것을 목표로 한 코딩 어시스턴트를 구축하던 중, 다름 아닌 이 문제를 직접 겪게 되었다."
+
+---
+
+## 2. 문법 구조 상세 분석
+
+이 문장도 두 부분으로 나뉩니다.
+
+1. **주절(Main Clause):** `Anthropic ran into this directly`
+2. **축약된 부사절(Reduced Adverbial Clause):** `while building a coding assistant meant to work across many sessions`
+
+### 2-1. 주절: "Anthropic ran into this directly"
+
+| 구성 요소 | 단어 | 품사/역할 |
+|---|---|---|
+| 주어 | Anthropic | 고유명사 |
+| 구동사(phrasal verb) | ran into | run into의 과거형, "~에 부딪히다, ~을 맞닥뜨리다" |
+| 목적어 | this | 대명사, 앞서 언급된 문제를 가리킴 |
+| 부사 | directly | ran into를 수식, "바로, 직접적으로" |
+
+핵심은 **"run into"** 라는 구동사입니다. "run"과 "into"를 각각 직역하면 "~안으로 뛰어들다"이지만, 이 둘이 결합해서 관용구가 되면 **"(문제·사람 등을) 예기치 않게 맞닥뜨리다, 부딪히다"** 라는 전혀 다른 뜻이 됩니다. 이 문장에서는 "run into a problem(문제에 부딪히다)"의 의미로, 뒤에 나오는 "this"가 바로 그 문제를 가리킵니다.
+
+### 2-2. 축약된 부사절: "while building a coding assistant meant to work across many sessions"
+
+이 절은 원래 형태가 생략되어 압축된 구조입니다. 완전한 형태로 복원하면 다음과 같습니다.
+
+> (원래 형태) while **Anthropic was** building a coding assistant **that was** meant to work across many sessions
+
+여기서 두 가지가 생략되었습니다.
+
+**① "while + 주어 + be동사"의 생략**
+주절의 주어(Anthropic)와 부사절의 주어가 같을 때, 영어는 종종 "주어 + be동사"를 통째로 생략하고 동사의 -ing형만 남깁니다.
+
+- 원래: while Anthropic was building
+- 축약: while building
+
+이런 축약은 문장을 간결하게 만들지만, 생략된 주어를 스스로 복원해서 읽어야 하기 때문에 학습자에게는 파싱 부담이 됩니다.
+
+**② "that was" 관계대명사절의 생략**
+"a coding assistant"를 수식하는 "meant to work across many sessions"도 원래는 관계대명사절이었습니다.
+
+- 원래: a coding assistant **that was** meant to work across many sessions
+- 축약: a coding assistant meant to work across many sessions
+
+이렇게 "관계대명사 + be동사"가 생략되고 과거분사(meant)만 남아 명사를 뒤에서 바로 수식하는 구조를 **후치수식 과거분사구**라고 부릅니다.
+
+| 구성 요소 | 단어 | 품사/역할 |
+|---|---|---|
+| 접속사(축약됨) | while | 시간의 부사절 접속사, "~하는 동안" |
+| 동명사 | building | 생략된 be동사 자리를 대신하는 -ing형 |
+| 목적어 | a coding assistant | building의 목적어 |
+| 과거분사구(수식어) | meant to work across many sessions | a coding assistant를 후치 수식 |
+| → meant to + V | meant to work | mean의 과거분사, "~하도록 의도된, ~하기로 되어 있는" |
+| → across | across many sessions | "여러 세션에 걸쳐" (공간 전치사의 은유적 확장) |
+
+---
+
+## 3. 구조 다이어그램
+
+```mermaid
+flowchart TD
+  ROOT["전체 문장 구조"]
+  ROOT --> SUBJ
+  ROOT --> WHILE
+
+  subgraph MAINCLAUSE["주절: Anthropic ran into this directly"]
+    SUBJ["Anthropic<br/>주어"]
+    VERB["ran into<br/>구동사, '부딪히다'"]
+    OBJ["this<br/>목적어, 앞 문맥의 문제 지칭"]
+    ADV["directly<br/>부사"]
+    SUBJ --> VERB
+    VERB --> OBJ
+    VERB --> ADV
+  end
+
+  subgraph WHILECLAUSE["축약된 부사절: while building..."]
+    W["while building<br/>(Anthropic was 생략)"]
+    OBJ2["a coding assistant<br/>building의 목적어"]
+    PP["meant to work across many sessions<br/>(that was 생략된 과거분사 수식구)"]
+    W --> OBJ2
+    OBJ2 --> PP
+  end
+```
+
+---
+
+## 4. 핵심 문법 포인트 요약표
+
+| 포인트 | 설명 |
+|---|---|
+| run into (구동사) | 직역 불가능한 관용구. "(문제 등을) 맞닥뜨리다, 부딪히다" |
+| this (지시대명사) | 문장 내부가 아니라 앞선 문맥(담화)을 가리키는 조응(anaphora) |
+| while + V-ing (축약) | "while + 주어 + be동사"가 생략된 분사구문 |
+| meant to + V | "~하도록 의도된" (= designed to, intended to와 유사) |
+| 과거분사 후치수식 | "that was"가 생략되고 과거분사가 명사를 뒤에서 수식 |
+| across (전치사) | 공간 개념("가로질러")이 시간/횟수 개념("여러 세션에 걸쳐")으로 은유적 확장 |
+
+---
+
+## 5. 유사한 문장 패턴들
+
+이 문장은 "S + ran into/hit/encountered + this(문제) + while + V-ing + (a thing) + meant/designed to + V" 라는 템플릿으로 일반화할 수 있습니다. 엔지니어링 블로그나 기술 회고 글에서 "우리가 무언가를 만들다가 이런 문제를 겪었다"는 도입부로 매우 자주 쓰이는 패턴입니다.
+
+| 예문 | 번역 |
+|---|---|
+| We ran into this while training a model meant to handle long contexts. | 우리는 긴 컨텍스트를 처리하도록 설계된 모델을 훈련하던 중 이 문제에 부딪혔다. |
+| The team hit this issue while designing an API intended to support offline use. | 팀은 오프라인 사용을 지원하도록 의도된 API를 설계하던 중 이 문제를 겪었다. |
+| Researchers encountered this problem while building a system meant to run continuously. | 연구자들은 지속적으로 실행되도록 만들어진 시스템을 구축하던 중 이 문제와 마주쳤다. |
+| Engineers ran into similar issues while scaling a service designed to handle millions of requests. | 엔지니어들은 수백만 건의 요청을 처리하도록 설계된 서비스를 확장하던 중 비슷한 문제에 부딪혔다. |
+| We faced this directly while developing a tool built to operate without human supervision. | 우리는 사람의 감독 없이 작동하도록 만들어진 도구를 개발하던 중 이 문제를 직접 겪었다. |
+
+---
+
+## 6. 왜 영어권이 아닌 화자들이 이런 문장을 어려워하는가
+
+**① "run into" 같은 관용적 구동사(idiomatic phrasal verb)**
+"run"과 "into" 각각의 뜻을 알아도 두 단어가 합쳐졌을 때의 의미("문제에 부딪히다")는 유추가 거의 불가능합니다. 구동사는 구성 성분의 뜻을 합쳐도 전체 뜻이 나오지 않는 "비합성적(non-compositional)" 표현이 많아서, 단어 단위로 해석하는 학습자에게 특히 큰 장벽이 됩니다.
+
+**② 주어 생략형 분사구문 (while + V-ing)**
+"while building"처럼 주어와 be동사가 통째로 생략되는 구조는, 조사와 어미로 문법 관계를 명시하는 한국어에는 대응하는 문법 장치가 없습니다. 한국어 화자는 "누가 만들고 있었다는 것인지"를 스스로 복원해서 읽어야 하는데, 이 복원 작업 자체가 익숙하지 않은 인지 부담입니다.
+
+**③ 과거분사의 후치수식 구조 ("meant to work…")**
+"a coding assistant meant to work..."처럼 명사 뒤에 과거분사가 붙어서 수식하는 구조는, 한국어의 관형절이 항상 명사 **앞**에 오는 것과 정반대 어순입니다. 한국어라면 "여러 세션에 걸쳐 작동하도록 설계된 코딩 어시스턴트"처럼 수식어가 명사 앞에 와야 자연스럽기 때문에, 영어의 후치수식 어순 자체가 직관에 반합니다.
+
+**④ 지시대명사 "this"의 담화적 지시(anaphora)**
+"this"가 가리키는 대상이 문장 안에 없고, 앞선 문맥(때로는 앞 문단 전체)에 있다는 점도 어려움을 더합니다. 이런 문장을 앞뒤 맥락 없이 단독으로 만나면, 이 문제가 정확히 무엇인지 파악하지 못한 채로 나머지 문장을 읽어야 해서 이해도가 떨어집니다.
+
+**⑤ 전치사의 은유적 확장 ("across many sessions")**
+"across"는 원래 "길을 가로질러"처럼 공간적 의미가 기본이지만, 이 문장에서는 "여러 세션에 걸쳐"라는 시간·횟수의 의미로 확장되어 쓰였습니다. 전치사가 공간에서 시간, 추상적 범위로 의미를 넓혀가는 방식은 언어마다 다르기 때문에, 모국어의 전치사 감각을 그대로 적용하면 오역하기 쉽습니다.
+
+**⑥ 한 문장 안에 축약 장치가 두 번 겹침**
+"while (주어+be동사 생략)"과 "(that was 생략된) 과거분사 수식"이 한 문장 안에 동시에 나타납니다. 각각은 개별적으로도 어렵지만, 두 개의 생략 구조가 연속으로 이어지면 학습자가 "무엇이 생략되었는지"를 두 번 연속으로 복원해야 하므로 난이도가 누적됩니다.
+
+**정리하면**, 이 문장이 어려운 이유는 앞선 문장과 마찬가지로 **영어가 형태 표지 없이 어순과 생략만으로 문법 관계를 압축해서 전달**하기 때문입니다. 특히 이번 문장은 관용적 구동사(run into)와 이중 생략 구조(while절 + 과거분사구)가 겹쳐 있어서, 순차적으로 단어를 해석하는 방식으로는 의미를 온전히 재구성하기 어렵습니다.
+
+---
+
+## 7. 요약
+
+| 항목 | 내용 |
+|---|---|
+| 원문 | Anthropic ran into this directly while building a coding assistant meant to work across many sessions. |
+| 번역 | Anthropic은 여러 세션에 걸쳐 작동하도록 설계된 코딩 어시스턴트를 만드는 과정에서 바로 이 문제에 직접 부딪혔다. |
+| 핵심 문법 5가지 | ① run into(구동사) ② this(담화 지시) ③ while+Ving(주어 생략) ④ meant to(과거분사 후치수식) ⑤ across(전치사 은유 확장) |
+| 배경 맥락 | Anthropic "Effective harnesses for long-running agents" (2025.11.26) — 여러 컨텍스트 윈도우에 걸쳐 작업하는 에이전트 하네스 설계에 관한 글 |
+| 어려움의 근본 원인 | 관용적 구동사 + 이중 생략 구조(while절, 과거분사구)가 겹쳐 형태 표지 없이 압축 전달됨 |
+
+---
+
+# [별첨] 번역 검증 및 문법 분석: "Here's the part most people get backward..."
+
+## 0. 결론부터 — 번역 검증 요약
+
+전체적으로 자연스럽고 의미도 대체로 잘 살렸습니다. 다만 **한 문장에서 의미가 정반대로 뒤집힌 오류**가 있습니다.
+
+> **"So is a human who looked at the result and said yes."**
+> → 원래 의미: "결과를 보고 '좋다'고 말한 사람**도 마찬가지로 증거입니다**."
+> → 제출하신 번역: "...증거가 **될 수 없습니다**." (❌ 반대 의미)
+
+이 문장은 `So + 동사 + 주어` **도치 구문**으로, "~도 역시 그렇다(=증거이다)"라는 **긍정 동의**를 나타내는 구조입니다. 그런데 번역에서는 이것을 부정문으로 옮기면서, 원문에서 "증거로 인정되는 두 가지(통과하는 테스트 / 사람의 확인)" 중 하나였던 항목이 "증거가 아닌 것"으로 뒤바뀌어 버렸습니다. 이는 단락 전체의 논리 구조(증거인 것 두 가지 vs 증거가 아닌 것 두 가지)를 무너뜨리는 오류라서 짚고 넘어가야 합니다.
+
+그 외에는 아래에서 문장별로 세세하게 짚어보겠습니다.
+
+---
+
+## 1. 원문 전체
+
+> "Here's the part most people get backward: never let the AI decide for itself that it's done. I learned that one the hard way, watching an agent mark a broken script "complete" with total confidence. Its own confidence isn't evidence. A test that passes is evidence. So is a human who looked at the result and said yes. "I think this is finished" is neither of those things."
+
+---
+
+## 2. 문장별 검증
+
+### 문장 ①: "Here's the part most people get backward:"
+
+| 구분 | 내용 |
+|---|---|
+| 제출 번역 | 대부분의 사람들이 오해하는 부분이 바로 이것입니다. |
+| 평가 | 대체로 맞음. 다만 "get ~ backward"는 단순히 "오해하다"가 아니라 **"정반대로 알고 있다"** 는 더 구체적인 뜻입니다. |
+| 제안 | 대부분의 사람들이 **정반대로** 알고 있는 부분이 바로 이것입니다. |
+
+`get something backward`는 단순히 "틀리다"가 아니라, **진실과 정확히 반대로 믿고 있다**는 뉘앙스를 가진 관용구입니다. 바로 뒤에 "never let the AI decide for itself that it's done(AI가 스스로 끝났다고 판단하게 하지 말라)"이 이어지는데, 이는 많은 사람들이 반대로 "AI 스스로 판단하게 해도 된다"고 믿고 있다는 것을 전제로 한 문장입니다.
+
+### 문장 ②: "never let the AI decide for itself that it's done."
+
+| 구분 | 내용 |
+|---|---|
+| 제출 번역 | 인공지능이 스스로 작업을 완료했다고 판단하게 해서는 안 된다는 것입니다. |
+| 평가 | 정확함. |
+
+### 문장 ③: "I learned that one the hard way, watching an agent mark a broken script "complete" with total confidence."
+
+| 구분 | 내용 |
+|---|---|
+| 제출 번역 | 저는 이 사실을 뼈저리게 깨달았습니다. 인공지능 에이전트가 완전히 망가진 스크립트를 "완료"라고 확신에 찬 어조로 표시하는 것을 목격했기 때문입니다. |
+| 평가 | 의미 전달은 잘 됨. 다만 두 가지 미세한 뉘앙스 차이가 있음. |
+
+- 원문의 "watching..."은 분사구문으로, 두 문장으로 나누기보다는 "~을 지켜보면서 그 교훈을 힘들게 배웠다"처럼 **동시 상황**을 나타내는 것에 가깝습니다. 제출 번역처럼 "~때문입니다"로 인과관계를 명시하는 것도 자연스러운 한국어 표현이라 크게 문제는 아닙니다.
+- "with total confidence"는 "완전한 확신을 가지고"라는 뜻으로 에이전트의 **확신의 정도**를 말하는 것이지, "어조(tone)"를 말하는 것은 아닙니다. "확신에 찬 어조로"는 약간의 의역이 들어간 것으로, 틀렸다기보다는 원문에 없는 뉘앙스(목소리 톤)를 추가한 것입니다.
+- "broken"에 "완전히"라는 수식어를 붙인 것도 원문에는 없는 강조입니다. (원문의 "total"은 confidence를 수식하지 script를 수식하지 않습니다.)
+
+### 문장 ④: "Its own confidence isn't evidence."
+
+| 구분 | 내용 |
+|---|---|
+| 제출 번역 | 에이전트의 확신은 증거가 아닙니다. |
+| 평가 | 정확함. |
+
+### 문장 ⑤: "A test that passes is evidence."
+
+| 구분 | 내용 |
+|---|---|
+| 제출 번역 | 테스트를 통과해야 증거가 됩니다. |
+| 평가 | 미세한 뉘앙스 차이 있음. |
+
+원문은 "통과하는 테스트 = 증거이다"라는 **단순 정의/예시** 문장입니다. 반면 제출 번역 "~해야 증거가 됩니다"는 "증거가 되려면 반드시 테스트를 통과해야 한다"는 **필요조건**처럼 읽힙니다. 의미가 크게 어긋나진 않지만, 원문은 "이것도 증거의 한 예다"를 말하는 것이지 "이것 없이는 증거가 될 수 없다"를 말하는 것은 아닙니다.
+
+제안: **통과한 테스트는 증거입니다.** (또는: 테스트를 통과하면, 그것이 증거입니다.)
+
+### 문장 ⑥: "So is a human who looked at the result and said yes." — ⚠️ 핵심 오류
+
+| 구분 | 내용 |
+|---|---|
+| 제출 번역 | 결과를 직접 확인하고 "네"라고 답한 사람의 말도 증거가 될 수 없습니다. |
+| 평가 | **의미가 반대로 뒤집힌 오역.** |
+| 정확한 번역 | 결과를 보고 "좋다"고 확인해준 사람**도 마찬가지로 증거입니다.** |
+
+이 문장은 `So + 동사(is) + 주어(a human...)` 형태의 **도치 구문**으로, 앞 문장의 긍정적 진술에 동의(= "그것도 마찬가지다")하는 구조입니다. 즉, "테스트를 통과하는 것이 증거이다. **그리고 사람이 확인해준 것도 마찬가지로 증거이다.**"라는 뜻입니다. 부정문이 절대 아닙니다.
+
+이 오역이 일어난 이유는 뒤에서 자세히 설명하겠지만, "So"라는 단어를 접속사 "그래서"로 먼저 학습하는 경향과, 앞뒤 문장이 "확신은 증거가 아니다"처럼 부정적인 내용을 다루고 있어서 이어지는 문장도 부정으로 무의식적으로 맞춰 읽게 되는 현상이 겹쳐서 나타난 것으로 보입니다.
+
+### 문장 ⑦: ""I think this is finished" is neither of those things."
+
+| 구분 | 내용 |
+|---|---|
+| 제출 번역 | "이 정도면 된 것 같습니다"라는 말은 그 어느 것도 아닙니다. |
+| 평가 | 정확함. |
+
+"neither of those things"의 "those things"는 앞서 언급된 두 가지 증거(통과하는 테스트, 사람의 확인)를 가리키며, "AI의 자기 판단은 이 둘 중 어느 것도 아니다"라는 뜻을 정확히 살렸습니다.
+
+---
+
+## 3. 전체 수정 번역본
+
+> 대부분의 사람들이 **정반대로** 알고 있는 부분이 바로 이것입니다: AI가 스스로 '끝났다'고 판단하도록 절대 내버려두지 마십시오. 저는 이 교훈을 호되게 배웠습니다. 어떤 에이전트가 완전히 망가진 스크립트를 한 치의 의심도 없이 "완료"라고 표시하는 모습을 지켜보면서 말입니다. AI 자신의 확신은 증거가 아닙니다. 통과한 테스트는 증거입니다. 결과를 보고 "좋다"고 말한 사람**도 마찬가지로 증거입니다.** "이 정도면 끝난 것 같다"는 그 둘 중 **어느 것도 아닙니다.**
+
+---
+
+## 4. 핵심 문법 정리
+
+### 4-1. "get + O + backward" — 관용 표현
+
+"거꾸로/반대로 이해하다"라는 뜻의 관용구입니다. 단순히 "틀리다(wrong)"와는 달리, **정확히 반대 방향으로** 알고 있다는 뉘앙스를 담습니다.
+
+### 4-2. "let + O + 동사원형" — 사역동사 구문
+
+"~하게 놔두다, 허용하다"라는 뜻의 5형식 구문입니다. "let the AI decide"에서 decide는 원형부정사입니다.
+
+### 4-3. "learn ~ the hard way" — 관용 표현
+
+"쉽게 배운 게 아니라 힘든 경험/실수를 통해 배우다"라는 뜻입니다.
+
+### 4-4. 분사구문 "watching an agent mark..."
+
+주절의 주어(I)와 동일한 주체가 하는 동시 동작을 나타내는 분사구문입니다. "~하면서"로 해석합니다.
+
+### 4-5. "mark + O + OC" — 5형식 구문
+
+`mark A "complete"` = "A를 '완료'라고 표시하다". 목적격보어 자리에 형용사(complete)가 옵니다.
+
+### 4-6. ⭐ "So + V + S" — 도치를 이용한 동의 구문 (이번 문장의 핵심)
+
+이것이 이번 단락에서 가장 중요한 문법 포인트입니다.
+
+- **구조:** So + (조동사/be동사) + 주어
+- **의미:** "~도 역시 그렇다" (앞 문장의 긍정 내용에 대한 동의)
+- **주의:** 이건 "그래서"라는 뜻의 접속사 So와는 **전혀 다른 문법**입니다.
+
+비교:
+| 문장 | 의미 |
+|---|---|
+| A test that passes is evidence. So is a human who... | 사람의 확인**도** 증거이다. (긍정 동의) |
+| It rained, so I brought an umbrella. | 비가 와서(그래서) 우산을 챙겼다. (인과 접속사) |
+
+부정문에서는 "Neither/Nor + V + S" 형태가 대응됩니다. (예: "I don't like it." "Neither do I." = "나도 안 좋아해.")
+
+### 4-7. "neither of those things"
+
+"those things"는 앞 문장들에서 언급된 두 항목(통과하는 테스트, 사람의 확인)을 가리키는 조응(anaphora) 표현이며, "neither of + 복수명사"는 "둘 중 어느 것도 ~아니다"라는 부정 표현입니다.
+
+---
+
+## 5. 구조 다이어그램 — 도치 구문의 의미
+
+```mermaid
+flowchart TD
+  N1["일반 어순이라면:<br/>A human who looked at the result and said yes"]
+  N2["is also evidence"]
+  N1 --> N2
+  N2 -.같은 의미를 도치로 표현하면.-> I1
+
+  subgraph INVERTED["실제 문장: So-도치 구문"]
+    I1["So"]
+    I2["is"]
+    I3["a human who looked at the result and said yes"]
+    I1 --> I2
+    I2 --> I3
+  end
+```
+
+이 도치 구조는 단순히 문체를 위한 장식이 아니라, **앞 문장과 같은 종류(=증거)에 속한다는 것을 문법적으로 표시하는 장치**입니다. 어순이 뒤바뀌는 것 자체가 "동의/포함"이라는 문법적 의미를 전달합니다.
+
+---
+
+## 6. 유사한 문장 패턴들
+
+### "So + V + S" (긍정 동의 도치) 패턴
+
+| 예문 | 번역 |
+|---|---|
+| She passed the exam. So did her brother. | 그녀는 시험에 합격했다. 그녀의 남동생도 마찬가지다. |
+| He can speak French. So can she. | 그는 프랑스어를 할 수 있다. 그녀도 마찬가지다. |
+| A signed contract is proof. So is a recorded verbal agreement. | 서명된 계약서는 증거이다. 녹음된 구두 합의**도** 마찬가지다. |
+| The first test showed improvement. So did the second. | 첫 번째 테스트에서 개선이 나타났다. 두 번째도 마찬가지였다. |
+
+### "Neither/Nor + V + S" (부정 동의 도치) 패턴
+
+| 예문 | 번역 |
+|---|---|
+| I haven't seen that movie. Neither have I. | 나도 그 영화 못 봤어. |
+| She didn't agree, and neither did I. | 그녀도 동의하지 않았고, 나도 마찬가지였다. |
+
+### "get ~ backward" 관용구 패턴
+
+| 예문 | 번역 |
+|---|---|
+| You've got the whole story backward. | 넌 이야기를 완전히 거꾸로 알고 있어. |
+| People often get cause and effect backward. | 사람들은 원인과 결과를 종종 거꾸로 이해한다. |
+
+### "learn ~ the hard way" 패턴
+
+| 예문 | 번역 |
+|---|---|
+| She learned that lesson the hard way, after losing her savings. | 그녀는 저축을 다 잃고 나서야 그 교훈을 뼈저리게 배웠다. |
+
+---
+
+## 7. 왜 영어권이 아닌 사람들이 이런 문장을 어려워하는가
+
+**① "So + V + S" 도치 구문의 다의성 — 오늘 오역의 핵심 원인**
+대부분의 학습자는 "so"를 "그래서(인과 접속사)"로 가장 먼저, 가장 많이 배웁니다. 그런데 문장 맨 앞에서 "So + 동사 + 주어"처럼 어순이 도치되면 이것은 완전히 다른 문법(동의 표현)으로 전환됩니다. 이 전환 신호가 오직 **어순**에만 담겨 있기 때문에, "so"의 가장 익숙한 뜻(그래서)에 붙들려 있으면 도치라는 신호를 놓치기 쉽습니다. 한국어는 "~도 그렇다/마찬가지다"를 표현할 때 어순을 바꾸지 않고 조사("도")를 붙이기 때문에, **어순 변화 자체가 문법적 의미를 담는다**는 개념 자체가 한국어 화자에게는 낯섭니다.
+
+**② 주변 맥락의 부정적 프레이밍이 만드는 착시**
+바로 앞 문장이 "Its own confidence isn't evidence(확신은 증거가 아니다)"처럼 부정문이었기 때문에, 독자는 이어지는 내용도 계속 "증거가 아닌 것들"을 나열하는 흐름이라고 무의식적으로 예상하게 됩니다. 이 상태에서 "So is a human..."을 만나면, 문법 구조를 정확히 분석하기보다 이미 형성된 "부정적 흐름"이라는 기대에 맞춰 의미를 끼워 맞추기 쉽습니다. 이번 오역도 바로 이 패턴을 보여주는 좋은 사례입니다.
+
+**③ 관용구의 비합성성 (get backward, learn the hard way)**
+"get backward"나 "learn the hard way" 같은 표현은 각 단어의 뜻을 합쳐도 전체 의미가 유추되지 않는 관용구입니다. 이런 표현은 사전적 지식이 아니라 **경험적으로 통째로 암기**해야 하기 때문에, 처음 접하는 학습자에게는 큰 장벽이 됩니다.
+
+**④ 분사구문의 압축 구조**
+"watching an agent mark..."처럼 주어와 접속사가 생략된 분사구문은 이전 분석에서도 다뤘듯, 생략된 요소를 스스로 복원해야 하는 부담을 줍니다.
+
+**⑤ 담화 층위의 조응 표현 ("those things")**
+"neither of those things"가 가리키는 대상이 문장 내부가 아니라 앞의 두 문장에 걸쳐 있기 때문에, 문장 하나하나를 독립적으로 해석하는 습관을 가진 학습자는 이 지시 관계를 놓치기 쉽습니다.
+
+**정리하면**, 오늘 발견된 오역은 단순 실수가 아니라 **"so"라는 단어의 다의성 + 도치라는 소리 없는 문법 신호 + 부정적 맥락의 착시**가 겹쳐서 생기는, 매우 전형적이고 예측 가능한 유형의 오류입니다. 이 구문("So + V + S")은 한 번 명확히 인지하고 나면 이후로는 훨씬 잘 걸러낼 수 있는 패턴이기도 합니다.
+
+---
+
+## 8. 요약
+
+| 항목 | 내용 |
+|---|---|
+| 전체 평가 | 대체로 자연스럽고 정확하나, 한 문장(⑥)에서 의미가 정반대로 뒤집힌 중대한 오류 발견 |
+| 핵심 오류 문장 | "So is a human who looked at the result and said yes." → "~도 증거이다"(긍정)를 "~증거가 될 수 없다"(부정)로 오역 |
+| 오류의 문법적 원인 | "So + V + S" 도치 구문(긍정 동의)을 인지하지 못함 |
+| 그 외 미세한 뉘앙스 차이 | ① "get backward"의 "정반대" 뉘앙스 약화 ② "with total confidence"를 "어조"로 의역 ③ "A test that passes is evidence"를 필요조건처럼 번역 |
+| 핵심 문법 포인트 | So+V+S 도치, mark+O+OC, 분사구문, 관용구(get backward, learn the hard way) |
+
+---
+
 작성 일자: 2026-08-04
