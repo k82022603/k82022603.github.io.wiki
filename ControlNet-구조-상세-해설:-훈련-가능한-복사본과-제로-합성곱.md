@@ -124,7 +124,7 @@ ControlNet은 원래 스테이블 디퓨전 1.x를 대상으로 설계되었고,
 
 ![image_02](https://github.com/k82022603/k82022603.github.io/blob/8da925bf580e5ec29e9ce9631c5399522e825ff1/assets/img/20241104-Claude.ai-01.png?raw=true)
 
-이 화면은 브라우저에서 claude.ai 대화 하나를 캡처한 것입니다. 상단에는 여러 개의 탭이 열려 있고("PostgreSQL | BLUEBUG'S BLOG", "Deploy Jekyll site to Pages", "ControlNet Architecture Explai...", "무당기훈 | 밀리의서재"), 그중 "ControlNet Architecture Explained"라는 제목의 대화가 활성 탭으로 표시되어 있습니다.
+이 화면은 브라우저에서 claude.ai 대화 하나를 캡처한 것입니다. 
 
 대화 내용을 보면 2024년 11월 14일 오전 10시 11분에, 지금 논의 중인 것과 동일한 ControlNet 구조도를 첨부하고 "설명해주세요"라는 짧은 메시지를 보낸 기록이 남아 있습니다. 이에 대한 이전 Claude의 답변은 구조를 두 부분으로 나누어 다음과 같이 요약하고 있습니다.
 
