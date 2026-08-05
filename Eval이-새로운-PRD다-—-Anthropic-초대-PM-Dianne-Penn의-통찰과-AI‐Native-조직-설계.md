@@ -4,11 +4,12 @@
 @tags: AI, AX, ai-native, Skills, eval-driven-development, Claude.write
 -->
 
+
 # Eval이 새로운 PRD다 — Anthropic 초대 PM Dianne Penn의 통찰과 AI-Native 조직 설계 [#](https://claude.ai/public/artifacts/87a443ae-bf86-4df5-ae87-fdb8e03a0887)
 
 > 원문 출처
 > - Threads 게시물: https://www.threads.com/share/BAV1SPREwi/
-> - 원 영상: Lenny's Podcast, "Why AI is going vertical (again) | Dianne Penn (Anthropic)" — https://youtu.be/tivaWTTVRhY
+> - 원 영상: Lenny's Podcast, "Why AI is going vertical (again) - Dianne Penn (Anthropic)" — https://youtu.be/tivaWTTVRhY
 
 ---
 
