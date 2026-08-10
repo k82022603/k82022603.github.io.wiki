@@ -1,8 +1,9 @@
 <!--
 @date: 2026-04-08 21:30:00
 @categories: AI, AI Agent
-@tags: AI, agentic-ai, coding-agents, docker-sandbox, docker-mcp-gateway, amd-gpu, ai-agent, ai-agent-framework, OpenClaw, samanova-rdu, agentic-caching, process-debt, tribal-knowledge, google-adk, cloud-run, multi-agent, A2A, DeepMind, ai-studio, Claude.write
+@tags: AI, agentic-ai, coding-agents, docker-sandbox, mcp-gateway, amd-gpu, ai-agent, ai-agent-framework, OpenClaw, samanova-rdu, agentic-caching, process-debt, tribal-knowledge, google-adk, cloud-run, multi-agent, A2A, DeepMind, ai-studio, Claude.write
 -->
+
 
 # Agentic AI Conference 2026 — Day 2 [#](https://claude.ai/public/artifacts/63d07dbb-3cdd-4299-9bd2-f58eac3b9a9c)
 
