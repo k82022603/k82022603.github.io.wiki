@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-03 18:50:00
-@categories: TechStack, Architecture
-@tags: MSA, building-microservices, decomposing-database, shared-database, database-view, database-wrapping-service, database-as-a-service-interface, aggregate-exposing-monolith, change-data-ownership, Claude.write
+@categories: TechStack, MSA
+@tags: MSA, Microservices, building-microservices, decomposing-database, shared-database, database-view, database-wrapping-service, database-as-a-service-interface, aggregate-exposing-monolith, change-data-ownership, Claude.write
 -->
+
 
 # 마이크로서비스 도입, 이렇게 한다 — 데이터베이스 분해: 공유 DB에서 서비스별 독립 DB로 가는 4가지 패턴 [#](https://claude.ai/public/artifacts/2fbc344a-2fd7-48a7-8cb5-e168a049df13)
 ## 4장 상세 해설
