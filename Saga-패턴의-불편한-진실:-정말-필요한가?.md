@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-10 23:50:00 +0900
-@categories: TechStack, Software Architecture
-@tags: Architecture, Microservices, software-architecture, distributed-systems, saga-pattern, DDD, domain-driven-design, Architect, Claude.write
+@categories: TechStack, MSA
+@tags: MSA, Architecture, Microservices, software-architecture, distributed-systems, saga-pattern, DDD, domain-driven-design, Architect, Claude.write
 -->
+
 
 # Saga 패턴의 불편한 진실: 정말 필요한가? [#](https://claude.ai/public/artifacts/c0d0e833-0993-4bba-9491-5c242df6d286)
 
