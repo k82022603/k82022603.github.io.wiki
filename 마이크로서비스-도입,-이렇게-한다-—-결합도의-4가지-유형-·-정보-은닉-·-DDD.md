@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-03 18:40:00
-@categories: TechStack, Architecture
-@tags: MSA, building-microservices, information-hiding, implementation-coupling, temporal-coupling, deployment-coupling, domain-coupling, DDD, domain-driven-design, Aggregate, sql-join, modular-monolith, schema-per-service, distributed-monolith, Claude.write
+@categories: TechStack, MSA
+@tags: MSA, Microservices, building-microservices, information-hiding, implementation-coupling, temporal-coupling, deployment-coupling, domain-coupling, DDD, domain-driven-design, Aggregate, sql-join, modular-monolith, schema-per-service, distributed-monolith, Claude.write
 -->
+
 
 # 마이크로서비스 도입, 이렇게 한다 — 결합도의 4가지 유형 · 정보 은닉 · DDD [#](https://claude.ai/public/artifacts/741af129-270c-4709-9079-61da34f11e0d)  
 ## 1장 심화 해설 (실전 질문: 구축 기간이 짧으면 공통 DB + SQL JOIN이 허용되는가?)
