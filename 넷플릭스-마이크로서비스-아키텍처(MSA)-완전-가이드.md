@@ -1,8 +1,9 @@
 <!--
 @date: 2026-01-11 22:30:00 +0900
-@categories: TechStack, Architecture
-@tags: Architecture, Microservices, Netflix, infrastructure, distributed-systems, cloud-native, spring-cloud, case-study, Architect, Claude.write
+@categories: TechStack, MSA
+@tags: MSA, Architecture, Microservices, Netflix, infrastructure, distributed-systems, cloud-native, spring-cloud, case-study, Architect, Claude.write
 -->
+
 
 # 넷플릭스 마이크로서비스 아키텍처(MSA) 완전 가이드 [#](https://claude.ai/public/artifacts/43414e70-eb03-4f43-a61f-46cacd0bec7c)
 
