@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-03 18:30:00
-@categories: TechStack, Architecture
-@tags: MSA, building-microservices, loose-coupling, business-functionality, three-tiered-architecture, conway-law, inverse-conway-maneuver, team-topologies, Claude.write
+@categories: TechStack, MSA
+@tags: MSA, Microservices, building-microservices, loose-coupling, business-functionality, three-tiered-architecture, conway-law, inverse-conway-maneuver, team-topologies, Claude.write
 -->
+
 
 
 # 마이크로서비스 도입, 이렇게 한다 — "더도 덜도 아닌 딱 마이크로서비스" + 콘웨이의 법칙으로 MSA 개발·운영 조직 설계하기  
