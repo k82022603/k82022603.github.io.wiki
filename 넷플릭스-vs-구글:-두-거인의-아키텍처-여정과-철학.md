@@ -4,6 +4,7 @@
 @tags: Architecture, MSA, Microservices, Netflix, Google, Kubernetes, Borg, infrastructure, distributed-systems, cloud-native, case-study, Architect, Claude.write
 -->
 
+
 # 넷플릭스 vs 구글: 두 거인의 아키텍처 여정과 철학
 
 > "넷플릭스는 AWS 위에서 세계 최대의 마이크로서비스 생태계를 구축했고,  
