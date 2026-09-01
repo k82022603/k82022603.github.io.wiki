@@ -9,6 +9,10 @@
 
 ### 대상 파일: [`product-composite-demo.zip`](https://drive.google.com/file/d/1510_-ydPujXVvoNw341rFsGNWO8xHKDp/view?usp=sharing)
 
+## 관련글
+
+[**RestTemplate과 스프링 "주입(Injection)"**](https://k82022603.github.io/posts/resttemplate%EA%B3%BC-%EC%8A%A4%ED%94%84%EB%A7%81-%EC%A3%BC%EC%9E%85(injection)/)
+
 ---
 
 ## 0. 이 문서에 대하여
