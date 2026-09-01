@@ -1,5 +1,5 @@
 <!--
-@date: 2026-09-01 07:50:00
+@date: 2026-09-01 20:00:00
 @categories: TechStack, Architecture
 @tags: Architecture, spring-boot, dependency-injection, Claude.write
 -->
