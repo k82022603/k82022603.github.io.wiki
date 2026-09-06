@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-03 20:00:00
 @categories: AI, Material
-@tags: AI, ai-agent, Claude.write
+@tags: AI, ai-agent, 단상, Claude.write
 -->
+
 
 # "Agent는 100MD면 끝난다"는 착각 — 처음 해보는 일의 공수는 어떻게 계산하는가 [#](https://claude.ai/public/artifacts/494cda50-9632-4857-ba37-0cdbf3057a77)
 
