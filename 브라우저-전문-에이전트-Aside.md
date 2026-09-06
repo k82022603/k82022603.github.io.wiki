@@ -1,8 +1,9 @@
 <!--
 @date: 2026-08-17 20:00:00
-@categories: AI, Material
+@categories: AI, AI Agent 
 @tags: AI, agent-browser, Aside, ai-native-browser, Y-Combinator, Claude.write
 -->
+
 
 # "브라우저 전문 에이전트" Aside [#](https://claude.ai/public/artifacts/39cc07ac-2224-4d4d-ad1b-984819ba62dc)
 
