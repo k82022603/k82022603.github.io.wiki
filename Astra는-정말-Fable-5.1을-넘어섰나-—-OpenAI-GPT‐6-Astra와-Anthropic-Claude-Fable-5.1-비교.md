@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-06 08:00:00
 @categories: AI, GPT-6 Astra
-@tags: AI, GPT-6-Astra, Fable-5, Claude.write
+@tags: AI, GPT-6-Astra, Fable-5.1, Claude.write
 -->
+
 
 
 # Astra는 정말 Fable 5.1을 넘어섰나 — OpenAI GPT-6 Astra와 Anthropic Claude Fable 5.1 비교 [#](https://claude.ai/public/artifacts/7f85b319-cad9-4c1c-bd96-b81a1875210b)
