@@ -1,3 +1,9 @@
+<!--
+@date: 2026-09-02 21:00:00
+@categories: AI, Claude Design
+@tags: AI, claude-design, akclaude-code, Skills , Claude.write
+-->
+
 # 클로드 디자인 ↔ 클로드 코드 왕복이 끝난 이유 — `/design` 스킬 [#](https://claude.ai/public/artifacts/44357eaa-bbf9-48cf-bf13-041835a787bb)
 
 *작성 기준일: 2026년 9월 2일 / 최신 웹 검색 및 앤트로픽 공식 문서 교차검증 기반*
