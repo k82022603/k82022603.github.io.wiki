@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-04 20:00:00
 @categories: AI, AX (AI Transformation)
-@tags: AI, AX, agentic-platform, Oreo, ReKA, sLLM, LoRA, A2A, AgenticOps, Ralph, 단상, Claude.write
+@tags: AI, AX, agent-platform, Oreo, ReKA, sLLM, LoRA, A2A, AgenticOps, Ralph, 단상, Claude.write
 -->
+
 
 
 
