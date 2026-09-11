@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-29 09:00:00
 @categories: AI, AX (AI Transformation)
-@tags: AI, AX, agentic-platform, Oreo, ReKA, LangGraph, Supervisor, A2A, RAG, multi-model-architecture, LlamaIndex, LLM-as-a-judge, ai-observability, LiteLLM, SSOT, 단상, Claude.write
+@tags: AI, AX, agent-platform, Oreo, ReKA, LangGraph, Supervisor, A2A, RAG, multi-model-architecture, LlamaIndex, LLM-as-a-judge, ai-observability, LiteLLM, SSOT, 단상, Claude.write
 -->
+
 
 # 사내 AI 에이전트 플랫폼 아키텍처  - Oreo · ReKA · LangGraph Supervisor · A2A · 계약형 RAG [#](https://claude.ai/public/artifacts/e557512d-4151-4c2d-93ce-b39b3e67a98c)
 
