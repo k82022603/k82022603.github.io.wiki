@@ -1,8 +1,9 @@
 <!--
 @date: 2026-08-27 20:30:00
-@categories: AI, AI Agent
-@tags: AI, Grok, grok-bot, Claude.write
+@categories: AI, Harness
+@tags: AI, ai-agent, grok-bot, Claude.write
 -->
+
 
 # "Grok Bot" 에이전트 튜토리얼, 무엇을 말하고 있나 [#](https://claude.ai/public/artifacts/db4306cd-8ebe-4859-b6b6-78e906a4b7a0)
 
