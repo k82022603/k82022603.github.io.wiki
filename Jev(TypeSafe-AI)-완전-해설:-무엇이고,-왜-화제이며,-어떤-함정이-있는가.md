@@ -1,8 +1,9 @@
 <!--
-@date: 2026-09-21 21:00:00
+@date: 2026-09-19 22:00:00
 @categories: AI, Model
 @tags: AI, Jev, TypeSafe, Claude.write
 -->
+
 
 # Jev(TypeSafe AI) 완전 해설: 무엇이고, 왜 화제이며, 어떤 함정이 있는가 [#](https://claude.ai/share/9456711d-8432-4868-82bb-863fc0db47c9)
 
