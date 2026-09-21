@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-21 20:00:00
 @categories: AI, AI Agent
-@tags: AI, agent-browser, Aside, ai-native-browser, chromium-browser-automation, Playwright, Ego-lite, Claude.write
+@tags: AI, agent-browser, Aside, ai-native-browser, chromium-browser-automation, playwright-mcp, Ego-lite, Claude.write
 -->
+
 
 # Aside 브라우저 에이전트와 "가려운 곳을 긁어주는 서비스" [#](https://claude.ai/share/a8c928ad-9a8e-4b8b-bfe9-30304f16c681)
 
