@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-23 07:00:00
 @categories: AI, Claude
-@tags: AI, Opus-5, Lean, TLA, claude-agent-sdk, BorisChernyk, claude-tag, formal-verification, Claude.write
+@tags: AI, Opus-5.5, Lean, TLA, claude-agent-sdk, BorisChernyk, claude-tag, formal-verification, Claude.write
 -->
+
 
 # Opus 5.5가 Lean으로 Claude Agent SDK를 "증명"한 사건
 
