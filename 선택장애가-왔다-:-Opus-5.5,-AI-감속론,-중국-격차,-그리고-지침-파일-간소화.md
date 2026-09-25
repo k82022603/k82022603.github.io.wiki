@@ -4,7 +4,7 @@
 @tags: AI, Opus-5.5, Claude.write
 -->
 
-# "선택장애가 왔다" : Opus 5.5, AI 감속론, 중국 격차, 그리고 지침 파일 간소화
+# "선택장애가 왔다" : Opus 5.5, AI 감속론, 중국 격차, 그리고 지침 파일 간소화 [#](https://claude.ai/share/051b94f4-ef13-4b00-a720-d6630b615e43)
 
 - 작성 기준일: 2026-09-24
 - 대상: Threads 게시글(계정 choi.openai)과 그 아래 댓글 6개
