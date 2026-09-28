@@ -4,7 +4,7 @@
 @tags: AI, AX, large-company, network-separation, N2SF, ai-gateway, Claude.write
 -->
 
-# 왜 나는 클로드와 사내망을 잇는 '인간 API'가 되었는가
+# 왜 나는 클로드와 사내망을 잇는 '인간 API'가 되었는가 [#](https://claude.ai/share/5941192a-7dbd-4460-93d6-9101fbe8b3f7)
 ### 대기업 AX 프로젝트와 한국형 망분리 딜레마
 
 ```
