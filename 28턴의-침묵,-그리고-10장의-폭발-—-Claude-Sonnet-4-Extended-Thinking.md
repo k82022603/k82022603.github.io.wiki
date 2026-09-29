@@ -5,6 +5,7 @@
 -->
 
 
+
 # 28턴의 침묵, 그리고 10장의 폭발 — Claude Sonnet 4 Extended Thinking [#](https://github.com/k82022603/RummiArena/blob/main/docs/03-development/18-claude-sonnet4-extended-thinking.md)
 
 - **작성일**: 2026-04-12
