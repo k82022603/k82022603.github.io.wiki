@@ -1,8 +1,9 @@
 <!--
 @date: 2026-07-03 22:00:00
 @categories: AI, Claude
-@tags: AI, Fable-5, Opus-4.8, Claude-Sonnet-5, multi-model-orchestration, Claude.write
+@tags: AI, Fable-5, Opus-4.8, Sonnet-5, multi-model-orchestration, Claude.write
 -->
+
 
 
 # Fable 5 메인 전환, 협업 모델은 어떻게 재조정되었나 — Opus 4.8·Sonnet 5 역할 분담의 배경과 의미 [#](https://claude.ai/public/artifacts/577b2a83-4643-477d-b4ff-e4148715ac33)
