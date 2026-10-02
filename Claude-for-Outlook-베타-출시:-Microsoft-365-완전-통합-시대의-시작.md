@@ -6,6 +6,7 @@
 
 
 
+
 # Claude for Outlook 베타 출시: Microsoft 365 완전 통합 시대의 시작
 
 > **문서 작성일**: 2026년 6월 26일  
