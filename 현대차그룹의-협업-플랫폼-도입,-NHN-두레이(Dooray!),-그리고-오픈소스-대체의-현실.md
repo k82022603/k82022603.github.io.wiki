@@ -1,3 +1,9 @@
+<!--
+@date: 2026-10-01 20:10:00
+@categories: AI, AX (AI Transformation) 
+@tags: AI, large-company, Jira, Confluence, Dooray, microsoft-365, Claude.write
+-->
+
 # 현대차그룹의 협업 플랫폼 도입, NHN 두레이(Dooray!), 그리고 오픈소스 대체의 현실 [#](https://claude.ai/share/8ea1327e-7c21-4166-a44f-81d4ff8f3b5f)
 
 > **한 줄 요약**
