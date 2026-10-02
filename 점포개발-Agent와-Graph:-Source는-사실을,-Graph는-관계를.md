@@ -4,7 +4,7 @@
 @tags: AI, knowledge-graph, ai-agent, GraphRAG, 단상, Claude.write
 -->
 
-# 점포개발 Agent와 Graph: "Source는 사실을, Graph는 관계를"
+# 점포개발 Agent와 Graph: "Source는 사실을, Graph는 관계를" [#](https://claude.ai/share/1ec9685c-4367-44bb-ba90-05dd98402a8d)
 
 - 작성일: 2026-10-02
 - 분석 대상: 점포개발 Agent를 고민하며 Graph를 바라본 단상(사용자가 본문을 직접 전달)
