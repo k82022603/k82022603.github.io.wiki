@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-26 07:00:00
 @categories: AI, Claude
-@tags: AI, Copilot, microsoft-office, Claude, Claude.write
+@tags: AI, Copilot, microsoft-365, Claude, Claude.write
 -->
+
 
 
 # Claude for Outlook 베타 출시: Microsoft 365 완전 통합 시대의 시작
