@@ -1,7 +1,7 @@
 <!--
 @date: 2026-10-02 20:10:00
 @categories: AI, RAG & Knowledge Retrieval
-@tags: AI, knowledge-graph, ai-agent, 단상, Claude.write
+@tags: AI, knowledge-graph, ai-agent, GraphRAG, 단상, Claude.write
 -->
 
 # 점포개발 Agent와 Graph: "Source는 사실을, Graph는 관계를"
