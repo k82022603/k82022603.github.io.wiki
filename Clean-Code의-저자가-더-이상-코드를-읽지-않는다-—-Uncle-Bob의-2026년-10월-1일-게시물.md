@@ -1,6 +1,6 @@
 <!--
 @date: 2026-10-03 06:40:00
-@categories: AI, Vibe Coding
+@categories: AI, Uncle Bob Martin
 @tags: AI, Uncle-Bob-Martin, clean-code, Claude.write
 -->
 
