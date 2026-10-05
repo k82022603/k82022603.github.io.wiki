@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-05 11:04:00
 @categories: AI, AX (AI Transformation) 
-@tags: AI, AX, expert-agent, agentic-organization, coordination-cost, 10x-developer, Claude.write
+@tags: AI, AX, FTE, expert-agent, agentic-organization, coordination-cost, 10x-developer, Claude.write
 -->
+
 
 
 # AX 조직 재설계의 핵심 아이디어를 아주 쉽게, 그리고 근거와 함께 풀어보기 [#](https://claude.ai/share/3ea56708-4a45-489c-866b-1331d3a16470)
