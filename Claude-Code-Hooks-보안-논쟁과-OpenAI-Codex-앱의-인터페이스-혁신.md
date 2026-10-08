@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-07 21:00:00
 @categories: AI, Vibe Coding
-@tags: AI, claude-code-hook, cluade-code, Codex, Claude.write
+@tags: AI, claude-code-hook, claude-code, Codex, Claude.write
 -->
+
 
 # Claude Code Hooks 보안 논쟁과 OpenAI Codex 앱의 인터페이스 혁신 [#](https://claude.ai/public/artifacts/e3880985-539e-42eb-822e-d9c774de42af)
 
