@@ -1,8 +1,9 @@
 <!--
 @date: 2026-03-26 20:40:00
 @categories: AI, Claude
-@tags: AI, cluade-code, claude-cowork, Cowork, CLAUDE.md, terminal-agent, MCP, agent-skills, Dispatch, scheduled-tasks, Connectors, Claude.write
+@tags: AI, claude-code, claude-cowork, Cowork, CLAUDE.md, terminal-agent, MCP, agent-skills, Dispatch, scheduled-tasks, Connectors, Claude.write
 -->
+
 
 # Claude Cowork vs Claude Code 완전 정리 가이드 [#](https://claude.ai/public/artifacts/b51759a8-7b25-4152-b013-0af250e75c63)
 > 영상: ["Claude Code vs Cowork FINALLY Explained (which should you use?)"](https://www.youtube.com/watch?v=grh7CMl960s) — Brock (2026.03.26)  
