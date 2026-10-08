@@ -4,6 +4,7 @@
 @tags: AI, Cursor, cursor-3, claude-code, agent-window, pair-programming, SpaceX, ai-coding-platforms, IDE, Claude.write
 -->
 
+
 # AI 코딩 도구의 현재: Cursor 3, Claude Code, 그리고 개발자의 변화하는 일상 [#](https://claude.ai/public/artifacts/451af6d0-8c86-4f18-9218-e34f73a80bb8)
 
 > 요즘IT 연재 2편 심층 분석 — ["개발자의 커서 3 후기, 그들은 왜 따라가기 바쁠까?"](https://yozm.wishket.com/magazine/detail/3732/) + ["코드는 줄고 판단은 남았다: AI 시대 개발자의 일일일"](https://yozm.wishket.com/magazine/detail/3673/)
