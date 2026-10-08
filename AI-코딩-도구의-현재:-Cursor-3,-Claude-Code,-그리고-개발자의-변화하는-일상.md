@@ -1,7 +1,7 @@
 <!--
 @date: 2026-05-06 07:30:00
 @categories: AI, Cursor
-@tags: AI, Cursor, cursor-3, cluade-code, agent-window, pair-programming, SpaceX, ai-coding-platforms, IDE, Claude.write
+@tags: AI, Cursor, cursor-3, claude-code, agent-window, pair-programming, SpaceX, ai-coding-platforms, IDE, Claude.write
 -->
 
 # AI 코딩 도구의 현재: Cursor 3, Claude Code, 그리고 개발자의 변화하는 일상 [#](https://claude.ai/public/artifacts/451af6d0-8c86-4f18-9218-e34f73a80bb8)
