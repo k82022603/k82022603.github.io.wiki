@@ -1,8 +1,9 @@
 <!--
 @date: 2026-07-29 20:30:00
 @categories: AI, Claude
-@tags: AI, Claude, BorisCherny , Opus-5, cluade-code, prompt-injection, system-prompt, product-overhang, prompt-engineering, dynamic-workflows, empirical-science, Claude.write
+@tags: AI, Claude, BorisCherny , Opus-5, claude-code, prompt-injection, system-prompt, product-overhang, prompt-engineering, dynamic-workflows, empirical-science, Claude.write
 -->
+
 
 # Claude Code 창시자 보리스 체르니, Opus 5 출시 직후 YC Startup School에서 밝힌 것들 [#](https://claude.ai/public/artifacts/de3c4caa-3c6a-4ac3-a948-67d735eea546)
 
