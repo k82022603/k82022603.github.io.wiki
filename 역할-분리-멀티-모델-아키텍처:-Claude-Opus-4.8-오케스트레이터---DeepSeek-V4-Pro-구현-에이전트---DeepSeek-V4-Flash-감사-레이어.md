@@ -1,8 +1,9 @@
 <!--
 @date: 2026-06-11 20:00:00
 @categories: AI, AI Architecture
-@tags: AI, multi-model-architecture, Opus-4.8, DeepSeek-V4, cluade-code, Claude.write
+@tags: AI, multi-model-architecture, Opus-4.8, DeepSeek-V4, claude-code, Claude.write
 -->
+
 
 # 역할 분리 멀티 모델 아키텍처: Claude Opus 4.8 오케스트레이터 + DeepSeek V4 Pro 구현 에이전트 + DeepSeek V4 Flash 감사 레이어 [#](https://claude.ai/public/artifacts/54fd558e-59a2-4c5d-94ff-06ecb8721858)
 
