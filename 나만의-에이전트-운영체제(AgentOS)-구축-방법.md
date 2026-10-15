@@ -1,8 +1,9 @@
 <!--
 @date: 2026-05-01 19:00:00
 @categories: AI, AI Agent	
-@tags: AI, agent-os, knowledge-worker, tool-convergence, compounding-structure, executive-office, Claude.write
+@tags: AI, AgentOS, knowledge-worker, tool-convergence, compounding-structure, executive-office, Claude.write
 -->
+
 
 # 나만의 에이전트 운영체제(AgentOS) 구축 방법
 > **출처:** [AI Daily Brief — "How To Build a Personal Agentic Operating System"](https://www.youtube.com/watch?v=ntvkDnk_5jA)  
