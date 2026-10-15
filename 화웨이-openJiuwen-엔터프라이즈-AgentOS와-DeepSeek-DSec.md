@@ -1,7 +1,7 @@
 <!--
 @date: 2026-10-12 20:00:00
-@categories: AI, Platform & Framework
-@tags: AI, ai-agent-framework, Huawei, openJiuwen, AgentOS, DeepSeek, DSec, Claude.write
+@categories: AI, 중국 AI 미래지도
+@tags: AI, ai-agent-framework, Huawei, openJiuwen, AgentOS, DeepSeek, DSec, 중국AI미래지도, Claude.write
 -->
 
 # 화웨이 openJiuwen 엔터프라이즈 AgentOS와 DeepSeek DSec [#](https://claude.ai/share/43280241-0ecd-479b-9824-3178c138de67)
