@@ -933,6 +933,8 @@ teammate-github-id
 
 **`github/.github/pull_request_template.md`**
 
+{% raw %}
+
 ````markdown
 ## 무엇을 바꿨나요
 
@@ -950,6 +952,8 @@ teammate-github-id
 
 <!-- 문제가 생기면 어떻게 되돌리는지 적습니다. 예: 플래그를 끈다, 이 PR을 리버트한다. -->
 ````
+
+{% endraw %}
 
 `CLAUDE.md`는 원문의 설명대로 짧게 유지하고, 에이전트가 "다 했다"고 말하기 전에 실행해야 할 검증 명령을 담았습니다. 원문이 강조한 "실행 결과의 출력을 보여 달라"는 요구도 한 줄로 넣었습니다.
 
