@@ -5,6 +5,7 @@
 -->
 
 
+
 # Claude Code 팀은 어떻게 코드 리뷰를 하는가 [#](https://claude.ai/share/5fb89b30-2b0c-4a3d-954a-0ffd4516e908)
 
 - 원문: "How the Claude Code team does code review" (claude.dev Blog, Engineering)
@@ -945,7 +946,7 @@ teammate-github-id
 
 ## Risk
 
-<!-- 잘못되면 무엇이 깨질 수 있는지, 영향 범위(결제, 인증, 업데이트, CI 등)가 어디까지인지 적습니다. 
+// 잘못되면 무엇이 깨질 수 있는지, 영향 범위(결제, 인증, 업데이트, CI 등)가 어디까지인지 적습니다. 
 
 ## How to revert
 
