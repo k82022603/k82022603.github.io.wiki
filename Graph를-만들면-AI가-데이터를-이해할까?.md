@@ -1,7 +1,7 @@
 <!--
 @date: 2026-10-18 11:10:00
 @categories: AI, RAG & Knowledge Retrieval
-@tags: AI, graph-rag, knowledge-catalog, BigQuery-Graph, Google-Knowledge-Catalog, Claude.write
+@tags: AI, graph-rag, knowledge-catalog, BigQuery-Graph, Google-Knowledge-Catalog, 단상, Claude.write
 -->
 
 # "Graph를 만들면 AI가 데이터를 이해할까?" [#](https://claude.ai/share/7f458f59-3757-40ac-8e1f-709c625c458a)
