@@ -1,7 +1,7 @@
 <!--
 @date: 2026-10-19 20:00:00
 @categories: AI, Material
-@tags: AI, Claude.write
+@tags: AI, Epic-Games, Claude.write
 -->
 
 # 에픽게임즈의 언리얼 엔진 6와 AI 통합 상세 해설: 기사, 회사, 글쓴이 [#](https://claude.ai/share/69c1a57a-97c8-4f0b-aca2-fc94346b561a)
