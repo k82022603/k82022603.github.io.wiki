@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-19 07:00:00
 @categories: AI, Vibe Coding
-@tags: AI, ai-coding, Linux, Claude.write
+@tags: AI, Epic-Games, ai-coding, Linux, Claude.write
 -->
+
 
 # 에픽게임즈의 "바이브 코딩" 런처와 Linux용 포트나이트 [#](https://claude.ai/share/69c1a57a-97c8-4f0b-aca2-fc94346b561a)
 
