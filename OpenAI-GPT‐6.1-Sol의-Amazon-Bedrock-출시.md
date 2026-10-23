@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-30 07:10:00
 @categories: AI, Codex
-@tags: AI, GPT-6.1-Sol, Bedrock, Claude.write
+@tags: AI, OpenAI-DevDay, GPT-6.1-Sol, Bedrock, Claude.write
 -->
+
 
 
 # OpenAI GPT-6.1 Sol의 Amazon Bedrock 출시 [#](https://claude.ai/share/2b05ab95-6d0e-495d-ae89-48a5e3997de1)
