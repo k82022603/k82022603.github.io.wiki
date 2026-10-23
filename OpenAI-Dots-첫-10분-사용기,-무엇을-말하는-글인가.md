@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-02 20:30:00
 @categories: AI, Codex
-@tags: AI, OpenAI, dots, ChatGPT-agent, GPT-6-Astra, Aside, Claude.write
+@tags: AI, OpenAI-DevDay, dots, ChatGPT-agent, GPT-6-Astra, Aside, Claude.write
 -->
+
 
 
 # OpenAI Dots 첫 10분 사용기, 무엇을 말하는 글인가 [#](https://claude.ai/share/a84c2f7a-1903-4c77-8d13-705173340ea5)
