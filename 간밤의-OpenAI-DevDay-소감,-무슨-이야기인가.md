@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-30 07:20:00
 @categories: AI, Codex
-@tags: AI, GPT-6.1-Sol, Sonnet-5.5, dots, Ultrafast, Claude.write
+@tags: AI, OpenAI-DevDay, GPT-6.1-Sol, Sonnet-5.5, dots, Ultrafast, Claude.write
 -->
+
 
 # 간밤의 OpenAI DevDay 소감, 무슨 이야기인가 [#](https://claude.ai/share/47eebabd-73d8-4eb6-b41a-491b477dce86)
 
