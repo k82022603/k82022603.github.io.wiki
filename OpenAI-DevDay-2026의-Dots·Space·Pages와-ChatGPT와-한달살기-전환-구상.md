@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-02 07:10:00
 @categories: AI, Codex
-@tags: AI, OpenAI, dots, Claude.write
+@tags: AI, OpenAI-DevDay, dots, Claude.write
 -->
+
 
 # OpenAI DevDay 2026의 Dots·Space·Pages와 "ChatGPT와 한달살기" 전환 구상 [#](https://claude.ai/share/ebb68708-1e04-4d05-905c-09b151d56d72)
 
