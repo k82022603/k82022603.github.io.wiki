@@ -1,7 +1,7 @@
 <!--
 @date: 2026-10-23 07:00:00
 @categories: AI, Material
-@tags: AI, DevDay, Security, codex-security, Claude.write
+@tags: AI, OpenAI-DevDay, Security, codex-security, Claude.write
 -->
 
 # 2026년 10월 21일, 보안 사고가 한꺼번에 쏟아진 날: ARTEX, PHP2Shell, 그리고 DevDay Exchange 서울 후기
