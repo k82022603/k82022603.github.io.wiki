@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-21 20:00:00
 @categories: AI, Harness 
-@tags: AI, DeepSeek, DeepSeek-V4, deepseek-harness, OpenCode, codex-cli, hermes-agent, Pi, claude-code, kilo-code, grok-build-cli, effort-control, Claude.write
+@tags: AI, DeepSeek, DeepSeek-V4.1-Flash-1017, deepseek-harness, OpenCode, codex-cli, hermes-agent, Pi, claude-code, kilo-code, grok-build-cli, effort-control, Claude.write
 -->
+
 
 # DeepSeek V4.1 Flash 1017, 하네스 9종 벤치마크 [#](https://claude.ai/share/d49c8944-bd2f-4b6b-bb05-b27b25f00e13)
 
