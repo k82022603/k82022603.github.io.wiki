@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-22 20:30:00
 @categories: AI, Model
-@tags: AI, DeepSeek, DeepInfer, open-source-model, DSpark, deepseek-recipe, Inference, reasoning-model, Harness, Claude.write
+@tags: AI, DeepSeek, DeepInfer, open-source-model, DSpark, deepseek-recipe, Inference, reasoning-model, Harness, DeepSeek-V4.1-Flash-1017, Claude.write
 -->
+
 
 # DeepSeek DeepInfer 오픈소스 공개 [#](https://claude.ai/share/e4aa759a-6702-4dd5-beba-0807c68702ba)
 
