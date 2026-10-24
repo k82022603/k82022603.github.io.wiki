@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-18 11:30:00
 @categories: AI, Model
-@tags: AI, DeepSeek, DeepSeek-V4, deepseek-flash, OpenRouter, Claude.write
+@tags: AI, DeepSeek, DeepSeek-V4.1-Flash-1017, deepseek-flash, OpenRouter, Claude.write
 -->
+
 
 # DeepSeek V4.1 Flash 1017 [#](https://claude.ai/share/98251257-4ae6-482c-af24-f331b86bd5e0)
 
