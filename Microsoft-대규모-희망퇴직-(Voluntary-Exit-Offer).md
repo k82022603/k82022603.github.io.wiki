@@ -8,7 +8,7 @@
 
 - 기준일: 2026-10-27 (한국 시간)
 - 대상 소식: Microsoft가 2026년 10월 26일(미국 시간) 약 6만 명에게 자발적 퇴직 제안(VEO)을 공지한 건
-- 작성 원칙: 여러 매체의 보도에서 교차 확인된 내용만 사실로 서술하고, 확인되지 않은 부분과 해석은 그렇다고 명시했습니다.
+- 작성 원칙: 여러 매체의 보도 [#](https://news.hada.io/topic?id=36051) [#](https://www.seattletimes.com/business/microsoft/microsoft-offers-mass-buyouts-for-roughly-a-quarter-of-its-workforce/) 에서 교차 확인된 내용만 사실로 서술하고, 확인되지 않은 부분과 해석은 그렇다고 명시했습니다.
 
 ---
 
