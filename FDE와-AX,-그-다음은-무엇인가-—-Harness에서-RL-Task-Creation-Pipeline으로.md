@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-21 07:30:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, AX, harness-engineering, Ontology, RL-environment, FDE, research-engineer, Claude.write
 -->
+
 
 
 # FDE와 AX, 그 다음은 무엇인가 — Harness에서 RL Task Creation Pipeline으로 [#](https://claude.ai/share/022167d1-a0fb-40c8-bb27-f5a326e4177c)
