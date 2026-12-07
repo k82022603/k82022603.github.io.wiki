@@ -1,8 +1,9 @@
 <!--
 @date: 2026-08-19 20:30:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, FDE, Claude.write
 -->
+
 
 # 이해민 의원의 "FDE는 종합적 능력치를 필요로하는 직군입니다" [#](https://claude.ai/public/artifacts/4776b41d-81b3-42e5-a60b-9092dadffdb6)
 
