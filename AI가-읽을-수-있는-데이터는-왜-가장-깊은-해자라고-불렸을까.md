@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-03 07:45:00
-@categories: AI, AX (AI Transformation) 
+@categories: AI, FDE
 @tags: AI, Toss, AX, FDE, Claude.write
 -->
+
 
 # "AI가 읽을 수 있는 데이터"는 왜 가장 깊은 해자라고 불렸을까 [#](https://claude.ai/share/c5c8c5d3-4245-48fc-9519-95bc3712f87f)
 
