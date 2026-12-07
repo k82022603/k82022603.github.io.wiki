@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-05 07:58:00
-@categories: AI, AX (AI Transformation) 
+@categories: AI, FDE
 @tags: AI, FDE, Palantir, Ontology, forward-deployed-engineer, deployment-strategist, Claude.write
 -->
+
 
 # 팔란티어 서울 FDE 신입·인턴 채용 글, 무슨 내용인가 [#](https://claude.ai/share/ea383a9e-e45b-4891-b674-4d64e3b0f557)
 
