@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-21 07:00:00
-@categories: AI, Material
+@categories: AI, FDE
 @tags: AI, Developer, FDE, context-engineering, Claude.write
 -->
+
 
 # KPMG 포워드 디플로이드 엔지니어가 말하는 AI 시대의 개발 업무 변화 [#](https://claude.ai/share/ebc9f420-2004-434a-a416-912311301e5a)
 
