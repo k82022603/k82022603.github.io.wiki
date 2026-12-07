@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-21 20:30:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, FDE, Palantir, Claude.write
 -->
+
 
 # FDE 열풍 뒤에 숨은 두 개의 함정 [#](https://claude.ai/share/7bdb8dcd-ea17-4926-b49a-541407400f02)
 ## Revin 창업자 인터뷰로 읽는 버티컬 AI의 '현장 파견 전략'
