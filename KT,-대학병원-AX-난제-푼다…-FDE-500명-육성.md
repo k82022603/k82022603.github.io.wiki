@@ -1,8 +1,9 @@
 <!--
 @date: 2026-08-19 20:40:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, KT, FDE, Claude.write
 -->
+
 
 # KT, 대학병원 AX 난제 푼다… FDE 500명 육성 [#](https://claude.ai/public/artifacts/2da3d853-39ec-4c47-8895-075968d2c21c)
 
