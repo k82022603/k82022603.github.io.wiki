@@ -1,8 +1,9 @@
 <!--
 @date: 2026-07-23 20:00:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, Palantir, forward-deployed-engineer, FDE, enterprise-AX, Claude.write
 -->
+
 
 
 # 왜 대형 컨설팅 AI 프로젝트는 실패하는가 — 복잡성의 함정과 Forward Deployed Engineer 모델 [#](https://claude.ai/public/artifacts/5a14f1a9-ab84-431e-af0a-39b29ca8616c)
