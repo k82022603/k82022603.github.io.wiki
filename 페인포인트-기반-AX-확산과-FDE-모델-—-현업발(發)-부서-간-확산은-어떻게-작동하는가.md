@@ -1,8 +1,9 @@
 <!--
 @date: 2026-08-26 21:00:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, FDE, Claude.write
 -->
+
 
 # 페인포인트 기반 AX 확산과 FDE 모델 — 현업발(發) 부서 간 확산은 어떻게 작동하는가 [#](https://claude.ai/public/artifacts/30bd87a1-a952-4f26-8e35-c94474fa83f9)
 
