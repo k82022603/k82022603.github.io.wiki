@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-13 20:30:00
-@categories: AI, AI Agent
+@categories: AI, FDE
 @tags: AI, agentic-ai, ai-literacy, FDE, ai-agent, evidence-tracing, execution-provenance, Claude.write
 -->
+
 
 # 결과보다 증거를: Agentic AI 시대, "판단하는 능력"이 새로운 리터러시인가 [#](https://claude.ai/public/artifacts/3a861e0d-aa13-421a-b7c7-6f7919fd3a98)
 
