@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-03 08:05:00
-@categories: AI, AX (AI Transformation) 
+@categories: AI, FDE
 @tags: AI, FDE, Claude.write
 -->
+
 
 # "AI를 바르지 말고 프로세스를 다시 짜라" - Become a $1M/yr FDE [#](https://claude.ai/share/7aa91cd4-2448-48c8-99d9-63fa4cba4fb3)
 
