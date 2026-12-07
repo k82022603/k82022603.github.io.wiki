@@ -1,8 +1,9 @@
 <!--
 @date: 2026-08-22 08:00:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, FDE, Palantir, Ontology, knowledge-engineer, Claude.write
 -->
+
 
 # 팔란티어의 FDE와 지식엔지니어, 그리고 탑다운·버텀업 [#](https://claude.ai/public/artifacts/c199be22-b625-4ca7-82da-59f59a8ebf75)
 
