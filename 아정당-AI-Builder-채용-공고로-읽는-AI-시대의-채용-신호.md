@@ -1,8 +1,9 @@
 <!--
 @date: 2026-09-24 20:30:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, AX, ai-builder, FDE, ai-native, vibe-coding, fullstack-engineer, 아정당, Claude.write
 -->
+
 
 
 # 아정당 'AI Builder' 채용 공고로 읽는 AI 시대의 채용 신호 [#](https://claude.ai/share/7a2aec08-b4c7-4457-942c-e4a76135bd66)
