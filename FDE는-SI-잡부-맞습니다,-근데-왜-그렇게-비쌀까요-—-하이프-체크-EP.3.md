@@ -1,8 +1,9 @@
 <!--
 @date: 2026-08-21 20:00:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, FDE, Palantir, Claude.write
 -->
+
 
 # FDE는 SI 잡부 맞습니다, 근데 왜 그렇게 비쌀까요 — 하이프 체크 EP.3 [#](https://claude.ai/public/artifacts/2c42b48d-6d9f-46c1-8dad-d142924618c7)
 
