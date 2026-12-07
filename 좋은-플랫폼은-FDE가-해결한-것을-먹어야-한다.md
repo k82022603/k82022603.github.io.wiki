@@ -1,8 +1,9 @@
 <!--
 @date: 2026-08-29 21:00:00
-@categories: AI, AX (AI Transformation)
+@categories: AI, FDE
 @tags: AI, FDE, 단상, Claude.write
 -->
+
 
 
 # "좋은 플랫폼은 FDE가 해결한 것을 먹어야 한다"
