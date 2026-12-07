@@ -1,8 +1,9 @@
 <!--
 @date: 2026-10-26 20:00:00
-@categories: AI, AX (AI Transformation) 
+@categories: AI, FDE
 @tags: AI, FDE, Claude.write
 -->
+
 
 # FDE 열풍을 둘러싼 한 편의 글과 11개의 댓글: 무슨 이야기이고, 사실은 어디까지인가 [#](https://claude.ai/share/a3c4f089-7a4a-4d3e-8a7b-0f5282fc2cf6)
 
