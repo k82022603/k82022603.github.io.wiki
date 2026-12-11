@@ -1,5 +1,5 @@
 <!--
-@date: 2026-12-12 00:10:00
+@date: 2026-12-11 21:00:00
 @categories: AI, AI Agent
 @tags: AI, AGENTS.md, claude-code, Eval, TDD, Claude.write
 -->
@@ -457,4 +457,4 @@ claude plugin eval 문서에는 원문과 연결되는 보안상 주의점도 �
 
 ---
 
-*작성일: 2026년 12월 12일*
+*작성일: 2026년 12월 11일*
