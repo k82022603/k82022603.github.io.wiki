@@ -4,9 +4,6 @@
 @tags: AI, AGENTS.md, claude-code, Eval, TDD, Claude.write
 -->
 
-
-
-
 # AGENTS.md에 적은 규칙 한 줄이 정말 에이전트의 행동을 바꾸고 있는가 [#](https://claude.ai/share/9476a8b9-fca0-41e4-9aad-cbd04c07293e)
 
 **평가(eval)의 3요소(테스트 케이스·채점기·점수), Uber·Anthropic·Microsoft·Vercel이 공개한 평가 원칙 4가지, TDD 규칙을 4개 모델×3개 지시문 버전×5회로 돌린 실험과 그 결과를 읽을 때의 통계적 한계, 반복 실행 시점과 도구 3종(Promptfoo·claude plugin eval·Inspect) 비교**
