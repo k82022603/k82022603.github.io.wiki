@@ -4,7 +4,7 @@
 @tags: AI, claude-duet, Claude.write
 -->
 
-# 클로드 사용자에게 Claude Duet이 '최고의 에이전트'라는 후기는 공식 자료와 얼마나 맞을까
+# 클로드 사용자에게 Claude Duet이 '최고의 에이전트'라는 후기는 공식 자료와 얼마나 맞을까 [#](https://claude.ai/share/3376c550-11c1-4e11-ba75-25ebdbda6082)
 
 **[한 Threads 게시글의 Claude Duet 찍먹 후기](https://www.threads.com/share/BAKmAtaabY)(기존 Claude 기능과의 연동, 채널, 플러그인 수, Opus 5.5·Fable 5.2 모델과 추론 노력 선택, Grok Bot·Muse와의 역할 분담)를 2026년 12월 10일 연구 프리뷰 종료 발표, 공식 도움말, 안전 문서, 언론·분석 글로 대조하고 사용량·제공 국가·프로젝트 연동의 한계까지 확인**
 
