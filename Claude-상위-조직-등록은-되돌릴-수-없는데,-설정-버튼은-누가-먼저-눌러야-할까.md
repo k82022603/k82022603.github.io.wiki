@@ -1,3 +1,9 @@
+<!--
+@date: 2026-12-12 20:00:00
+@categories: AI, Claude
+@tags: AI, Claude.write
+-->
+
 # Claude 상위 조직 등록은 되돌릴 수 없는데, 설정 버튼은 누가 먼저 눌러야 할까 [#](https://claude.ai/share/84990b17-2739-40da-b366-4f600e271e1c)
 
 **[Threads 게시글](https://www.threads.com/share/BAEa-8rK3s)의 여섯 가지 주장(정식 제공, 시작 즉시 등록 가능성, 상위 Owner와 Compliance API 키 권한, 요금제 표기 차이, 콘솔 언어, 등록 전 준비 순서)을 2026년 12월 8일 변경 기록, Claude 도움말, Claude Platform 릴리스 노트로 대조하고, 상위 조직 구조·승인 절차·키 권한·여러 ID 공급자·도메인 클레임까지 2026년 12월 12일 기준으로 풀어 본 글**
